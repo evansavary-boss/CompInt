@@ -1,47 +1,47 @@
 {
  "fx": {
-  "date": "2026-11-27",
+  "date": "2026-11-30",
   "rates": {
-   "USD": 1.0957,
-   "JPY": 174.81,
-   "CZK": 24.435,
-   "DKK": 7.4737,
-   "GBP": 0.83504,
-   "HUF": 369.73,
-   "PLN": 4.4678,
-   "RON": 5.3437,
-   "SEK": 11.208,
-   "CHF": 0.9157,
+   "USD": 1.0894,
+   "JPY": 173.91,
+   "CZK": 24.409,
+   "DKK": 7.4736,
+   "GBP": 0.8349,
+   "HUF": 369.65,
+   "PLN": 4.474,
+   "RON": 5.3445,
+   "SEK": 11.232,
+   "CHF": 0.9153,
    "ISK": 137.2,
-   "NOK": 10.685,
-   "TRY": 55.6474,
-   "AUD": 1.6431,
-   "BRL": 6.0246,
-   "CAD": 1.5608,
-   "CNY": 7.2912,
-   "HKD": 8.5774,
-   "IDR": 20136.83,
-   "ILS": 3.6261,
-   "INR": 101.904,
-   "KRW": 1462.65,
-   "MXN": 21.3794,
-   "MYR": 4.517,
-   "NZD": 1.999,
-   "PHP": 69.828,
-   "SGD": 1.4132,
-   "THB": 37.177,
-   "ZAR": 18.9949
+   "NOK": 10.7135,
+   "TRY": 55.3554,
+   "AUD": 1.6479,
+   "BRL": 6.0563,
+   "CAD": 1.5554,
+   "CNY": 7.2472,
+   "HKD": 8.5326,
+   "IDR": 20038.75,
+   "ILS": 3.6069,
+   "INR": 100.5595,
+   "KRW": 1449.87,
+   "MXN": 21.4597,
+   "MYR": 4.4938,
+   "NZD": 2.007,
+   "PHP": 69.451,
+   "SGD": 1.4071,
+   "THB": 36.925,
+   "ZAR": 19.0111
   }
  },
- "updated_at": "2026-11-29T16:26:01+01:00",
+ "updated_at": "2026-11-30T19:47:24+01:00",
  "sources": [
   {
    "name": "TED",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "ok": true,
    "error": "",
-   "fetched": 38,
-   "kept": 29,
+   "fetched": 41,
+   "kept": 31,
    "via": "tender"
   },
   {
@@ -49,21 +49,21 @@
    "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
    "ok": true,
    "error": "",
-   "fetched": 137,
-   "kept": 1,
+   "fetched": 432,
+   "kept": 2,
    "via": "tender"
   }
  ],
  "last_run": {
-  "new": 0,
+  "new": 13,
   "sources": [
    {
     "name": "TED",
     "url": "https://api.ted.europa.eu/v3/notices/search",
     "ok": true,
     "error": "",
-    "fetched": 38,
-    "kept": 29,
+    "fetched": 41,
+    "kept": 31,
     "via": "tender"
    },
    {
@@ -71,21 +71,642 @@
     "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
     "ok": true,
     "error": "",
-    "fetched": 137,
-    "kept": 1,
+    "fetched": 432,
+    "kept": 2,
     "via": "tender"
    }
   ],
   "analysis": {
-   "analysed": 0,
-   "relevant": 0,
+   "analysed": 13,
+   "relevant": 7,
    "error": "",
-   "cost_usd": null
+   "cost_usd": 0.2551
   },
   "pruned": 0
  },
- "fts_synced_until": "2026-11-29T15:00:00",
+ "fts_synced_until": "2026-11-30T18:00:00",
  "tenders": [
+  {
+   "id": "ted:831338-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "831338-2026",
+   "notice_type": "cn-standard",
+   "title": "Three Trees To Carndonagh Greenway Stage 1 UAV Survey",
+   "buyer": "Donegal County Council_1193",
+   "buyer_country": "IE",
+   "published": "2026-11-30",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/831338-2026",
+   "cpv_label": "Services topographiques",
+   "countries": [
+    "IE"
+   ],
+   "cpv": [
+    "71351810",
+    "71353000",
+    "71354200",
+    "71354100",
+    "71355000",
+    "71355100"
+   ],
+   "deadline": "2026-12-18",
+   "value": 50000.0,
+   "currency": "EUR",
+   "winners": [],
+   "description": "The Provision of Unmanned Aerial Vehicle LiDAR and Orthographic Survey including data capture and processing and extraction of orthophotography images associated with the photogrammetry survey.",
+   "status": "",
+   "first_seen": "2026-11-30T19:47:24+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "aerien_lidar",
+    "title_fr": "Levé LiDAR et orthophotographique par drone pour une voie verte",
+    "summary": "Le conseil du comté de Donegal (Irlande) commande un levé LiDAR et orthophotographique par drone pour la section 1 de la voie verte Three Trees to Carndonagh, incluant capture et traitement des données.",
+    "why": "Marché de levé aérien par drone à petite échelle, hors cœur d'offre satellite d'Airbus.",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-11-30T19:47:24+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:831053-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "831053-2026",
+   "notice_type": "cn-standard",
+   "title": "„Cyfryzacja powiatu bieruńsko-lędzińskiego oraz podległych jednostek\" - w zakresie systemów geodezyjnych [vol.2]",
+   "buyer": "Powiat Bieruńsko-Lędziński",
+   "buyer_country": "PL",
+   "published": "2026-11-30",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/831053-2026",
+   "cpv_label": "Logiciels et systèmes d'information",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "48000000",
+    "48320000",
+    "48600000",
+    "48610000",
+    "48730000",
+    "71354100",
+    "71354300",
+    "72212000",
+    "72212211",
+    "72227000",
+    "72250000",
+    "72262000",
+    "72263000",
+    "72265000",
+    "72268000",
+    "72310000",
+    "72312100",
+    "72314000",
+    "72416000",
+    "72810000",
+    "79632000",
+    "79999100",
+    "80510000",
+    "80533100",
+    "48326100"
+   ],
+   "deadline": "2026-12-07",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "1. Przedmiotem zamówienia jest wykonanie dostaw wchodzących w zakres zamówienia pn.: „Cyfryzacja powiatu bieruńsko-lędzińskiego oraz podległych jednostek” – w zakresie systemów geodezyjnych. Celem przedmiotu zamówienia jest udostępnienie nowych oraz podniesienie poziomu dojrzałości istniejących e-usług publicznych do piątego poziomu dojrzałości tak, aby usprawnić i ułatwić realizacje zadań geodezyjnych, budowlanych oraz związanych z ochronom środowiska obywatelom, przedsiębiorcom oraz innej administracji. 2. E-usługa na piątym poziomie dojrzałości umożliwi Wnioskodawcy autoryzacje węzłem…",
+   "status": "",
+   "first_seen": "2026-11-30T19:47:24+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "cartographie",
+    "title_fr": "Numérisation des systèmes géodésiques du comté de Bieruń-Lędziny",
+    "summary": "Le comté polonais de Bieruń-Lędziny achète des logiciels et services numériques pour moderniser ses systèmes géodésiques et e-services liés à la géodésie, à la construction et à l'environnement.",
+    "why": "Modernisation de systèmes géodésiques locaux, marché logiciel plutôt que données satellitaires, concurrence IT.",
+    "industries": [
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-11-30T19:47:24+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:830387-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "830387-2026",
+   "notice_type": "cn-standard",
+   "title": "\"AQUA MONTIS” Διευθέτηση χειμάρρων στις ορεινές λεκάνες εντός περιοχών ευθύνης του Δασαρχείου Καλαμπάκας και εντός των ορίων του Υ.Δ. Θεσσαλίας (EL08)",
+   "buyer": "Υπουργείο Περιβάλλοντος και Ενέργειας",
+   "buyer_country": "GR",
+   "published": "2026-11-30",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/830387-2026",
+   "cpv_label": "Travaux de construction de barrages et d'ouvrages fixes similaires",
+   "countries": [
+    "GR"
+   ],
+   "cpv": [
+    "45247200",
+    "45247210",
+    "45247211",
+    "45247212",
+    "45247220",
+    "45240000",
+    "45112500",
+    "45112400",
+    "45112420",
+    "45112310",
+    "45233120",
+    "45233160",
+    "45233141",
+    "45233142",
+    "45223500",
+    "45262311",
+    "44141000",
+    "45231110",
+    "44175000",
+    "45262510",
+    "45453100",
+    "77310000",
+    "34928200",
+    "45342000",
+    "77200000",
+    "77231300",
+    "71320000",
+    "77231900",
+    "90712200",
+    "79421200",
+    "79930000",
+    "71354100"
+   ],
+   "deadline": "2027-01-28",
+   "value": 36525156.77,
+   "currency": "EUR",
+   "winners": [],
+   "description": "Στο αντικείμενο του υπό ανάθεση Έργου περιλαμβάνεται: i. η εκπόνηση από τον ανάδοχο και η υποβολή, προς το αρμόδιο αποφαινόμενο όργανο της Αναθέτουσας Αρχής, για έγκριση, της οριστικής δασοτεχνικής μελέτης διευθέτησης χειμάρρων και ορεινών λεκανών απορροής, η οποία θα αφορά τις εργασίες που περιγράφονται στο υπό στοιχεία (ii) κατωτέρω (στο εξής η «Μελέτη»). Κατά την εκπόνηση της Μελέτης στο πλαίσιο εκτέλεσης της Σύμβασης και σύμφωνα με τις υποδείξεις της αρμόδιας Διευθύνουσας Υπηρεσίας, οι τελικές υπό έγκριση θέσεις και επεμβάσεις δύνανται να διαφοροποιηθούν σε σχέση με την Εγκεκριμένη…",
+   "status": "",
+   "first_seen": "2026-11-30T19:47:24+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Travaux d'aménagement de torrents de montagne en Thessalie",
+    "summary": "Le ministère grec de l'Environnement et de l'Énergie commande une étude forestière et des travaux de régulation de torrents dans les bassins montagneux de la région de Kalambaka.",
+    "why": "",
+    "industries": [
+     "foret_environnement",
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-11-30T19:47:24+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:830168-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "830168-2026",
+   "notice_type": "cn-standard",
+   "title": "Utworzenie Planu Gospodarowania Zasobami Wodnymi dla obszaru zlewni w granicach Nadleśnictw Gołdap, Olecko, Borki i Czerwony Dwór",
+   "buyer": "Skarb Państwa PGL LP Nadleśnictwo Gołdap",
+   "buyer_country": "PL",
+   "published": "2026-11-30",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/830168-2026",
+   "cpv_label": "Services de gestion des forêts",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "77231000",
+    "71351610",
+    "71351611",
+    "71351612",
+    "71351900",
+    "71353100",
+    "71354400"
+   ],
+   "deadline": "2026-12-28",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Przedmiotem zamówienia jest utworzenie planu gospodarowania zasobami wodnymi dla obszaru zlewni w granicach Nadleśnictw Gołdap, Olecko, Borki oraz Czerwony Dwór w ramach projektu „Lasy dla mokradeł - ochrona siedlisk hydrogenicznych na obszarach cennych przyrodniczo” w ramach zadania projektowego „Sporządzenie Planu Gospodarowania Zasobami Wodnymi dla obszaru zlewni w granicach Nadleśnictw Borki, Czerwony Dwór, Olecko i Gołdap”, wykonanym dla Regionalnej Dyrekcji Lasów Państwowych w Białymstoku i Nadleśnictw Gołdap, Olecko, Borki i Czerwony Dwór . „Plan Gospodarowania Zasobami Wodnymi dla…",
+   "status": "",
+   "first_seen": "2026-11-30T19:47:24+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Plan de gestion des ressources en eau pour quatre circonscriptions forestières",
+    "summary": "La direction forestière de Gołdap (Pologne) commande un plan de gestion des ressources en eau du bassin versant de quatre forêts dans le cadre d'un projet de protection des zones humides.",
+    "why": "",
+    "industries": [
+     "foret_environnement"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-11-30T19:47:24+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:830098-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "830098-2026",
+   "notice_type": "can-standard",
+   "title": "Upphandling av geografiskt informationssystem - Paikkatietojärjestelmän hankinta",
+   "buyer": "Larsmo kommun",
+   "buyer_country": "FI",
+   "published": "2026-11-30",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/830098-2026",
+   "cpv_label": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui",
+   "countries": [
+    "FI"
+   ],
+   "cpv": [
+    "72000000",
+    "38221000"
+   ],
+   "deadline": "",
+   "value": 1213100.0,
+   "currency": "EUR",
+   "winners": [
+    "Esri Finland Oy"
+   ],
+   "description": "Upphandlingen innehåller ett omfattande, modulärt och integrerbart servicepaket för hantering av information gällande markanvändning, som digitaliserar och effektiviserar kommunala markanvändningsprocesser med hjälp av en geografisk informationsplattform. Den lösning som ska upphandlas gemensamt kommer att möjliggöra centraliserad datahantering kommunvist samt öppenhet i processer och integration med andra kommunala system och nationella register. Hankintaan sisältyy laaja, modulaarinen ja integroitava palvelupaketti maankäyttöä koskevan tiedon hallintaan, joka digitalisoi ja tehostaa…",
+   "status": "",
+   "first_seen": "2026-11-30T19:47:24+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "cartographie",
+    "title_fr": "Acquisition d'un système d'information géographique communal",
+    "summary": "La commune finlandaise de Larsmo acquiert une plateforme SIG modulaire pour la gestion de l'usage des sols et l'intégration aux registres nationaux, attribuée à Esri Finland Oy.",
+    "why": "Marché SIG municipal remporté par Esri, concurrent sur les plateformes de données géographiques.",
+    "industries": [
+     "foncier",
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-11-30T19:47:24+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:829986-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "829986-2026",
+   "notice_type": "can-standard",
+   "title": "Wykonanie dokumentacji projektowej dla zadania p.n. „Budowa zbiornika retencyjnego na rzece Wolica, gm. Skierbieszów”.",
+   "buyer": "Państwowe Gospodarstwo Wodne Wody Polskie",
+   "buyer_country": "PL",
+   "published": "2026-11-30",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/829986-2026",
+   "cpv_label": "Services de conception technique pour la construction d'ouvrages de génie civil",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71322000",
+    "71250000",
+    "71320000",
+    "71354000"
+   ],
+   "deadline": "",
+   "value": 696402.0,
+   "currency": "PLN",
+   "winners": [
+    "Biuro Studiów i Projektów Gospodarki Wodnej Rolnictwa - BIPROMEL Sp. z o.o."
+   ],
+   "description": "Przedmiotem zamówienia publicznego jest wykonanie usługi polegającej na opracowaniu kompletnej dokumentacji projektowej z kosztorysem inwestorskim oraz pełnieniem nadzoru autorskiego nad projektem dla zadania pn. „Budowa zbiornika retencyjnego na rzece Wolica, gm. Skierbieszów” wraz z uzyskaniem niezbędnych uzgodnień i decyzji administracyjnych umożliwiających realizację przedmiotowego zadania.",
+   "status": "",
+   "first_seen": "2026-11-30T19:47:24+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Conception d'un réservoir de rétention sur la rivière Wolica",
+    "summary": "L'entreprise publique polonaise des eaux (Wody Polskie) attribue la conception technique et le suivi d'un réservoir de rétention sur la rivière Wolica, commune de Skierbieszów.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-11-30T19:47:24+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:829940-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "829940-2026",
+   "notice_type": "cn-standard",
+   "title": "Dostawa i wdrożenie zaawansowanej platformy do kompleksowego zarządzania siecią wodociągową w Łowiczu",
+   "buyer": "ZAKŁAD USŁUG KOMUNALNYCH W ŁOWICZU",
+   "buyer_country": "PL",
+   "published": "2026-11-30",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/829940-2026",
+   "cpv_label": "Logiciels et systèmes d'information",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "48000000",
+    "72263000",
+    "72227000",
+    "38221000"
+   ],
+   "deadline": "2026-12-18",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Przedmiotem zamówienia jest dostawa i wdrożenie zintegrowanej Platformy do monitorowania, analizy i zarządzania siecią wodociągową miasta Łowicz, która zapewni bardziej wydajne gospodarowanie wodą, ograniczenie strat wody oraz usprawnienie eksploatacji, planowania rozwoju i obsługi odbiorców. zgodnie z wymaganiami opisanymi w Opisie Przedmiotu Zamówienia",
+   "status": "",
+   "first_seen": "2026-11-30T19:47:24+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Plateforme de gestion du réseau d'eau potable de Łowicz",
+    "summary": "La régie municipale de Łowicz (Pologne) achète une plateforme logicielle de surveillance, d'analyse et de gestion de son réseau d'eau potable.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-11-30T19:47:24+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:829750-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "829750-2026",
+   "notice_type": "cn-standard",
+   "title": "RE-26-03 Review and mapping of avalanche and flood hazards in Rendalen municipality (new notice)",
+   "buyer": "Abakus AS",
+   "buyer_country": "NO",
+   "published": "2026-11-30",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/829750-2026",
+   "cpv_label": "Services de géologie, d'océanographie et d'hydrologie",
+   "countries": [
+    "NO"
+   ],
+   "cpv": [
+    "71351900",
+    "71335000",
+    "71351200",
+    "71351913",
+    "71353100",
+    "71317000",
+    "71222200",
+    "71351220",
+    "71351910",
+    "71354400",
+    "71350000",
+    "71351000",
+    "71310000",
+    "71353000"
+   ],
+   "deadline": "2026-12-01",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Purpose The aim of the procurement is to enter into a contract for consultancy services for reviewing and mapping landslides and flood hazards in Rendalen municipality. Rendalen municipality needs updated and documented knowledge on landslides and flood hazards as a basis for safe area management, building application processing and stand-by. The municipality lacks necessary danger zone maps for flooding in the relevant waterways and there is a need for avalanche hazard assessments in several areas. In 2026, the municipality has received a grant of financial grants from the Norwegian Water…",
+   "status": "",
+   "first_seen": "2026-11-30T19:47:24+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "environnement_climat",
+    "title_fr": "Cartographie des risques d'avalanche et de crue à Rendalen",
+    "summary": "La municipalité norvégienne de Rendalen commande une étude et cartographie des zones de danger d'avalanche et d'inondation pour la gestion du territoire et l'urbanisme, financée par une subvention 2026.",
+    "why": "Besoin de cartographie des risques naturels pouvant s'appuyer sur l'imagerie, mais marché d'étude d'ingénierie locale.",
+    "industries": [
+     "foret_environnement",
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-11-30T19:47:24+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:828527-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "828527-2026",
+   "notice_type": "cn-standard",
+   "title": "Ilmakuvauspalvelut 2027 - kevätkuvaus",
+   "buyer": "Maanmittauslaitos",
+   "buyer_country": "FI",
+   "published": "2026-11-30",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/828527-2026",
+   "cpv_label": "Services de cartographie aérienne",
+   "countries": [
+    "FI"
+   ],
+   "cpv": [
+    "71354200",
+    "60440000",
+    "71350000"
+   ],
+   "deadline": "2026-12-11",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "HANKINNAN KOHDE Hankinnan kohteena ovat ilmakuvauspalvelu ja palvelun lopputuloksena syntyvien tuotteiden toimittaminen asiakkaalle tarjouspyynnössä ja sen liitteissä määritellyn mukaisesti. Hankinnan kohde on kuvattu tarkemmin tarjouspyynnössä ja sen liitteissä, erityisesti liitteissä: - A Hankinnan kohde - B Sopimus - Liite 2 Ilmakuvauspalvelun vaatimukset - Liite 3 Vastaanottotarkastus ja ilmakuvausblokin radiometrinen laatutarkistus - Liite 4 Arvio tuotantoalueista. Pakolliset ja harkinnanvaraiset poissulkemisperusteet sekä tarjoajan soveltuvuusvaatimukset on kuvattu sähköisen…",
+   "status": "",
+   "first_seen": "2026-11-30T19:47:24+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "aerien_lidar",
+    "title_fr": "Services de prises de vues aériennes - campagne de printemps 2027",
+    "summary": "L'Institut finlandais des terres (Maanmittauslaitos) acquiert un service national de prises de vues aériennes et la fourniture des produits associés pour la campagne de printemps 2027.",
+    "why": "Marché national de prise de vue aérienne, segment où Airbus n'est pas l'acteur principal.",
+    "industries": [
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-11-30T19:47:24+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:828520-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "828520-2026",
+   "notice_type": "can-standard",
+   "title": "Tree Condition Survey for Shamrock Stores Social Housing, Athy, Co. Kildare",
+   "buyer": "Kildare County Council_385",
+   "buyer_country": "IE",
+   "published": "2026-11-30",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/828520-2026",
+   "cpv_label": "Services d'architecture et de métrage vérification",
+   "countries": [
+    "IE"
+   ],
+   "cpv": [
+    "71251000",
+    "71353000",
+    "71354000",
+    "71354100",
+    "71355000"
+   ],
+   "deadline": "",
+   "value": 2100.0,
+   "currency": "EUR",
+   "winners": [
+    "Atec Tree Care"
+   ],
+   "description": "Tree Condition Survey for Shamrock Stores Social Housing, Athy, Co. Kildare. Please ensure you ASSOCIATE your company with this competition in order to seek and receive clarifications. Tenderers must upload their submissions in a zipped file format.",
+   "status": "",
+   "first_seen": "2026-11-30T19:47:24+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "aerien_lidar",
+    "title_fr": "Inspection sanitaire des arbres pour un logement social à Athy",
+    "summary": "Le conseil du comté de Kildare (Irlande) commande une inspection de l'état des arbres pour un site de logement social à Athy, attribuée à Atec Tree Care.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-11-30T19:47:24+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:828514-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "828514-2026",
+   "notice_type": "can-standard",
+   "title": "Tekniska konsulter inom kart-, mät-, GIS- och drönartjänster",
+   "buyer": "Ulricehamns kommun",
+   "buyer_country": "SE",
+   "published": "2026-11-30",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/828514-2026",
+   "cpv_label": "Services de cartographie des zones urbaines",
+   "countries": [
+    "SE"
+   ],
+   "cpv": [
+    "71222100",
+    "60445000",
+    "71222200",
+    "71353000",
+    "71354000",
+    "71354100",
+    "48326100"
+   ],
+   "deadline": "",
+   "value": 6000000.0,
+   "currency": "SEK",
+   "winners": [
+    "Swescan AB",
+    "SWECO Sverige AB"
+   ],
+   "description": "Denna upphandling avser ramavtal för tekniska konsulttjänster inom geodataområdet. Upphandlingen omfattar kart-, mät-, GIS- och drönartjänster och är indelad i flera delområden. Syftet är att säkerställa tillgång till kvalificerad kompetens för kommunens behov av geodata, mätning, kartframställning, GIS-analyser, datainsamling, visualisering och övriga närliggande konsulttjänster. Uppdragen kommer att avropas successivt under ramavtalets löptid och kan variera i omfattning och komplexitet",
+   "status": "",
+   "first_seen": "2026-11-30T19:47:24+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "cartographie",
+    "title_fr": "Accord-cadre de services de cartographie, mesure, SIG et drone",
+    "summary": "La commune suédoise d'Ulricehamn conclut un accord-cadre de conseil technique en cartographie, mesure topographique, SIG et services de drone, attribué à Swescan AB et Sweco Sverige AB.",
+    "why": "Marché local de cartographie et drone remporté par des concurrents, hors offre satellite directe d'Airbus.",
+    "industries": [
+     "infrastructures",
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-11-30T19:47:24+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07c6d6:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "113117-2026",
+   "notice_type": "",
+   "title": "CSP27091 - Proba V Mass Properties Test",
+   "buyer": "UK Research and Innovation",
+   "buyer_country": "GB",
+   "published": "2026-11-30",
+   "url": "",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "38540000"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [
+    "Resonic GmbH"
+   ],
+   "description": "***** THIS IS A CONTRACT DETAILS NOTICE, NOT A CALL FOR COMPETITION ***** This procurement is being concluded without competition due to an absence of competition for technical reasons, only a particular supplier can supply the goods, services or works required. Contract details notice for the supply of  Mass property measurement of a dummy satellite, Clean room preparation, Travelling expenses and shipping to UKRI",
+   "status": "",
+   "first_seen": "2026-11-30T19:47:24+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "spatial",
+    "title_fr": "Mesure des propriétés de masse d'un satellite factice",
+    "summary": "UK Research and Innovation fait réaliser la mesure des propriétés de masse d'un satellite factice (Proba V), avec préparation en salle blanche, attribuée sans mise en concurrence à Resonic GmbH.",
+    "why": "Prestation d'essai satellite très spécialisée, sans lien direct avec l'offre imagerie ou données d'Airbus.",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-11-30T19:47:24+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-078603:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "113207-2026",
+   "notice_type": "UK6",
+   "title": "ITT - Archaeological Services in Relation to Marine Protection 2027-2029 - UID 365",
+   "buyer": "Historic England",
+   "buyer_country": "GB",
+   "published": "2026-11-30",
+   "url": "https://www.find-tender.service.gov.uk/Notice/113207-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "71351914",
+    "71354500",
+    "73110000",
+    "73112000"
+   ],
+   "deadline": "",
+   "value": 312000.0,
+   "currency": "GBP",
+   "winners": [
+    "MSDS Marine"
+   ],
+   "description": "The UK is a signatory to the European Convention on the Protection of the Archaeological Heritage (revised) 1992. The aim of the Convention is to protect the archaeological heritage as a source of the European collective memory and as an instrument for historical and scientific study, whether on land or underwater.\nIn order to meet this commitment and to provide for the conservation and enhancement of significant marine heritage assets, Historic England is seeking to procure, within a single contract, assessment functions to support marine protection and management for the two-year period…",
+   "status": "",
+   "first_seen": "2026-11-30T19:47:24+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Services archéologiques pour la protection du milieu marin 2027-2029",
+    "summary": "Historic England attribue un contrat de deux ans d'évaluation archéologique pour soutenir la protection et la gestion du patrimoine marin, à MSDS Marine.",
+    "why": "",
+    "industries": [
+     "maritime"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-11-30T19:47:24+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
   {
    "id": "ted:828092-2026",
    "source": "ted",
