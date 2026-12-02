@@ -1,47 +1,47 @@
 {
  "fx": {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "rates": {
-   "USD": 1.0894,
-   "JPY": 173.91,
-   "CZK": 24.409,
-   "DKK": 7.4736,
-   "GBP": 0.8349,
-   "HUF": 369.65,
-   "PLN": 4.474,
-   "RON": 5.3445,
-   "SEK": 11.232,
-   "CHF": 0.9153,
+   "USD": 1.0907,
+   "JPY": 174.37,
+   "CZK": 24.357,
+   "DKK": 7.4737,
+   "GBP": 0.83543,
+   "HUF": 368.55,
+   "PLN": 4.4425,
+   "RON": 5.343,
+   "SEK": 11.196,
+   "CHF": 0.9193,
    "ISK": 137.2,
-   "NOK": 10.7135,
-   "TRY": 55.3554,
-   "AUD": 1.6479,
-   "BRL": 6.0563,
-   "CAD": 1.5554,
-   "CNY": 7.2472,
-   "HKD": 8.5326,
-   "IDR": 20038.75,
-   "ILS": 3.6069,
-   "INR": 100.5595,
-   "KRW": 1449.87,
-   "MXN": 21.4597,
-   "MYR": 4.4938,
-   "NZD": 2.007,
-   "PHP": 69.451,
-   "SGD": 1.4071,
-   "THB": 36.925,
-   "ZAR": 19.0111
+   "NOK": 10.6863,
+   "TRY": 55.4438,
+   "AUD": 1.6403,
+   "BRL": 6.0606,
+   "CAD": 1.555,
+   "CNY": 7.2691,
+   "HKD": 8.5486,
+   "IDR": 20026.07,
+   "ILS": 3.5377,
+   "INR": 100.8933,
+   "KRW": 1447.85,
+   "MXN": 21.358,
+   "MYR": 4.5079,
+   "NZD": 2.0037,
+   "PHP": 69.547,
+   "SGD": 1.4085,
+   "THB": 36.904,
+   "ZAR": 18.9137
   }
  },
- "updated_at": "2026-11-30T19:47:24+01:00",
+ "updated_at": "2026-12-02T02:39:02+01:00",
  "sources": [
   {
    "name": "TED",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "ok": true,
    "error": "",
-   "fetched": 41,
-   "kept": 31,
+   "fetched": 37,
+   "kept": 33,
    "via": "tender"
   },
   {
@@ -49,21 +49,21 @@
    "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
    "ok": true,
    "error": "",
-   "fetched": 432,
-   "kept": 2,
+   "fetched": 1024,
+   "kept": 8,
    "via": "tender"
   }
  ],
  "last_run": {
-  "new": 13,
+  "new": 27,
   "sources": [
    {
     "name": "TED",
     "url": "https://api.ted.europa.eu/v3/notices/search",
     "ok": true,
     "error": "",
-    "fetched": 41,
-    "kept": 31,
+    "fetched": 37,
+    "kept": 33,
     "via": "tender"
    },
    {
@@ -71,21 +71,1208 @@
     "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
     "ok": true,
     "error": "",
-    "fetched": 432,
-    "kept": 2,
+    "fetched": 1024,
+    "kept": 8,
     "via": "tender"
    }
   ],
   "analysis": {
-   "analysed": 13,
-   "relevant": 7,
+   "analysed": 27,
+   "relevant": 9,
    "error": "",
-   "cost_usd": 0.2551
+   "cost_usd": 0.3298
   },
   "pruned": 0
  },
- "fts_synced_until": "2026-11-30T18:00:00",
+ "fts_synced_until": "2026-12-02T01:00:00",
  "tenders": [
+  {
+   "id": "ted:839127-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "839127-2026",
+   "notice_type": "can-standard",
+   "title": "Contrato de los servicios de actualización y mantenimiento del catastro inmobiliario urbano y rústico del municipio de dos hermanas (lote 1) y de los demás municipios de la provincia de sevilla (lote 2), para los dos próximos años",
+   "buyer": "Presidencia del Organismo Provincial de Asistencia Económica y Fiscal (OPAEF)",
+   "buyer_country": "ES",
+   "published": "2026-12-02",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/839127-2026",
+   "cpv_label": "Services cadastraux",
+   "countries": [
+    "ES"
+   ],
+   "cpv": [
+    "71354300"
+   ],
+   "deadline": "",
+   "value": 600000.0,
+   "currency": "EUR",
+   "winners": [
+    "OFICINA CATASTRAL ANDALUZA SL"
+   ],
+   "description": "Servicios de actualización y mantenimiento del Catastro Inmobiliario Urbano y Rústico del municipio de Dos Hermanas (Lote 1) y de los demás municipios de la provincia de Sevilla (Lote 2), para los dos próximos años",
+   "status": "",
+   "first_seen": "2026-12-02T02:39:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Mise à jour du cadastre immobilier urbain et rustique de la province de Séville (Espagne)",
+    "summary": "Services de mise à jour et maintenance du cadastre immobilier urbain et rustique de Dos Hermanas et des autres communes de la province de Séville, pour deux ans.",
+    "why": "",
+    "industries": [
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-02T02:39:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:838799-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "838799-2026",
+   "notice_type": "can-standard",
+   "title": "SUMINISTRO DE PRODUCTOS SIG (SOFTWARE ESRI) PARA SISTEMAS DE INFORMACIÓN DE VARIOS ORGANISMOS DE LA JUNTA DE ANDALUCÍA",
+   "buyer": "Agencia Digital de Andalucía",
+   "buyer_country": "ES",
+   "published": "2026-12-02",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/838799-2026",
+   "cpv_label": "Logiciel de cartographie",
+   "countries": [
+    "ES"
+   ],
+   "cpv": [
+    "48326000",
+    "72267100"
+   ],
+   "deadline": "",
+   "value": 1163087.58,
+   "currency": "EUR",
+   "winners": [
+    "ESRI ESPAÑA SOLUCIONES GEOESPACIALES, S.L."
+   ],
+   "description": "Suministro de los productos ESRI en modalidad de licenciamiento por tipo de usuario detallados a continuación",
+   "status": "",
+   "first_seen": "2026-12-02T02:39:02+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "cartographie",
+    "title_fr": "Fourniture de licences logicielles SIG Esri pour la Junta de Andalucía (Espagne)",
+    "summary": "Fourniture de licences du logiciel Esri ArcGIS pour les systèmes d'information de plusieurs organismes de la Junta de Andalucía, Espagne.",
+    "why": "Achat de licences logicielles SIG Esri, concurrent indirect sur le marché des outils cartographiques.",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-02T02:39:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:838793-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "838793-2026",
+   "notice_type": "can-standard",
+   "title": "Poprawa bezpieczeństwa ruchu drogowego w ciągu drogi krajowej nr 74 w m. Wincentów w woj. łódzkim",
+   "buyer": "Generalna Dyrekcja Dróg Krajowych i Autostrad",
+   "buyer_country": "PL",
+   "published": "2026-12-02",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/838793-2026",
+   "cpv_label": "Services d'architecture, services de construction, services d'ingénierie et services d'inspection",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71000000",
+    "71242000",
+    "71250000",
+    "71320000",
+    "71332000",
+    "71354000",
+    "71248000"
+   ],
+   "deadline": "",
+   "value": 624730.0,
+   "currency": "PLN",
+   "winners": [
+    "RDK PROJEKT Sp. z o.o.",
+    "Robert Grodecki RDK PROJEKT Robert Grodecki"
+   ],
+   "description": "Zamówienie obejmuje wykonanie: mapy do celów projektowych, projektu budowlanego i wykonawczego, badań i opracowań geologicznych oraz geotechnicznych, materiałów do wniosku o zezwolenie na realizację inwestycji drogowej (ZRID) oraz dokumentacji przetargowej (STWiORB, przedmiarów robót, kosztorysów ofertowych i kosztorysu inwestorskiego). Zamówienie ponadto obejmuje opracowanie i przygotowanie odpowiedzi na pytania oferentów i dokonywanie ewentualnych modyfikacji opracowanych dokumentów w okresie trwania postępowania przetargowego na realizację robót budowlanych i w okresie rękojmi za wady dla…",
+   "status": "",
+   "first_seen": "2026-12-02T02:39:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Études de conception pour la sécurité routière sur la route nationale 74 (Pologne)",
+    "summary": "Réalisation de plans de conception, études géotechniques et dossiers réglementaires pour l'amélioration de la sécurité routière sur la DK74 à Wincentów, Pologne.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-02T02:39:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:838683-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "838683-2026",
+   "notice_type": "cn-standard",
+   "title": "Analiza działek ewidencyjnych dróg wojewódzkich i powiatowych oraz ich aktualizacja w bazach PZGiK – Woj. Zachodniopomorskie",
+   "buyer": "Województwo Zachodniopomorskie - Urząd Marszałkowski Województwa Zachodniopomorskiego w Szczecinie",
+   "buyer_country": "PL",
+   "published": "2026-12-02",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/838683-2026",
+   "cpv_label": "Services de cartographie numérique",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71354100",
+    "71354300",
+    "71355200",
+    "71356100",
+    "72310000",
+    "72300000",
+    "72316000"
+   ],
+   "deadline": "2026-12-09",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Przedmiotem zamówienia jest analiza danych ewidencyjnych i materiałów archiwalnych działek ewidencyjnych wojewódzkiego pasa drogowego i powiatowego pasa drogowego oraz przeprowadzenie aktualizacji działek ewidencyjnych i punktów granicznych wykazanych w analizie rozbieżności w bazach danych Państwowego Zasobu Geodezyjnego i Kartograficznego na terenie Województwa Zachodniopomorskiego w podziale na 21 części: 1) Część nr 1 – Powiat białogardzki; 2) Część nr 2 – Powiat choszczeński; 3) Część nr 3 – Powiat drawski; 4) Część nr 4 – Powiat goleniowski; 5) Część nr 5 – Powiat gryficki; 6) Część nr…",
+   "status": "",
+   "first_seen": "2026-12-02T02:39:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Analyse et mise à jour des parcelles cadastrales des routes régionales (Poméranie occidentale)",
+    "summary": "Analyse des données cadastrales et mise à jour des parcelles et points limites des routes régionales et de district dans les bases du cadastre géodésique, région de Poméranie occidentale, 21 lots.",
+    "why": "",
+    "industries": [
+     "foncier",
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-02T02:39:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:838433-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "838433-2026",
+   "notice_type": "cn-standard",
+   "title": "Contratación de los servicios de valoración catastral",
+   "buyer": "Concejalía Delegada de Hacienda, Contratación, Patrimonio e Industria del Ayuntamiento de Burgos",
+   "buyer_country": "ES",
+   "published": "2026-12-02",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/838433-2026",
+   "cpv_label": "Services cadastraux",
+   "countries": [
+    "ES"
+   ],
+   "cpv": [
+    "71354300"
+   ],
+   "deadline": "2027-01-04",
+   "value": 396694.2,
+   "currency": "EUR",
+   "winners": [],
+   "description": "Contratación de los servicios de valoración catastral",
+   "status": "",
+   "first_seen": "2026-12-02T02:39:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Services de valorisation cadastrale pour la ville de Burgos",
+    "summary": "Prestation de services de valorisation cadastrale pour la municipalité de Burgos, Espagne.",
+    "why": "",
+    "industries": [
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-02T02:39:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:837520-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "837520-2026",
+   "notice_type": "veat",
+   "title": "Tulva-alueiden tutkasatelliittipohjainen havainnointipalvelu",
+   "buyer": "Suomen ympäristökeskus",
+   "buyer_country": "FI",
+   "published": "2026-12-02",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/837520-2026",
+   "cpv_label": "Services de cartographie aérienne",
+   "countries": [
+    "FI"
+   ],
+   "cpv": [
+    "71354200"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Hankinnan kohteena on ICEYE Oy:n tuottama tulva-alueiden tutkasatelliittipohjainen havainnointipalvelu, jonka avulla Suomen ympäristökeskuksen ja Ilmatieteen laitoksen yhteinen Tulvakeskus sekä muut tulvariskien hallintaan osallistuvat viranomaiset voivat seurata tulvatilanteiden kehittymistä ja saada ajantasaista tietoa tulvien laajuudesta Suomessa. Palvelu perustuu sääolosuhteista ja vuorokaudenajasta riippumattomiin tutkasatelliittihavaintoihin (SAR). Hankintaan sisältyy jatkuva tulvatilanteiden seuranta Suomen alueella, jonka perusteella palveluntarjoaja käynnistää tarvittaessa…",
+   "status": "",
+   "first_seen": "2026-12-02T02:39:02+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "imagerie_satellite",
+    "title_fr": "Service satellite radar de suivi des zones inondées (Finlande)",
+    "summary": "Service continu de surveillance des crues en Finlande par imagerie radar satellite SAR, fourni par ICEYE au centre finlandais des inondations.",
+    "why": "Marché d'imagerie satellite radar attribué à ICEYE, concurrent direct d'Airbus sur le suivi des inondations.",
+    "industries": [
+     "foret_environnement"
+    ],
+    "fit": "forte"
+   },
+   "analysed_at": "2026-12-02T02:39:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:837518-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "837518-2026",
+   "notice_type": "can-standard",
+   "title": "Vergabe der bestehenden Geo-Informationsinfrastruktur (GIS) des Landkreises Hildesheim",
+   "buyer": "Landkreis Hildesheim",
+   "buyer_country": "DE",
+   "published": "2026-12-02",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/837518-2026",
+   "cpv_label": "Systèmes d'information géographique (GIS ou équivalent)",
+   "countries": [
+    "DE"
+   ],
+   "cpv": [
+    "38221000",
+    "72263000",
+    "72317000"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Vergabe der Migration und Cloud-Betrieb der GIS-Umgebung einschl. Esri-Softwarelizenzierung des Landkreises Hildesheim",
+   "status": "",
+   "first_seen": "2026-12-02T02:39:02+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "cartographie",
+    "title_fr": "Migration et exploitation cloud du SIG du Landkreis Hildesheim (Allemagne)",
+    "summary": "Migration et exploitation en cloud de l'environnement SIG, incluant les licences logicielles Esri, du Landkreis Hildesheim, Allemagne.",
+    "why": "Marché de migration cloud et licences Esri, signal de marché GIS sans composante imagerie satellite.",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-02T02:39:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:837430-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "837430-2026",
+   "notice_type": "can-standard",
+   "title": "Informatyzacja powiatowego zasobu geodezyjnego i kartograficznego Starostwa Powiatowego w Mrągowie",
+   "buyer": "Powiat Mrągowski",
+   "buyer_country": "PL",
+   "published": "2026-12-02",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/837430-2026",
+   "cpv_label": "Services d'implémentation de logiciels",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "72263000",
+    "48900000",
+    "72265000",
+    "30200000",
+    "48820000",
+    "30233000",
+    "80500000",
+    "80510000",
+    "79999100",
+    "71354100",
+    "48781000",
+    "48780000",
+    "48000000"
+   ],
+   "deadline": "",
+   "value": 808131.0,
+   "currency": "PLN",
+   "winners": [
+    "BONASOFT SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"
+   ],
+   "description": "1. Postępowanie o udzielenie zamówienia publicznego prowadzone jest w trybie przetargu nieograniczonego. 2. Przedmiotem niniejszego postępowania jest realizacja zamówienia publicznego w ramach projektu pn.: „Informatyzacja powiatowego zasobu geodezyjnego i kartograficznego Starostwa Powiatowego w Mrągowie”. 3. Projekt obejmuje swoim zakresem: 1) Cyfryzację dokumentów uzasadniających wpisy do EGiB oraz operatów do celów prawnych, operatów technicznych z pomiarów sytuacyjno-wysokościowych, inwentaryzacji powykonawczych, klasyfikacji gruntów oraz uzupełnienie/aktualizacja baz systemu PZGiK…",
+   "status": "",
+   "first_seen": "2026-12-02T02:39:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Informatisation du fonds géodésique et cartographique du district de Mrągowo (Pologne)",
+    "summary": "Numérisation des documents cadastraux et techniques et mise à jour des bases EGiB et PZGiK du district de Mrągowo, Pologne.",
+    "why": "",
+    "industries": [
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-02T02:39:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:837113-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "837113-2026",
+   "notice_type": "can-standard",
+   "title": "Bildflüge 2027",
+   "buyer": "Landesamt für Geoinformation und Landentwicklung",
+   "buyer_country": "DE",
+   "published": "2026-12-02",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/837113-2026",
+   "cpv_label": "Services de cartographie aérienne",
+   "countries": [
+    "DE"
+   ],
+   "cpv": [
+    "71354200"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [
+    "GEOREAL spol.s r.o.",
+    "AVT Airborne Sensing GmbH",
+    "GeoFly GmbH",
+    "BSF Swissphoto GmbH"
+   ],
+   "description": "Werkvertragsleistungen zur Durchführung von Bildflügen und Lieferung von digitalen photogrammetrischen Luftbildern.",
+   "status": "",
+   "first_seen": "2026-12-02T02:39:02+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "aerien_lidar",
+    "title_fr": "Prises de vues aériennes photogrammétriques 2027 (Allemagne)",
+    "summary": "Réalisation de vols photogrammétriques et livraison d'images aériennes numériques pour le service de géoinformation et d'aménagement territorial allemand, campagne 2027.",
+    "why": "Marché de photographie aérienne attribué à plusieurs prestataires spécialisés, concurrents du segment aérien d'Airbus.",
+    "industries": [
+     "infrastructures",
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-02T02:39:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:836913-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "836913-2026",
+   "notice_type": "can-standard",
+   "title": "Katastrimõõdistamise tellimine Rail Baltica projekti raames: pakkumuse esitamise kutse nr 124 (Pärnu maakond, Saarde vald)",
+   "buyer": "Maa- ja Ruumiamet",
+   "buyer_country": "EE",
+   "published": "2026-12-02",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/836913-2026",
+   "cpv_label": "Services cadastraux",
+   "countries": [
+    "EE"
+   ],
+   "cpv": [
+    "71354300",
+    "71355200",
+    "71400000"
+   ],
+   "deadline": "",
+   "value": 3420.0,
+   "currency": "EUR",
+   "winners": [
+    "osaühing GPP"
+   ],
+   "description": "Hankelepingu esemeks on Pärnu maakonnas Saarde vallas paikneva nelja (4) kinnisasja jagamise ja kahe (2) kinnisasja piiride muutmise tulemusena uute katastriüksuste moodustamine. Tööde täpsem kirjeldus on esitatud Exceli tabelis. / Kõrvaldamise alused ja kvalifitseerimistingimused: Vaata hanke alusdokumentidest",
+   "status": "",
+   "first_seen": "2026-12-02T02:39:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Levés cadastraux pour le projet Rail Baltica (Pärnu, Estonie)",
+    "summary": "Division et modification des limites de six parcelles cadastrales dans la commune de Saarde, comté de Pärnu, dans le cadre du projet Rail Baltica, Estonie.",
+    "why": "",
+    "industries": [
+     "foncier",
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-02T02:39:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:836746-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "836746-2026",
+   "notice_type": "cn-standard",
+   "title": "Wykonanie monitoringu brzegów morskich na podstawie danych uzyskanych metodą lotniczego skanowania laserowego LIDAR, ortofotomapy oraz profili poprzecznych brzegu morskiego",
+   "buyer": "Dyrektor Urzędu Morskiego w Gdyni",
+   "buyer_country": "PL",
+   "published": "2026-12-02",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/836746-2026",
+   "cpv_label": "Services de photographie aérienne",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "79961200",
+    "71353100",
+    "71354200"
+   ],
+   "deadline": "2026-12-22",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Przedmiotem zamówienia jest usługa wykonania monitoringu brzegów morskich na podstawie danych uzyskanych metodą lotniczego skanowania laserowego LIDAR, ortofotomapy oraz profili poprzecznych brzegu morskiego. Monitoring wykonywany jest w celu oceny stanu brzegu morskiego poprzez analizę ukształtowania dna morskiego oraz wszystkich elementów strefy brzegowej, naturalnych lub sztucznych, które mają wpływ na utrzymanie brzegu morskiego dla następujących brzegów morskich: a. ortofotomapa zostanie wykonana dla: • brzegu wybrzeża w zakresie terytorialnym Dyrektora Urzędu Morskiego w Gdyni…",
+   "status": "",
+   "first_seen": "2026-12-02T02:39:02+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "aerien_lidar",
+    "title_fr": "Monitoring aérien LIDAR des côtes maritimes (Pologne)",
+    "summary": "Suivi de l'état des côtes de la Baltique par scanning laser aéroporté LIDAR, orthophotographie et profils transversaux pour la Direction maritime de Gdynia, Pologne.",
+    "why": "Besoin de données LiDAR aéroporté et d'orthophotos pour le suivi côtier, proche des offres aériennes/géospatiales.",
+    "industries": [
+     "maritime",
+     "foret_environnement"
+    ],
+    "fit": "moyenne"
+   },
+   "analysed_at": "2026-12-02T02:39:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:835454-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "835454-2026",
+   "notice_type": "cn-standard",
+   "title": "Budowa drogi dojazdowej z osiedla Kliny do stacji SKA w Opatkowicach - zamówienie w formule zaprojektuj i wybuduj",
+   "buyer": "Zarząd Inwestycji Miejskich w Krakowie",
+   "buyer_country": "PL",
+   "published": "2026-12-02",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/835454-2026",
+   "cpv_label": "Travaux de construction de routes",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "45233120",
+    "45233140",
+    "45233130",
+    "45233220",
+    "45233252",
+    "71320000",
+    "71322000",
+    "45100000",
+    "45111200",
+    "45233260",
+    "71500000",
+    "71354000",
+    "45233290",
+    "45232150",
+    "45230000",
+    "45233000"
+   ],
+   "deadline": "2027-01-04",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "1. Przedmiotem zamówienia jest opracowanie dokumentacji projektowej oraz wykonanie robót budowlanych obejmujących budowę drogi dojazdowej z osiedla Kliny do stacji SKA w Opatkowicach (zwany dalej „Przedmiotem zamówienia”),w podziale na zadania: 1) Zadanie 1 (realizowane przez Zamawiającego 1):budowa drogi dojazdowej z osiedla Kliny do stacji SKA w Opatkowicach wraz z niezbędną infrastrukturą techniczną, miejscami postojowymi i pętlą autobusową. 2) Zadanie 2 (realizowane przez Zamawiającego 2): budowa magistrali oraz sieci wodociągowej w ramach zadania pn. „Budowa drogi dojazdowej z osiedla…",
+   "status": "",
+   "first_seen": "2026-12-02T02:39:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Construction d'une voie d'accès à la gare SKA d'Opatkowice (Cracovie)",
+    "summary": "Conception et construction d'une route desservant la gare SKA à Opatkowice, avec infrastructures associées (parkings, réseau d'eau), Cracovie, Pologne.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-02T02:39:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:835136-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "835136-2026",
+   "notice_type": "cn-standard",
+   "title": "Stitching and surveying services",
+   "buyer": "Sporveien AS",
+   "buyer_country": "NO",
+   "published": "2026-12-01",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/835136-2026",
+   "cpv_label": "Services d'arpentage",
+   "countries": [
+    "NO"
+   ],
+   "cpv": [
+    "71355000",
+    "71250000",
+    "71354100"
+   ],
+   "deadline": "2027-01-08",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Sporveien has a continuous need for staking-out and surveying services in projects for new buildings, alterations and maintenance on the underground and tram network in Oslo and Akershus. In addition to ordinary services, Sporveien hires resources as geomaticians and engineers for assistance in some projects. The aim of the procurement is to enter into a new framework agreement that replaces the current contract.",
+   "status": "",
+   "first_seen": "2026-12-02T02:39:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Services de piquetage et de levés topographiques pour le réseau de tram d'Oslo",
+    "summary": "Accord-cadre de services de piquetage et de levés topographiques pour les projets de construction et maintenance du métro et tramway d'Oslo et d'Akershus, Norvège.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-02T02:39:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:834650-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "834650-2026",
+   "notice_type": "cn-standard",
+   "title": "De uitvoering van de Instandhouding NAP 2027-2028",
+   "buyer": "Rijkswaterstaat Centrale Informatievoorziening",
+   "buyer_country": "NL",
+   "published": "2026-12-01",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/834650-2026",
+   "cpv_label": "Services d'arpentage",
+   "countries": [
+    "NL"
+   ],
+   "cpv": [
+    "71355000",
+    "71354100",
+    "72313000"
+   ],
+   "deadline": "2027-02-01",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Met deze Europese aanbesteding wordt beoogd de dienstverlening voor deze instandhouding voor de jaren 2027 en 2028 te continueren, door deze te verdelen over meerdere percelen waarvoor verschillende dienstverleningsovereenkomsten voor zullen worden afgesloten. Daarvoor dienen de volgende werkzaamheden uitgevoerd te worden: • verrichten hoogtemetingen (waterpassingen/overgangsmetingen) tussen peilmerken; • aansluiten meetnet op ondergrondse merken; • inspecteren van de bestaande peilmerken: controle op aanwezigheid en staat van het peilmerk en controle van de beschikbare gegevens, inclusief…",
+   "status": "",
+   "first_seen": "2026-12-02T02:39:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Maintenance du réseau de nivellement national NAP (Pays-Bas) 2027-2028",
+    "summary": "Mesures de hauteur, inspection et entretien des repères du réseau altimétrique national néerlandais NAP pour 2027 et 2028.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-02T02:39:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:834021-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "834021-2026",
+   "notice_type": "cn-standard",
+   "title": "RE-26-03 Review and mapping of avalanche and flood hazards in Rendalen municipality (new notice)",
+   "buyer": "Abakus AS",
+   "buyer_country": "NO",
+   "published": "2026-12-01",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/834021-2026",
+   "cpv_label": "Services de géologie, d'océanographie et d'hydrologie",
+   "countries": [
+    "NO"
+   ],
+   "cpv": [
+    "71351900",
+    "71335000",
+    "71351200",
+    "71351913",
+    "71353100",
+    "71317000",
+    "71222200",
+    "71351220",
+    "71351910",
+    "71354400",
+    "71350000",
+    "71351000",
+    "71310000",
+    "71353000"
+   ],
+   "deadline": "2026-12-01",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Purpose The aim of the procurement is to enter into a contract for consultancy services for reviewing and mapping landslides and flood hazards in Rendalen municipality. Rendalen municipality needs updated and documented knowledge on landslides and flood hazards as a basis for safe area management, building application processing and stand-by. The municipality lacks necessary danger zone maps for flooding in the relevant waterways and there is a need for avalanche hazard assessments in several areas. In 2026, the municipality has received a grant of financial grants from the Norwegian Water…",
+   "status": "",
+   "first_seen": "2026-12-02T02:39:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Étude et cartographie des risques d'avalanche et d'inondation à Rendalen",
+    "summary": "Services de conseil en géologie et hydrologie pour cartographier les zones de danger d'avalanche et d'inondation dans la municipalité de Rendalen (Norvège).",
+    "why": "",
+    "industries": [
+     "foret_environnement",
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-02T02:39:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:833748-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "833748-2026",
+   "notice_type": "can-standard",
+   "title": "Softwarelizenzen ESRI ArcGIS",
+   "buyer": "via donau - Österreichische Wasserstraßen-Gesellschaft mbH (Zentrale)",
+   "buyer_country": "AT",
+   "published": "2026-12-01",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/833748-2026",
+   "cpv_label": "Systèmes d'information géographique (GIS ou équivalent)",
+   "countries": [
+    "AT"
+   ],
+   "cpv": [
+    "38221000"
+   ],
+   "deadline": "",
+   "value": 239193.5,
+   "currency": "EUR",
+   "winners": [
+    "SynerGIS Informationssysteme GmbH"
+   ],
+   "description": "Rahmenvertrag zur Lieferung von Softwarelizenzen für zusammenhängende GIS-Anwendungen ArcGIS Enterprise, ArcGIS Creator, ArcGIS Professional, ArcGIS Professional Plus und ArcGIS Mobile-Worker",
+   "status": "",
+   "first_seen": "2026-12-02T02:39:02+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "cartographie",
+    "title_fr": "Licences logicielles SIG ESRI ArcGIS pour via donau (Autriche)",
+    "summary": "Accord-cadre de fourniture de licences ArcGIS (Enterprise, Creator, Professional, Mobile-Worker) pour la société autrichienne des voies navigables via donau.",
+    "why": "Achat de licences SIG Esri pour un gestionnaire d'infrastructures fluviales, signal de marché GIS sans donnée satellite.",
+    "industries": [
+     "maritime",
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-02T02:39:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:833534-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "833534-2026",
+   "notice_type": "cn-standard",
+   "title": "Nivellitische Arbeiten im Rheinischen Revier",
+   "buyer": "Bezirksregierung Köln",
+   "buyer_country": "DE",
+   "published": "2026-12-01",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/833534-2026",
+   "cpv_label": "Services de levés dimensionnels",
+   "countries": [
+    "DE"
+   ],
+   "cpv": [
+    "71353200",
+    "71000000",
+    "71300000",
+    "71330000",
+    "71350000",
+    "71351914",
+    "71353000",
+    "71354000",
+    "71355000"
+   ],
+   "deadline": "2027-01-07",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Nivellitische Arbeiten im Rheinischen Revier",
+   "status": "",
+   "first_seen": "2026-12-02T02:39:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Travaux de nivellement dans le bassin minier rhénan (Allemagne)",
+    "summary": "Travaux de nivellement topographique dans le Rheinisches Revier pour le compte de la Bezirksregierung de Cologne, Allemagne.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-02T02:39:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:833297-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "833297-2026",
+   "notice_type": "cn-standard",
+   "title": "Framework agreement for consultancy services GIS",
+   "buyer": "Bane NOR SF",
+   "buyer_country": "NO",
+   "published": "2026-12-01",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/833297-2026",
+   "cpv_label": "Services de développement de logiciels de dessin et de peinture",
+   "countries": [
+    "NO"
+   ],
+   "cpv": [
+    "72212327",
+    "48326100",
+    "72222300",
+    "72262000"
+   ],
+   "deadline": "2027-01-06",
+   "value": 50000000.0,
+   "currency": "NOK",
+   "winners": [],
+   "description": "Bane NOR SF invites interested tenderers to apply for prequalification for a framework agreement for GIS consultancy services. The total maximum value of all call-offs under the framework agreement is estimated to be up to NOK 50,000,000 excluding VAT throughout the total duration of the agreement. The framework agreement will be signed for an initial length of four (4) years. After that the contracting authority has an option for up to two (2) extensions of two (2) years each. The maximum duration of the framework agreement is, therefore, eight (8) years.",
+   "status": "",
+   "first_seen": "2026-12-02T02:39:02+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "cartographie",
+    "title_fr": "Accord-cadre de conseil en systèmes d'information géographique (Bane NOR, Norvège)",
+    "summary": "Accord-cadre de services de conseil GIS pour le gestionnaire ferroviaire norvégien Bane NOR, jusqu'à 50 millions NOK sur une durée maximale de 8 ans.",
+    "why": "Marché de conseil SIG pour infrastructures ferroviaires, hors offre satellite directe mais signal de marché GIS.",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-02T02:39:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:833053-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "833053-2026",
+   "notice_type": "cn-standard",
+   "title": "SERVICII AMENAJARE A FONDULUI FORESTIER - DS MH 2026",
+   "buyer": "REGIA NATIONALA A PADURILOR - ROMSILVA RA prin DIRECTIA SILVICA MEHEDINTI",
+   "buyer_country": "RO",
+   "published": "2026-12-01",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/833053-2026",
+   "cpv_label": "Services de conception d'études",
+   "countries": [
+    "RO"
+   ],
+   "cpv": [
+    "79311100",
+    "71354100",
+    "77230000",
+    "77231400",
+    "90711000"
+   ],
+   "deadline": "2026-12-22",
+   "value": 3387182.0,
+   "currency": "RON",
+   "winners": [],
+   "description": "Serviciile de amenajare a pădurilor se vor atribui în anul 2026 sau 2027 prin incheierea unui contract pe fiecare lot. Suprafața cumulată a loturilor este 17.848,32 ha. Suprafața fiecărui lot este precizată în descrierea loturilor. Serviciile presupun elaborarea amenajamentului silvic, un produs al activităţii de amenajare cu conţinut tehnico-organizatoric, fundamentat ecologic, prin care se stabilesc, pentru o perioadă de timp, lucrările necesare a fi executate într-o unitate de producţie, în scopul aducerii şi, ulterior, al menţinerii caracteristicilor structurale ale arboretelor şi ale…",
+   "status": "",
+   "first_seen": "2026-12-02T02:39:02+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "environnement_climat",
+    "title_fr": "Plans d'aménagement forestier en Roumanie (district de Mehedinți)",
+    "summary": "Élaboration de plans d'aménagement sylvicole sur environ 17 848 ha de forêts publiques, district de Mehedinți, Roumanie, pour 2026-2027.",
+    "why": "La planification forestière recourt souvent à l'imagerie satellite/aérienne, marché connexe au suivi forestier Airbus.",
+    "industries": [
+     "foret_environnement"
+    ],
+    "fit": "moyenne"
+   },
+   "analysed_at": "2026-12-02T02:39:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:832956-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "832956-2026",
+   "notice_type": "can-standard",
+   "title": "ΑΝΑΔΕΙΞΗ ΤΟΥ ΕΥΡΩΠΑΙΚΟΥ ΟΡΕΙΒΑΤΙΚΟΥ ΜΟΝΟΠΑΤΙΟΥ Ε4 ΩΣ ΕΡΓΑΛΕΙΟΥ ΓΙΑ ΤΗΝ ΑΝΑΠΤΥΞΗ ΚΑΙ ΠΡΟΒΟΛΗ ΤΟΥ ΤΟΥΡΙΣΜΟΥ ΤΗΣ ΚΡΗΤΗΣ (2020ΕΠ00210017)",
+   "buyer": "ΠΕΡΙΦΕΡΕΙΑ ΚΡΗΤΗΣ",
+   "buyer_country": "GR",
+   "published": "2026-12-01",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/832956-2026",
+   "cpv_label": "Services scientifiques et techniques dans le domaine de l'ingénierie",
+   "countries": [
+    "GR"
+   ],
+   "cpv": [
+    "71350000",
+    "71354000",
+    "71354100",
+    "31523200",
+    "79800000",
+    "72400000",
+    "79822500",
+    "92111220",
+    "79960000",
+    "72210000",
+    "72260000",
+    "79340000",
+    "50000000"
+   ],
+   "deadline": "",
+   "value": 483770.28,
+   "currency": "EUR",
+   "winners": [
+    "CLOUDPRINT ΙΚΕ"
+   ],
+   "description": "Αντικείμενο της Σύμβασης: Είναι η ανάδειξη του Ευρωπαϊκού Ορειβατικού Μονοπατιού Ε4 ως εργαλείου για την ανάπτυξη και προβολή του Τουρισμού της Κρήτης, και αφορά στην υλοποίηση ενός δικτύου διαδρομών του Ευρωπαϊκού Ορειβατικού Μονοπατιού Ε4, σε ολόκληρο το νησί , όπως περιγράφεται αναλυτικά στο Παράρτημα Ι της διακήρυξης. Για την αρτιότερη εκτέλεση της, η παρούσα σύμβαση υλοποιείται σε ένα τμήμα. Το έργο χωρίζεται σε οκτώ διακριτά πακέτα εργασίας Το κάθε παραδοτέο είναι μια διακριτή δράση η οποία συνθέτει συνολικά την προτεινόμενη σύμβαση.",
+   "status": "",
+   "first_seen": "2026-12-02T02:39:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Valorisation du sentier européen de randonnée E4 en Crète (Grèce)",
+    "summary": "Aménagement et valorisation touristique du réseau de sentiers européens de randonnée E4 sur l'ensemble de l'île de Crète, Grèce.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-02T02:39:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:832138-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "832138-2026",
+   "notice_type": "can-standard",
+   "title": "Zakup licencji, wdrożenie i uruchomienie e-usług wraz z zakupem sprzętu w ramach projektu „Cyfryzacja w Gminie Miasta Dębica”",
+   "buyer": "Gmina Miasta Dębica",
+   "buyer_country": "PL",
+   "published": "2026-12-01",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/832138-2026",
+   "cpv_label": "Services d'implémentation de logiciels",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "72263000",
+    "48000000",
+    "48613000",
+    "38221000",
+    "80533100",
+    "30213300",
+    "30231300",
+    "30216130",
+    "30213000",
+    "32420000",
+    "48820000",
+    "48823000",
+    "48730000",
+    "31154000",
+    "30216110",
+    "31213300",
+    "48160000",
+    "72212160",
+    "48161000",
+    "72260000"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Przedmiotem zamówienia jest zakup licencji, wdrożenie i uruchomienie e-usług wraz z zakupem sprzętu w ramach projektu „Cyfryzacja w Gminie Miasta Dębica”. Zamówienie podzielone jest na 4 części: 1. Część 1 zamówienia – „Zakup licencji oprogramowania z wdrożeniem i uruchomieniem e-usług publicznych oraz zakupem sprzętu”, którego zakres przedmiotu zamówienia obejmuje w szczególności: 1) Modernizacja i wdrożenie EZD: a) dla UM wraz z Integracją z dostarczanym Systemem GIS oraz systemami EZD wdrażanymi w Jednostkach Podległych; b) dla Jednostek podległych wraz z integracją z systemem EZD w UM…",
+   "status": "",
+   "first_seen": "2026-12-02T02:39:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Numérisation et e-services pour la ville de Dębica (Pologne)",
+    "summary": "Achat de licences, déploiement d'e-services et de matériel informatique, incluant une intégration avec un système GIS, pour la municipalité de Dębica, Pologne.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-02T02:39:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:831906-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "831906-2026",
+   "notice_type": "can-standard",
+   "title": "31219254 Reis- en routeinformatie Noordtunnel",
+   "buyer": "Rijkswaterstaat Grote Projecten en Onderhoud",
+   "buyer_country": "NL",
+   "published": "2026-12-01",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/831906-2026",
+   "cpv_label": "Services de cartographie numérique",
+   "countries": [
+    "NL"
+   ],
+   "cpv": [
+    "71354100"
+   ],
+   "deadline": "",
+   "value": 325000.0,
+   "currency": "EUR",
+   "winners": [
+    "MAP traffic management B.V."
+   ],
+   "description": "Doel van deze opdracht is het organiseren en uitvoeren van route-en reisinformatiediensten om weggebruikers te informeren over hinder tijdens de werkzaamheden aan de Noordtunnel (NOT) en te informeren over alternatieve reismogelijkheden. Het gaat hierbij om het gericht bereiken van specifieke weggebruikers-doelgroepen met een boodschap ‘op maat’ middels diverse digitale kanalen en in verschillende tijdsperioden. Met reis- en routeinformatie krijgen naast de voorspelbare weggebruikers ook de minder voorspelbare en lastig te bereiken doelgroepen van buiten de regio gerichte doelgroep…",
+   "status": "",
+   "first_seen": "2026-12-02T02:39:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Services d'information voyageurs pour le tunnel Noordtunnel (Pays-Bas)",
+    "summary": "Organisation de services d'information routière et de conseils d'itinéraires alternatifs pendant les travaux du Noordtunnel, Pays-Bas.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-02T02:39:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07c7c8:open",
+   "source": "fts",
+   "kind": "open",
+   "notice": "113537-2026",
+   "notice_type": "UK4",
+   "title": "Provision of a Managed Service for a Geographic Information System (GIS) Installation",
+   "buyer": "Heritage Fund",
+   "buyer_country": "GB",
+   "published": "2026-12-01",
+   "url": "https://www.find-tender.service.gov.uk/Notice/113537-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "72222300"
+   ],
+   "deadline": "2027-01-15",
+   "value": 41666.0,
+   "currency": "GBP",
+   "winners": [],
+   "description": "This tender is to provide the following as part of a managed service:\n•Service Desk Support\n•Maintenance, including security patching where needed\n•Updates to FME Flow, ArcGIS Enterprise Standard Staging and Production[TI1.1][RA1.2][RA1.3][RA1.4]\n•Proactive advice from the supplier on new developments by the software providers ESRI and Safe Software\nFor more information about this opportunity, please visit the eSourcing portal at: \nhttps://www.delta-esourcing.com/tenders/UK-UK-London:-Information-technology-services./4CQQ7E827G\nTo respond to this opportunity, please click here…",
+   "status": "",
+   "first_seen": "2026-12-02T02:39:02+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "cartographie",
+    "title_fr": "Service géré pour une installation SIG (ArcGIS/FME) au Heritage Fund",
+    "summary": "Service géré de support, maintenance et mises à jour pour une installation GIS basée sur ArcGIS Enterprise et FME Flow, Royaume-Uni.",
+    "why": "Marché de maintenance logicielle SIG, signal de marché GIS hors offre directe Airbus.",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-02T02:39:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07c7a8:open",
+   "source": "fts",
+   "kind": "open",
+   "notice": "113479-2026",
+   "notice_type": "UK4",
+   "title": "SSSI Tenure Identification and Mapping for 2026 Surveys",
+   "buyer": "Natural England",
+   "buyer_country": "GB",
+   "published": "2026-12-01",
+   "url": "https://www.find-tender.service.gov.uk/Notice/113479-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "71354100",
+    "72313000",
+    "72314000"
+   ],
+   "deadline": "2026-12-15",
+   "value": 40000.0,
+   "currency": "GBP",
+   "winners": [],
+   "description": "In order to arrange a SSSI monitoring survey, Natural England contacts all owners of land within the site boundaries and requests permission to access their land where it falls within the SSSI. We also aim to contact all occupiers of land within the SSSI, where we have their contact details, to inform them of our intention to survey and ask for their cooperation. The first step in this process is identifying the landowner and, where relevant, the occupier (jointly referred to as the landholders) and their associated contact details.  \nThis contract will identify the landholders and their…",
+   "status": "",
+   "first_seen": "2026-12-02T02:39:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Identification des propriétaires fonciers pour les levés SSSI (Natural England)",
+    "summary": "Identification des propriétaires et occupants de terrains inclus dans des sites d'intérêt scientifique particulier (SSSI) en vue d'enquêtes de terrain, Royaume-Uni.",
+    "why": "",
+    "industries": [
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-02T02:39:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-078079:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "113631-2026",
+   "notice_type": "UK6",
+   "title": "Uncrewed Ocean Surface Vehicle (USV)",
+   "buyer": "Cardiff University",
+   "buyer_country": "GB",
+   "published": "2026-12-01",
+   "url": "https://www.find-tender.service.gov.uk/Notice/113631-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "38290000",
+    "34513550"
+   ],
+   "deadline": "",
+   "value": 50000.0,
+   "currency": "GBP",
+   "winners": [
+    "Sub Marine Store Oy"
+   ],
+   "description": "The School of Physical, Chemical and Environmental Sciences (PACES) seeks to procure a modern uncrewed surface vehicle (USV) to support teaching, research and innovation in marine science, hydrographic surveying and marine robotics. The platform will significantly enhance practical field teaching by providing students with access to contemporary autonomous survey technology that reflects current industry practice. The acquisition aligns with the strategic direction of UK marine science, where autonomous systems are increasingly central to national marine research infrastructure and offshore…",
+   "status": "",
+   "first_seen": "2026-12-02T02:39:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "aerien_lidar",
+    "title_fr": "Acquisition d'un véhicule de surface sans équipage pour recherche marine",
+    "summary": "Achat d'un véhicule de surface océanique autonome (USV) par l'université de Cardiff pour l'enseignement et la recherche en sciences marines et robotique.",
+    "why": "",
+    "industries": [
+     "maritime"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-02T02:39:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-06c372:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "113452-2026",
+   "notice_type": "",
+   "title": "Re-Roofs Hull City Council 2026 - 2028",
+   "buyer": "KINGSTOWN WORKS LIMITED",
+   "buyer_country": "GB",
+   "published": "2026-12-01",
+   "url": "",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "45000000",
+    "44212310"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [
+    "C&R aerials",
+    "TILSON SCAFFOLDING LIMITED"
+   ],
+   "description": "KWL are seeking Sub-contractor to carry out Roof Replacement Works to Hull City Council's Domestic Properties. It is expected that work will commence in November 2026 with works expected to be completed by April 2028.\nThe works will cover re-roofing works to approximately 245 Properties\nAs part of the Scheme of Works there are also requirements for additional sub-contractors for the provision of Flat Roofs, Shed Refurbishments, Relocation of Aerials and Satellites and Scaffolding.\nThe available work packages will be awarded in Lots, as follows\nLot 1 - Pitch Roofing\nLot 2 - Flat Roofing\nLot 3…",
+   "status": "",
+   "first_seen": "2026-12-02T02:39:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Travaux de réfection de toitures de logements sociaux à Hull",
+    "summary": "Remplacement des toitures d'environ 245 logements du parc social de Hull City Council, avec lots annexes pour antennes, paraboles et échafaudages, 2026-2028.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-02T02:39:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-05f956:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "113444-2026",
+   "notice_type": "",
+   "title": "Window Replacements 2026/2027 - Low Rise Flats",
+   "buyer": "KINGSTOWN WORKS LIMITED",
+   "buyer_country": "GB",
+   "published": "2026-12-01",
+   "url": "",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "44212310"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [
+    "TILSON SCAFFOLDING LIMITED"
+   ],
+   "description": "We are seeking Sub-contractors to carry out Window Replacement Works to Hull City Council Domestic Properties, it is expected that work will commence 18 May 2026 with works expected to be completed by 30 September 2027.\nThe works will cover the supply and fit of windows to approximately 429 Properties across the City of Hull.\nAs part of this scheme of works there are also requirements for additional sub-contractors for the provision of scaffolding, building contractors for the removal and bricking up on Juliet Balconies and for the relocation of satellite dishes.\nThe available work packages…",
+   "status": "",
+   "first_seen": "2026-12-02T02:39:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Remplacement de fenêtres dans des logements sociaux à Hull",
+    "summary": "Remplacement de fenêtres sur environ 429 logements à Hull, avec déplacement de paraboles satellite et échafaudages associés, mai 2026 à septembre 2027.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-02T02:39:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
   {
    "id": "ted:831338-2026",
    "source": "ted",
