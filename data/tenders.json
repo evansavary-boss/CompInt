@@ -1,47 +1,47 @@
 {
  "fx": {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "rates": {
-   "USD": 1.0856,
-   "JPY": 175.17,
-   "CZK": 24.337,
-   "DKK": 7.4734,
-   "GBP": 0.83385,
-   "HUF": 368.83,
-   "PLN": 4.4228,
-   "RON": 5.3379,
-   "SEK": 11.228,
-   "CHF": 0.9223,
+   "USD": 1.0827,
+   "JPY": 173.61,
+   "CZK": 24.331,
+   "DKK": 7.4733,
+   "GBP": 0.834,
+   "HUF": 369.48,
+   "PLN": 4.4325,
+   "RON": 5.342,
+   "SEK": 11.2225,
+   "CHF": 0.9187,
    "ISK": 137.0,
-   "NOK": 10.684,
-   "TRY": 55.2163,
-   "AUD": 1.6386,
-   "BRL": 6.0715,
-   "CAD": 1.5477,
-   "CNY": 7.2306,
-   "HKD": 8.5072,
-   "IDR": 19988.12,
-   "ILS": 3.5439,
-   "INR": 100.949,
-   "KRW": 1441.01,
-   "MXN": 21.2887,
-   "MYR": 4.5194,
-   "NZD": 2.0022,
-   "PHP": 69.466,
-   "SGD": 1.4055,
-   "THB": 36.97,
-   "ZAR": 18.9029
+   "NOK": 10.677,
+   "TRY": 55.0911,
+   "AUD": 1.6363,
+   "BRL": 6.0878,
+   "CAD": 1.5439,
+   "CNY": 7.2094,
+   "HKD": 8.4807,
+   "IDR": 19926.61,
+   "ILS": 3.537,
+   "INR": 100.6625,
+   "KRW": 1430.79,
+   "MXN": 21.2791,
+   "MYR": 4.5132,
+   "NZD": 2.0041,
+   "PHP": 69.396,
+   "SGD": 1.4007,
+   "THB": 36.612,
+   "ZAR": 18.7806
   }
  },
- "updated_at": "2026-12-03T07:40:28+01:00",
+ "updated_at": "2026-12-04T15:42:58+01:00",
  "sources": [
   {
    "name": "TED",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "ok": true,
    "error": "",
-   "fetched": 42,
-   "kept": 37,
+   "fetched": 61,
+   "kept": 52,
    "via": "tender"
   },
   {
@@ -49,21 +49,21 @@
    "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
    "ok": true,
    "error": "",
-   "fetched": 1120,
-   "kept": 6,
+   "fetched": 1031,
+   "kept": 8,
    "via": "tender"
   }
  ],
  "last_run": {
-  "new": 4,
+  "new": 19,
   "sources": [
    {
     "name": "TED",
     "url": "https://api.ted.europa.eu/v3/notices/search",
     "ok": true,
     "error": "",
-    "fetched": 42,
-    "kept": 37,
+    "fetched": 61,
+    "kept": 52,
     "via": "tender"
    },
    {
@@ -71,21 +71,759 @@
     "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
     "ok": true,
     "error": "",
-    "fetched": 1120,
-    "kept": 6,
+    "fetched": 1031,
+    "kept": 8,
     "via": "tender"
    }
   ],
   "analysis": {
-   "analysed": 4,
-   "relevant": 2,
+   "analysed": 19,
+   "relevant": 9,
    "error": "",
-   "cost_usd": 0.078
+   "cost_usd": 0.3618
   },
   "pruned": 0
  },
- "fts_synced_until": "2026-12-03T06:00:00",
+ "fts_synced_until": "2026-12-04T14:00:00",
  "tenders": [
+  {
+   "id": "ted:846690-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "846690-2026",
+   "notice_type": "cn-standard",
+   "title": "Identification, délimitation et caractérisation des zones humides sur le territoire du SIARCE",
+   "buyer": "Syndicat Intercommunal d'Aménagement, de Rivières et du Cycle de l'Eau (SIARCE)",
+   "buyer_country": "FR",
+   "published": "2026-12-04",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/846690-2026",
+   "cpv_label": "Études techniques",
+   "countries": [
+    "FR"
+   ],
+   "cpv": [
+    "71335000",
+    "71351910",
+    "71354100"
+   ],
+   "deadline": "2027-01-13",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "La présente consultation a pour objet la réalisation de prestations d'identification et de délimitation des zones humides selon le critère pédologique ainsi que la caractérisation des zones humides avérées sur le territoire du Syndicat Intercommunal d'Aménagement, de Rivières et du Cycle de l'Eau (SIARCE)",
+   "status": "",
+   "first_seen": "2026-12-04T15:42:58+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Identification et caractérisation des zones humides sur le territoire du SIARCE",
+    "summary": "Identification, délimitation et caractérisation des zones humides selon critère pédologique sur le territoire du syndicat SIARCE, France.",
+    "why": "",
+    "industries": [
+     "foret_environnement"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-04T15:42:58+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:846492-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "846492-2026",
+   "notice_type": "can-standard",
+   "title": "Topographical and GPR Surveys for Shamrock Stores Social Housing, Athy, Co. Kildare",
+   "buyer": "Kildare County Council_385",
+   "buyer_country": "IE",
+   "published": "2026-12-04",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/846492-2026",
+   "cpv_label": "Services de cartographie numérique",
+   "countries": [
+    "IE"
+   ],
+   "cpv": [
+    "71354100",
+    "71351810",
+    "71355000",
+    "71351500",
+    "71510000"
+   ],
+   "deadline": "",
+   "value": 1450.0,
+   "currency": "EUR",
+   "winners": [
+    "RDA Contracts"
+   ],
+   "description": "Topographical and GPR Surveys for Shamrock Stores Social Housing, Athy, Co. Kildare",
+   "status": "",
+   "first_seen": "2026-12-04T15:42:58+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Levés topographiques et géoradar pour un projet de logement social à Athy (Irlande)",
+    "summary": "Levés topographiques et par géoradar pour le projet de logements sociaux Shamrock Stores à Athy, comté de Kildare, Irlande.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-04T15:42:58+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:846449-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "846449-2026",
+   "notice_type": "cn-standard",
+   "title": "AQUA MONTIS” Διευθέτηση χειμάρρων στις ορεινές λεκάνες εντός περιοχών ευθύνης των Δασαρχείων Λάρισας, Λαμίας, Τρικάλων, Μουζακίου και Αγιάς και εντός των ορίων του Υ.Δ. Θεσσαλίας (EL08)",
+   "buyer": "Υπουργείο Περιβάλλοντος και Ενέργειας",
+   "buyer_country": "GR",
+   "published": "2026-12-04",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/846449-2026",
+   "cpv_label": "Travaux de construction de barrages et d'ouvrages fixes similaires",
+   "countries": [
+    "GR"
+   ],
+   "cpv": [
+    "45247200",
+    "45240000",
+    "45112500",
+    "45112400",
+    "45233120",
+    "45223500",
+    "45231110",
+    "44175000",
+    "45262510",
+    "71320000",
+    "71354100",
+    "45453100",
+    "77310000",
+    "45342000"
+   ],
+   "deadline": "2027-01-29",
+   "value": 78232538.97,
+   "currency": "EUR",
+   "winners": [],
+   "description": "Στο αντικείμενο του υπό ανάθεση Έργου περιλαμβάνεται: i. η εκπόνηση από τον ανάδοχο και η υποβολή, προς το αρμόδιο αποφαινόμενο όργανο της Αναθέτουσας Αρχής, για έγκριση, της οριστικής δασοτεχνικής μελέτης διευθέτησης χειμάρρων και ορεινών λεκανών απορροής (στο εξής η «Μελέτη»), η οποία θα αφορά τις εργασίες που περιγράφονται στο κατωτέρω σημείο (ii). Κατά την εκπόνηση της Μελέτης στο πλαίσιο εκτέλεσης της Σύμβασης και σύμφωνα με τις υποδείξεις της αρμόδιας Διευθύνουσας Υπηρεσίας, οι τελικές υπό έγκριση θέσεις και επεμβάσεις δύνανται να διαφοροποιηθούν σε σχέση με την Εγκεκριμένη…",
+   "status": "",
+   "first_seen": "2026-12-04T15:42:58+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Aménagement de torrents dans les bassins montagneux de Thessalie (Grèce)",
+    "summary": "Étude et travaux d'aménagement de torrents dans plusieurs bassins montagneux relevant de services forestiers de Thessalie, Grèce.",
+    "why": "",
+    "industries": [
+     "infrastructures",
+     "foret_environnement"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-04T15:42:58+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:846384-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "846384-2026",
+   "notice_type": "cn-standard",
+   "title": "ARC-26-0039 Raamovereenkomst laseraltimetrische opmetingen (LiDAR) van de bevaarbare waterlopen en aanhorigheden in beheer bij afdeling Regio Centraal van De Vlaamse Waterweg nv",
+   "buyer": "De Vlaamse Waterweg nv",
+   "buyer_country": "BE",
+   "published": "2026-12-04",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/846384-2026",
+   "cpv_label": "Services de cartographie aérienne",
+   "countries": [
+    "BE"
+   ],
+   "cpv": [
+    "71354200",
+    "60440000"
+   ],
+   "deadline": "2026-12-14",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "In kader van deze raamovereenkomst kunnen de volgende types van diensten besteld worden: - De periodieke uitvoering van topografische opmetingen van de betrokken waterlopen, slikken en schorren in het kader van de geïntegreerde monitoring van het Schelde-estuarium door middel van laseraltimetrische meetvluchten met een minimale puntendichtheid van 8 punten/m². Tijdens deze opmetingen worden eveneens de in werking zijnde en toekomstige overstromingsgebieden volgens het meest wenselijke alternatief van het geactualiseerde Sigmaplan en het projectgebied van de Demervallei opgemeten. - Een…",
+   "status": "",
+   "first_seen": "2026-12-04T15:42:58+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "aerien_lidar",
+    "title_fr": "Accord-cadre de levés LiDAR des voies navigables en Région Centrale (Belgique)",
+    "summary": "Levés laser aéroportés (LiDAR) périodiques des voies navigables, vasières et zones inondables de l'estuaire de l'Escaut, dans le cadre de sa surveillance intégrée.",
+    "why": "LiDAR aéroporté périodique pour surveillance fluviale, hors cœur de l'offre satellite d'Airbus.",
+    "industries": [
+     "infrastructures",
+     "foret_environnement"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-04T15:42:58+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:846124-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "846124-2026",
+   "notice_type": "cn-standard",
+   "title": "Elaborarea Planurilor de management pentru ariile naturale protejate ROSCI0075 (incluzand rezervatiile naturale 2.721. Padurea Crujana si 2.726. Fagetul Dragomirna), ROSCI0184 (incluzand rezervatia naturala 2.727. Padurea Zamostea-Lunca), ROSCI0328 (incluzand rez. naturale B8. Padurea Rososa si B9. Codrul Secular Loben), ROSCI0371, ROSCI0379, ROSCI0380, ROSCI0392, ROSPA0157” - Cod SMIS 2021+321179",
+   "buyer": "AGENȚIA NAȚIONALĂ PENTRU MEDIU ȘI ARII PROTEJATE",
+   "buyer_country": "RO",
+   "published": "2026-12-04",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/846124-2026",
+   "cpv_label": "Services de conception d'études",
+   "countries": [
+    "RO"
+   ],
+   "cpv": [
+    "79311100",
+    "22114300",
+    "30221000",
+    "39294100",
+    "55520000",
+    "71222200",
+    "71354100",
+    "71354300",
+    "72320000",
+    "72413000",
+    "72500000",
+    "79800000",
+    "79810000",
+    "79823000",
+    "79951000",
+    "79960000",
+    "90711400",
+    "90712400",
+    "92111250"
+   ],
+   "deadline": "2026-12-18",
+   "value": 18071520.0,
+   "currency": "RON",
+   "winners": [],
+   "description": "Obiectul contractului il constituie prestarea de servicii de elaborare planuri de management si de informare si publicitate in cadrul proiectului „Elaborarea Planurilor de management pentru ariile naturale protejate ROSCI0075 (incluzand rezervatiile naturale 2.721. Padurea Crujana si 2.726. Fagetul Dragomirna), ROSCI0184 (incluzand rezervatia naturala 2.727. Padurea Zamostea-Lunca), ROSCI0328 (incluzand rezervatiile naturale B8. Padurea Rososa si B9. Codrul Secular Loben), ROSCI0371, ROSCI0379, ROSCI0380, ROSCI0392, ROSPA0157” - Cod SMIS 2021+321179. In cadrul contractului se vor implementa…",
+   "status": "",
+   "first_seen": "2026-12-04T15:42:58+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Élaboration de plans de gestion pour des aires naturelles protégées roumaines",
+    "summary": "Services d'élaboration de plans de gestion et de communication pour plusieurs sites Natura 2000 forestiers de Roumanie, projet cofinancé par l'UE.",
+    "why": "",
+    "industries": [
+     "foret_environnement"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-04T15:42:58+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:846094-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "846094-2026",
+   "notice_type": "can-standard",
+   "title": "ALS (Airborne Laser Scanning) und Luftbildaufnahmen 2027-2030",
+   "buyer": "Swissgrid AG",
+   "buyer_country": "CH",
+   "published": "2026-12-04",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/846094-2026",
+   "cpv_label": "Services scientifiques et techniques dans le domaine de l'ingénierie",
+   "countries": [
+    "CH"
+   ],
+   "cpv": [
+    "71350000",
+    "71354000",
+    "71354100",
+    "71354200"
+   ],
+   "deadline": "",
+   "value": 1873347.06,
+   "currency": "CHF",
+   "winners": [
+    "FR_Sixense Helimap SA"
+   ],
+   "description": "Le réseau de transport de Swissgrid, d’une longueur d’environ 3’800 km, est entièrement saisi numériquement dans le logiciel de calcul de lignes PLS-CADD (logiciel de modélisation et de calcul de lignes aériennes). L’acquisition initiale des données a été réalisée en 2017-2018 au moyen de vols de mesure LiDAR. Swissgrid met à jour périodiquement les données LiDAR et les prises de vues aériennes afin d’identifier les changements dans le périmètre des tracés, d’évaluer les risques d’exploitation liés aux distances entre les lignes et leur environnement, ainsi que d’intégrer dans le jeu de…",
+   "status": "",
+   "first_seen": "2026-12-04T15:42:58+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "aerien_lidar",
+    "title_fr": "Levés LiDAR aéroportés et photos aériennes du réseau électrique suisse 2027-2030",
+    "summary": "Mise à jour périodique des données LiDAR et des prises de vues aériennes du réseau de transport électrique suisse (3 800 km) pour la gestion des risques d'exploitation, 2027-2030.",
+    "why": "Marché de LiDAR aéroporté remporté par un concurrent (Sixense Helimap), hors offre satellite Airbus.",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-04T15:42:58+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:845720-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "845720-2026",
+   "notice_type": "can-standard",
+   "title": "Intention notice - ESRI licences",
+   "buyer": "Bergen Kommune",
+   "buyer_country": "NO",
+   "published": "2026-12-04",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/845720-2026",
+   "cpv_label": "Services relatifs aux logiciels",
+   "countries": [
+    "NO"
+   ],
+   "cpv": [
+    "72260000",
+    "38221000",
+    "72200000"
+   ],
+   "deadline": "",
+   "value": 15000000.0,
+   "currency": "NOK",
+   "winners": [
+    "Geodata AS"
+   ],
+   "description": "Bergen municipality has used the ESRI technology as a system for analysis and access purposes in the municipality ́s GIS platform. Furthermore, the technology is used to develop and maintain their own systems that, among other things, support case handling, stand-by and inhabitant inspections. These systems have been developed as the market does not offer 'off-the-shelf goods' that will cover the municipality ́s needs. Through these solutions Bergen municipality has access to the necessary information for handling critical events, e.g. for Bergen Fire Brigade, Samunnsikkerhetens hus…",
+   "status": "",
+   "first_seen": "2026-12-04T15:42:58+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "cartographie",
+    "title_fr": "Licences du logiciel SIG ESRI pour la ville de Bergen (Norvège)",
+    "summary": "Fourniture de licences ESRI pour la plateforme SIG municipale de Bergen, utilisée pour l'analyse, la gestion de crise et les inspections, Norvège.",
+    "why": "Achat de licences logicielles SIG, hors offre de données satellitaires Airbus ; écosystème ESRI dominant.",
+    "industries": [
+     "infrastructures",
+     "securite"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-04T15:42:58+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:845521-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "845521-2026",
+   "notice_type": "can-standard",
+   "title": "RFT for Visualisation Services",
+   "buyer": "Department of Climate Energy and the Environment",
+   "buyer_country": "IE",
+   "published": "2026-12-04",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/845521-2026",
+   "cpv_label": "Services de cartographie numérique",
+   "countries": [
+    "IE"
+   ],
+   "cpv": [
+    "71354100"
+   ],
+   "deadline": "",
+   "value": 350000.0,
+   "currency": "EUR",
+   "winners": [
+    "Innovision Media Limited"
+   ],
+   "description": "RFT for Visualisation Services in Support of the National Designated Maritime Area Plan for Offshore Renewable Energy",
+   "status": "",
+   "first_seen": "2026-12-04T15:42:58+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "cartographie",
+    "title_fr": "Services de visualisation pour le plan de zone maritime désignée (énergies offshore, Irlande)",
+    "summary": "Prestations de visualisation à l'appui du plan national de zone maritime désignée pour les énergies renouvelables offshore en Irlande.",
+    "why": "Besoin de visualisation géospatiale maritime, marché remporté par un prestataire média non-Airbus.",
+    "industries": [
+     "maritime",
+     "ogme"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-04T15:42:58+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:845147-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "845147-2026",
+   "notice_type": "cn-standard",
+   "title": "Kadastrinių matavimų ir kadastrinių bylų parengimo paslaugos",
+   "buyer": "Valstybės įmonė Valstybinių miškų urėdija (PV)",
+   "buyer_country": "LT",
+   "published": "2026-12-04",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/845147-2026",
+   "cpv_label": "Services cadastraux",
+   "countries": [
+    "LT"
+   ],
+   "cpv": [
+    "71354300"
+   ],
+   "deadline": "2032-01-20",
+   "value": 1300000.0,
+   "currency": "EUR",
+   "winners": [],
+   "description": "Perkamos kadastrinių matavimų ir kadastrinių bylų parengimo paslaugos",
+   "status": "",
+   "first_seen": "2026-12-04T15:42:58+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Mesures cadastrales et dossiers cadastraux pour les forêts publiques lituaniennes",
+    "summary": "Réalisation de mesures cadastrales et préparation de dossiers cadastraux pour les forêts d'État de Lituanie.",
+    "why": "",
+    "industries": [
+     "foncier",
+     "foret_environnement"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-04T15:42:58+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:844691-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "844691-2026",
+   "notice_type": "cn-standard",
+   "title": "Wykonanie dokumentacji projektowej dla zadania pn.: „Zapewnienie bezpieczeństwa powodziowego powiatu kędzierzyńsko-kozielskiego poprzez budowę, rozbudowę i modernizację obwałowań rzeki Odry na odcinku od m. Dziergowice do m. Kędzierzyn-Koźle – prace przygotowawcze”",
+   "buyer": "Państwowe Gospodarstwo Wodne Wody Polskie",
+   "buyer_country": "PL",
+   "published": "2026-12-04",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/844691-2026",
+   "cpv_label": "Services de conception technique pour la construction d'ouvrages de génie civil",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71322000",
+    "71352000",
+    "71354000",
+    "71355000",
+    "71351900",
+    "71313000"
+   ],
+   "deadline": "2027-01-05",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Przedmiotem zamówienia jest usługa polegająca na wykonaniu dokumentacji projektowej dla Zadania pn.: „Zapewnienie bezpieczeństwa powodziowego powiatu kędzierzyńsko-kozielskiego poprzez budowę, rozbudowę i modernizację obwałowań rzeki Odry na odcinku od m. Dziergowice do m. Kędzierzyn-Koźle – prace przygotowawcze” (dalej jako „Zadanie”) wraz z uzyskaniem wszystkich niezbędnych opinii/uzgodnień/pozwoleń/decyzji oraz pełnieniem nadzoru autorskiego, umożliwiających wykonanie na jej podstawie robót budowlanych. Zakres inwestycji obejmuje zaprojektowanie prawostronnego obwałowania celem pełnego…",
+   "status": "",
+   "first_seen": "2026-12-04T15:42:58+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Étude de conception de digues anti-inondation sur l'Oder (Pologne)",
+    "summary": "Élaboration de la documentation de conception pour la construction et la modernisation de digues sur l'Oder, powiat de Kędzierzyn-Koźle, avec supervision des travaux.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-04T15:42:58+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:844042-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "844042-2026",
+   "notice_type": "cn-standard",
+   "title": "GN26C11 - ACCORD CADRE POUR PRESTATIONS TOPOGRAPHIQUES ET FONCIERES",
+   "buyer": "Communauté d'agglomération du Grand Narbonne",
+   "buyer_country": "FR",
+   "published": "2026-12-04",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/844042-2026",
+   "cpv_label": "Services topographiques",
+   "countries": [
+    "FR"
+   ],
+   "cpv": [
+    "71351810",
+    "71354100"
+   ],
+   "deadline": "2027-01-06",
+   "value": 800000.0,
+   "currency": "EUR",
+   "winners": [],
+   "description": "Consultation lancée par un groupement de commandes. L'accord-cadre sera exécuté par l'émission de bons de commande. Chaque lot fera l'objet d'une attribution séparée. Les prestations sont réglées par des prix unitaires. Les montants estimatifs sont indicatifs et comprennent la totalité des périodes de reconduction",
+   "status": "",
+   "first_seen": "2026-12-04T15:42:58+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Accord-cadre de prestations topographiques et foncières pour le Grand Narbonne",
+    "summary": "Prestations topographiques et foncières pour la Communauté d'agglomération du Grand Narbonne, exécutées par bons de commande, France.",
+    "why": "",
+    "industries": [
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-04T15:42:58+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:843901-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "843901-2026",
+   "notice_type": "can-standard",
+   "title": "Bereitstellung von 360-Grad Straßenpanoramabildern inkl. eines webbasierten Präsentationssystems",
+   "buyer": "Rhein-Sieg-Kreis",
+   "buyer_country": "DE",
+   "published": "2026-12-04",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/843901-2026",
+   "cpv_label": "Services d'établissement de cartes",
+   "countries": [
+    "DE"
+   ],
+   "cpv": [
+    "71354000",
+    "72319000",
+    "71250000",
+    "71631480"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Erstellung einer objektiven digitalen Ansicht des öffentlichen Raums auf Straßenniveau im Rhein-Sieg-Kreis mittels 360° Panoramafotos und entsprechender Software zur Nutzung der Daten.",
+   "status": "",
+   "first_seen": "2026-12-04T15:42:58+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "cartographie",
+    "title_fr": "Images panoramiques 360° des rues et système de présentation web (Rhein-Sieg-Kreis)",
+    "summary": "Création d'une vue numérique à hauteur de rue du territoire du Rhein-Sieg-Kreis via photos panoramiques 360° et logiciel de présentation, Allemagne.",
+    "why": "Cartographie street-level hors cœur de l'offre satellite Airbus ; signal de demande en données visuelles du territoire.",
+    "industries": [
+     "infrastructures",
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-04T15:42:58+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:843697-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "843697-2026",
+   "notice_type": "cn-standard",
+   "title": "Înregistrare sistematică a imobilelor în sistemul integrat de cadastru și carte funciară și realizarea unui GIS în baza înregistrării sistematice în Comuna Florești, județul Mehedinți",
+   "buyer": "COMUNA FLORESTI (Primaria Comunei Floresti)",
+   "buyer_country": "RO",
+   "published": "2026-12-04",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/843697-2026",
+   "cpv_label": "Services cadastraux",
+   "countries": [
+    "RO"
+   ],
+   "cpv": [
+    "71354300",
+    "72311100"
+   ],
+   "deadline": "2026-08-26",
+   "value": 3638675.0,
+   "currency": "RON",
+   "winners": [],
+   "description": "Obiectul acestei proceduri il reprezintă atribuirea contractului de achiziție privind realizarea serviciilor de înregistrare sistematică în Sistemul Integrat de Cadastru și Carte Funciara a tuturor imobilelor de pe raza UAT Comuna Floresti, judetul Mehedinti, preluate din Regulamentul privind realizarea, verificarea și recepția lucrărilor sistematice de cadastru și înscrierea din oficiu a imobilelor în cartea funciara aprobat prin Ordinului directorului general al ANCPI nr. 1/2020, cu modificările ulterioare precum și servicii de realizare a unei aplicații tip baza de date ce va include…",
+   "status": "",
+   "first_seen": "2026-12-04T15:42:58+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Enregistrement cadastral systématique et SIG pour la commune de Florești (Roumanie)",
+    "summary": "Services d'enregistrement systématique des biens au cadastre et création d'une base de données SIG pour la commune de Florești, Roumanie.",
+    "why": "",
+    "industries": [
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-04T15:42:58+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:843424-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "843424-2026",
+   "notice_type": "cn-standard",
+   "title": "Accords-cadres portant sur la réalisation de missions de géomètres et repérage des réseaux pour 1001 Vies Habitat",
+   "buyer": "1001 VIES HABITAT",
+   "buyer_country": "FR",
+   "published": "2026-12-04",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/843424-2026",
+   "cpv_label": "Services d'arpentage",
+   "countries": [
+    "FR"
+   ],
+   "cpv": [
+    "71355000",
+    "71351810",
+    "71354300",
+    "71354100"
+   ],
+   "deadline": "2027-01-07",
+   "value": 2410000.0,
+   "currency": "EUR",
+   "winners": [],
+   "description": "Missions de géomètres et repérage des réseaux sur le patrimoine de 1001 VIES HABITAT.",
+   "status": "",
+   "first_seen": "2026-12-04T15:42:58+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Accords-cadres de missions de géomètres pour 1001 Vies Habitat",
+    "summary": "Missions de géomètres et de repérage des réseaux sur le patrimoine immobilier de 1001 Vies Habitat, en France.",
+    "why": "",
+    "industries": [
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-04T15:42:58+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:842935-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "842935-2026",
+   "notice_type": "cn-standard",
+   "title": "Uzavření rámcové dohody na poskytování služeb v souvislosti s pořízením leteckých měřických snímků ČR v letech 2027 a 2028",
+   "buyer": "ČR – Český úřad zeměměřický a katastrální",
+   "buyer_country": "CZ",
+   "published": "2026-12-04",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/842935-2026",
+   "cpv_label": "Services de cartographie aérienne",
+   "countries": [
+    "CZ"
+   ],
+   "cpv": [
+    "71354200"
+   ],
+   "deadline": "2027-01-04",
+   "value": 19834000.0,
+   "currency": "CZK",
+   "winners": [],
+   "description": "Předmětem veřejné zakázky je uzavření rámcové dohody na poskytování služeb při pořízení digitálních barevných leteckých měřických snímků a digitálních leteckých měřických snímků v blízkém infračerveném pásmu pro celé území České republiky v letech 2027 a 2028.",
+   "status": "",
+   "first_seen": "2026-12-04T15:42:58+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "aerien_lidar",
+    "title_fr": "Accord-cadre de prises de vues aériennes nationales de la Tchéquie 2027-2028",
+    "summary": "Acquisition de photographies aériennes numériques couleur et proche infrarouge sur l'ensemble du territoire tchèque pour 2027 et 2028.",
+    "why": "Programme national de photos aériennes, concurrence potentielle avec offres aériennes plutôt que satellitaires d'Airbus.",
+    "industries": [
+     "foncier",
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-04T15:42:58+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07cad0:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "114952-2026",
+   "notice_type": "",
+   "title": "GIS Software",
+   "buyer": "Delta Housing Limited",
+   "buyer_country": "GB",
+   "published": "2026-12-04",
+   "url": "",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "48000000"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [
+    "ESRI (UK) LIMITED"
+   ],
+   "description": "Geographic Information System (GIS)\nsoftware and associated licences",
+   "status": "",
+   "first_seen": "2026-12-04T15:42:58+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "cartographie",
+    "title_fr": "Logiciel SIG et licences associées pour Delta Housing (Royaume-Uni)",
+    "summary": "Fourniture d'un logiciel de système d'information géographique (SIG) et des licences associées pour Delta Housing, Royaume-Uni.",
+    "why": "Achat de logiciel SIG remporté par ESRI UK, hors offre directe de données Airbus.",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-04T15:42:58+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07c7a8:open",
+   "source": "fts",
+   "kind": "open",
+   "notice": "115174-2026",
+   "notice_type": "UK4",
+   "title": "SSSI Tenure Identification and Mapping for 2026 Surveys",
+   "buyer": "Natural England",
+   "buyer_country": "GB",
+   "published": "2026-12-04",
+   "url": "https://www.find-tender.service.gov.uk/Notice/115174-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "71354100",
+    "72313000",
+    "72314000"
+   ],
+   "deadline": "2026-12-15",
+   "value": 40000.0,
+   "currency": "GBP",
+   "winners": [],
+   "description": "In order to arrange a SSSI monitoring survey, Natural England contacts all owners of land within the site boundaries and requests permission to access their land where it falls within the SSSI. We also aim to contact all occupiers of land within the SSSI, where we have their contact details, to inform them of our intention to survey and ask for their cooperation. The first step in this process is identifying the landowner and, where relevant, the occupier (jointly referred to as the landholders) and their associated contact details.\nThis contract will identify the landholders and their…",
+   "status": "",
+   "first_seen": "2026-12-02T02:39:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Identification des propriétaires fonciers pour les levés SSSI (Natural England)",
+    "summary": "Identification des propriétaires et occupants de terrains inclus dans des sites d'intérêt scientifique particulier (SSSI) en vue d'enquêtes de terrain, Royaume-Uni.",
+    "why": "",
+    "industries": [
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-02T02:39:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
   {
    "id": "ted:842332-2026",
    "source": "ted",
@@ -251,6 +989,213 @@
     "fit": "faible"
    },
    "analysed_at": "2026-12-03T07:40:28+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07ca10:planned",
+   "source": "fts",
+   "kind": "planned",
+   "notice": "114591-2026",
+   "notice_type": "UK2",
+   "title": "UKSAC26_0004 NSpOC MSH UK2 Notice",
+   "buyer": "Department for Business, Innovation, Science & Trade",
+   "buyer_country": "GB",
+   "published": "2026-12-03",
+   "url": "https://www.find-tender.service.gov.uk/Notice/114591-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "72212100"
+   ],
+   "deadline": "",
+   "value": 2284300.0,
+   "currency": "GBP",
+   "winners": [],
+   "description": "Space Commercial will shortly be opening a planned competition for software development and maintenance support for the National Space Operations Centre's (NSpOC) Monitor Space Hazards service: https://www.monitor-space-hazards.service.gov.uk/\nNSpOC requires a provider to take on, operate, support and continuously improve the live Monitor Space Hazards platfrom from 1st April 2027. The provider shall sustain existing services without avoidable disruption, complete an orderly transition from the incumbent and deliver prioritised capability across conjunction, re-entry, UK licensed object…",
+   "status": "",
+   "first_seen": "2026-12-04T15:42:58+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "spatial",
+    "title_fr": "Soutien logiciel pour la surveillance des risques spatiaux (NSpOC, Royaume-Uni)",
+    "summary": "Développement et maintenance de la plateforme Monitor Space Hazards du centre national des opérations spatiales britannique pour les conjonctions, rentrées et objets licenciés, à partir d'avril 2027.",
+    "why": "Service de surveillance spatiale (SSA), domaine où Airbus Defence and Space dispose de capacités et pourrait candidater.",
+    "industries": [
+     "defense",
+     "securite"
+    ],
+    "fit": "moyenne"
+   },
+   "analysed_at": "2026-12-04T15:42:58+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07966a:open",
+   "source": "fts",
+   "kind": "open",
+   "notice": "114685-2026",
+   "notice_type": "UK4",
+   "title": "Satellite-Enabled Heat and Humidity Risk Management for NHS Estates",
+   "buyer": "Department for Science, Innovation & Technology",
+   "buyer_country": "GB",
+   "published": "2026-12-03",
+   "url": "https://www.find-tender.service.gov.uk/Notice/114685-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "34712000",
+    "34712100",
+    "73000000",
+    "73300000",
+    "48000000",
+    "48420000"
+   ],
+   "deadline": "2026-12-30",
+   "value": 1250000.0,
+   "currency": "GBP",
+   "winners": [],
+   "description": "The UK Space Agency (UKSA) is seeking innovative proposals to research, develop and demonstrate satellite-enabled approaches to identifying, assessing and predicting heat and humidity risks across NHS estates. The competition will fund research and development addressing specific technical uncertainties in translating satellite-derived environmental information into reliable, actionable intelligence for NHS estates and facilities management.\nSuccessful projects will work with participating NHS Trusts, relevant national NHS stakeholders and strategic partners to assess how satellite-derived…",
+   "status": "",
+   "first_seen": "2026-11-28T16:24:55+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "environnement_climat",
+    "title_fr": "Gestion par satellite des risques de chaleur et d'humidité pour les sites du NHS",
+    "summary": "Appel à projets de R&D financé par l'UK Space Agency pour développer des méthodes satellitaires d'identification et de prévision des risques de chaleur et d'humidité sur le patrimoine immobilier du NHS.",
+    "why": "Signal d'intérêt public pour l'exploitation de données satellitaires d'observation de la Terre dans la gestion des risques climatiques des infrastructures.",
+    "industries": [
+     "infrastructures",
+     "foret_environnement"
+    ],
+    "fit": "moyenne"
+   },
+   "analysed_at": "2026-11-28T16:24:55+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07863b:planned",
+   "source": "fts",
+   "kind": "planned",
+   "notice": "114749-2026",
+   "notice_type": "UK2",
+   "title": "BSC Charts Market Engagement Survey",
+   "buyer": "Home Office",
+   "buyer_country": "GB",
+   "published": "2026-12-03",
+   "url": "https://www.find-tender.service.gov.uk/Notice/114749-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "22114300",
+    "34511100",
+    "34933000"
+   ],
+   "deadline": "",
+   "value": 660000.0,
+   "currency": "GBP",
+   "winners": [],
+   "description": "The Border Security Command (BSC) have a requirement for chart provisions for their Cutter and Coastal Patrol Vessel fleet.\nIt is likely that the Specification of Requirements (SOR) will include the following key areas for 4 Cutters and 6 CPVs over a three (3) year period, with the option of two 1-year extensions. They are:\na.\tProvision of ENCs covering the United Kingdom Territorial Waters, Exclusive Economic Zone, and the near continent as required.\nb.\tProvision of Digital Navigation Publications covering the United Kingdom Territorial Waters, Exclusive Economic Zone, and the near…",
+   "status": "",
+   "first_seen": "2026-10-27T09:45:22+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "defense_securite",
+    "title_fr": "Consultation du marché sur les cartes marines des patrouilleurs du Border Security Command",
+    "summary": "Cartes électroniques de navigation et publications numériques pour 4 patrouilleurs et 6 vedettes côtières, sur trois ans plus deux options d'un an.",
+    "why": "Cartes marines officielles pour une flotte de garde-côtes, hors offre d'imagerie Airbus.",
+    "industries": [
+     "securite",
+     "maritime"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-10-27T12:08:11+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-06ba7f:open",
+   "source": "fts",
+   "kind": "open",
+   "notice": "114726-2026",
+   "notice_type": "UK4",
+   "title": "PSS & Optical Fibre Cable Installation And Maintenance Contract",
+   "buyer": "London Borough of Hackney",
+   "buyer_country": "GB",
+   "published": "2026-12-03",
+   "url": "https://www.find-tender.service.gov.uk/Notice/114726-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "50600000"
+   ],
+   "deadline": "2027-01-20",
+   "value": 17100000.0,
+   "currency": "GBP",
+   "winners": [],
+   "description": "Opportunity: PSS & Optical Fibre Installation and Maintenance Contract Buyer: London Borough of Hackney Estimated Value: £17.1 Million (exc. VAT). Contract Term: 3 years (with options to extend by up to a further 4 years in 2 X 2-year Extensions). Project Overview: The London Borough of Hackney is seeking a single, suitably qualified contractor to deliver an integrated service for the installation, upgrade, and planned/reactive maintenance of its Public Space Surveillance (PSS) systems and extensive subterranean private optical fibre network. The council’s surveillance infrastructure…",
+   "status": "",
+   "first_seen": "2026-12-04T15:42:58+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "defense_securite",
+    "title_fr": "Installation et maintenance de vidéosurveillance publique et de fibre optique (Hackney)",
+    "summary": "Installation, mise à niveau et maintenance des systèmes de vidéosurveillance publique et du réseau de fibre optique privé du borough de Hackney, 3 ans + options.",
+    "why": "",
+    "industries": [
+     "securite",
+     "connectivite"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-04T15:42:58+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-02874b:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "114635-2026",
+   "notice_type": "",
+   "title": "OO-Services-Provision of Ordnance Survey Geospatial Data - Multi Site 0429",
+   "buyer": "Scotland Gas Networks (SGN)",
+   "buyer_country": "GB",
+   "published": "2026-12-03",
+   "url": "",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "72300000"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Provision of Ordnance Survey Geospatial Data",
+   "status": "",
+   "first_seen": "2026-12-04T15:42:58+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "cartographie",
+    "title_fr": "Fourniture de données géospatiales Ordnance Survey pour un réseau gazier",
+    "summary": "Fourniture de données cartographiques Ordnance Survey pour plusieurs sites du réseau de gaz de Scotland Gas Networks, Royaume-Uni.",
+    "why": "Achat de données cartographiques de référence nationale, en dehors de l'offre d'imagerie satellite Airbus.",
+    "industries": [
+     "infrastructures",
+     "ogme"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-04T15:42:58+01:00",
    "analysis_model": "claude_cli:sonnet"
   },
   {
@@ -1272,47 +2217,6 @@
     "summary": "Service géré de support, maintenance et mises à jour pour une installation GIS basée sur ArcGIS Enterprise et FME Flow, Royaume-Uni.",
     "why": "Marché de maintenance logicielle SIG, signal de marché GIS hors offre directe Airbus.",
     "industries": [],
-    "fit": "faible"
-   },
-   "analysed_at": "2026-12-02T02:39:02+01:00",
-   "analysis_model": "claude_cli:sonnet"
-  },
-  {
-   "id": "fts:ocds-h6vhtk-07c7a8:open",
-   "source": "fts",
-   "kind": "open",
-   "notice": "113479-2026",
-   "notice_type": "UK4",
-   "title": "SSSI Tenure Identification and Mapping for 2026 Surveys",
-   "buyer": "Natural England",
-   "buyer_country": "GB",
-   "published": "2026-12-01",
-   "url": "https://www.find-tender.service.gov.uk/Notice/113479-2026",
-   "cpv_label": "",
-   "countries": [
-    "GB"
-   ],
-   "cpv": [
-    "71354100",
-    "72313000",
-    "72314000"
-   ],
-   "deadline": "2026-12-15",
-   "value": 40000.0,
-   "currency": "GBP",
-   "winners": [],
-   "description": "In order to arrange a SSSI monitoring survey, Natural England contacts all owners of land within the site boundaries and requests permission to access their land where it falls within the SSSI. We also aim to contact all occupiers of land within the SSSI, where we have their contact details, to inform them of our intention to survey and ask for their cooperation. The first step in this process is identifying the landowner and, where relevant, the occupier (jointly referred to as the landholders) and their associated contact details.  \nThis contract will identify the landholders and their…",
-   "status": "",
-   "first_seen": "2026-12-02T02:39:02+01:00",
-   "analysis": {
-    "relevant": false,
-    "segment": "cartographie",
-    "title_fr": "Identification des propriétaires fonciers pour les levés SSSI (Natural England)",
-    "summary": "Identification des propriétaires et occupants de terrains inclus dans des sites d'intérêt scientifique particulier (SSSI) en vue d'enquêtes de terrain, Royaume-Uni.",
-    "why": "",
-    "industries": [
-     "foncier"
-    ],
     "fit": "faible"
    },
    "analysed_at": "2026-12-02T02:39:02+01:00",
@@ -2410,51 +3314,6 @@
     "fit": "faible"
    },
    "analysed_at": "2026-11-27T17:33:27+01:00",
-   "analysis_model": "claude_cli:sonnet"
-  },
-  {
-   "id": "fts:ocds-h6vhtk-07966a:open",
-   "source": "fts",
-   "kind": "open",
-   "notice": "112763-2026",
-   "notice_type": "UK4",
-   "title": "Satellite-Enabled Heat and Humidity Risk Management for NHS Estates",
-   "buyer": "Department for Science, Innovation & Technology",
-   "buyer_country": "GB",
-   "published": "2026-11-27",
-   "url": "https://www.find-tender.service.gov.uk/Notice/112763-2026",
-   "cpv_label": "",
-   "countries": [
-    "GB"
-   ],
-   "cpv": [
-    "34712000",
-    "34712100",
-    "73000000",
-    "73300000",
-    "48000000",
-    "48420000"
-   ],
-   "deadline": "2026-12-30",
-   "value": 1250000.0,
-   "currency": "GBP",
-   "winners": [],
-   "description": "The UK Space Agency (UKSA) is seeking innovative proposals to research, develop and demonstrate satellite-enabled approaches to identifying, assessing and predicting heat and humidity risks across NHS estates. The competition will fund research and development addressing specific technical uncertainties in translating satellite-derived environmental information into reliable, actionable intelligence for NHS estates and facilities management.\nSuccessful projects will work with participating NHS Trusts, relevant national NHS stakeholders and strategic partners to assess how satellite-derived…",
-   "status": "",
-   "first_seen": "2026-11-28T16:24:55+01:00",
-   "analysis": {
-    "relevant": true,
-    "segment": "environnement_climat",
-    "title_fr": "Gestion par satellite des risques de chaleur et d'humidité pour les sites du NHS",
-    "summary": "Appel à projets de R&D financé par l'UK Space Agency pour développer des méthodes satellitaires d'identification et de prévision des risques de chaleur et d'humidité sur le patrimoine immobilier du NHS.",
-    "why": "Signal d'intérêt public pour l'exploitation de données satellitaires d'observation de la Terre dans la gestion des risques climatiques des infrastructures.",
-    "industries": [
-     "infrastructures",
-     "foret_environnement"
-    ],
-    "fit": "moyenne"
-   },
-   "analysed_at": "2026-11-28T16:24:55+01:00",
    "analysis_model": "claude_cli:sonnet"
   },
   {
@@ -19978,47 +20837,6 @@
     "fit": "moyenne"
    },
    "analysed_at": "2026-10-27T09:32:53+01:00",
-   "analysis_model": "claude_cli:sonnet"
-  },
-  {
-   "id": "fts:ocds-h6vhtk-07863b:planned",
-   "source": "fts",
-   "kind": "planned",
-   "notice": "096392-2026",
-   "notice_type": "UK2",
-   "title": "BSC Charts Market Engagement Survey",
-   "buyer": "Home Office",
-   "buyer_country": "GB",
-   "published": "2026-10-13",
-   "url": "https://www.find-tender.service.gov.uk/Notice/096392-2026",
-   "cpv_label": "",
-   "countries": [
-    "GB"
-   ],
-   "cpv": [
-    "34933000",
-    "34511100"
-   ],
-   "deadline": "",
-   "value": 660000.0,
-   "currency": "GBP",
-   "winners": [],
-   "description": "The Border Security Command (BSC) have a requirement for chart provisions for their Cutter and Coastal Patrol Vessel fleet.\nIt is likely that the Statement of Requirements (SOR) will include works spread across the following key areas for 4 Cutters and 6 CPVs over a three (3) year period, with the option of two 1-year extensions. They are:\na.\tProvision of ENCs covering the United Kingdom Territorial Waters, Exclusive Economic Zone, and the near continent as required.\nb.\tProvision of Digital Navigation Publications covering the United Kingdom Territorial Waters, Exclusive Economic Zone, and…",
-   "status": "",
-   "first_seen": "2026-10-27T09:45:22+01:00",
-   "analysis": {
-    "relevant": false,
-    "segment": "defense_securite",
-    "title_fr": "Consultation du marché sur les cartes marines des patrouilleurs du Border Security Command",
-    "summary": "Cartes électroniques de navigation et publications numériques pour 4 patrouilleurs et 6 vedettes côtières, sur trois ans plus deux options d'un an.",
-    "why": "Cartes marines officielles pour une flotte de garde-côtes, hors offre d'imagerie Airbus.",
-    "industries": [
-     "securite",
-     "maritime"
-    ],
-    "fit": "faible"
-   },
-   "analysed_at": "2026-10-27T12:08:11+01:00",
    "analysis_model": "claude_cli:sonnet"
   },
   {
