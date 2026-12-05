@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-04T15:27:54+01:00",
+ "updated_at": "2026-12-05T16:21:28+01:00",
  "last_run": {
-  "created": 426,
-  "analysed": 111,
-  "merged": 29,
+  "created": 364,
+  "analysed": 101,
+  "merged": 39,
   "error": "budget de temps atteint (15 min) : 10 sujets reportés au prochain passage",
-  "cost_usd": 2.2349
+  "cost_usd": 2.3669
  },
  "stories": [
   {
@@ -192983,7 +192983,10 @@
     "7909e2ff62676b4e",
     "9d827ba0c7f4d8f4",
     "86bc9b3b6bb0a69e",
-    "d41e2b37f7a80150"
+    "d41e2b37f7a80150",
+    "05f5055f452f35b0",
+    "568b6059c33c2f78",
+    "547015d4ce72b629"
    ],
    "analysis": {
     "relevant": true,
@@ -200839,12 +200842,30 @@
   {
    "id": "sd66cc6a0921ac805",
    "item_ids": [
-    "d66cc6a0921ac805"
+    "d66cc6a0921ac805",
+    "e2e7f890b7ae6d75"
    ],
-   "analysis": {},
-   "analysed_at": "",
-   "analysed_size": 0,
-   "analysis_model": ""
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Isar Aerospace vise une fusée super lourde après son premier vol orbital",
+    "summary": "Après son premier lancement orbital réussi, l'allemand Isar Aerospace lance la production en série et prévoit une fusée super lourde.",
+    "why": "Un nouvel acteur européen du lancement renforce la concurrence face à Ariane et SpaceX pour les satellites d'observation.",
+    "tabs": [
+     "concurrents"
+    ],
+    "themes": [
+     "lancements",
+     "produits"
+    ],
+    "industries": [],
+    "countries": [
+     "DE"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 2,
+   "analysis_model": "claude_cli:sonnet"
   },
   {
    "id": "s6404a39606f6ea35",
@@ -200895,12 +200916,25 @@
   {
    "id": "s461b65a077a22432",
    "item_ids": [
-    "461b65a077a22432"
+    "461b65a077a22432",
+    "d7b1db74ff181833"
    ],
-   "analysis": {},
-   "analysed_at": "",
-   "analysed_size": 0,
-   "analysis_model": ""
+   "analysis": {
+    "relevant": false,
+    "title_fr": "Action AST SpaceMobile en forte fluctuation",
+    "summary": "Le cours d'AST SpaceMobile a bondi de 28% en une semaine avant de reculer de 5,7% à 28,65$ aux États-Unis.",
+    "why": "",
+    "tabs": [],
+    "themes": [],
+    "industries": [],
+    "countries": [
+     "US"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 2,
+   "analysis_model": "claude_cli:sonnet"
   },
   {
    "id": "s73e7da12beada5f7",
@@ -201053,7 +201087,9 @@
     "0e8927a768e594cd",
     "a5e3336e29869839",
     "e418c8e42f5091dd",
-    "f9d66f89d801ac9f"
+    "f9d66f89d801ac9f",
+    "6d2a4660b4c2960a",
+    "d365f4e5290211e0"
    ],
    "analysis": {
     "relevant": true,
@@ -202572,63 +202608,6 @@
    "analysis_model": "claude_cli:sonnet"
   },
   {
-   "id": "s66bc3cd8e953bf77",
-   "item_ids": [
-    "66bc3cd8e953bf77",
-    "6972c234440b4efa",
-    "fccab7f24a897207"
-   ],
-   "analysis": {
-    "relevant": true,
-    "title_fr": "Fusion SpaceX-Tesla : un vote à 50% et deux obstacles majeurs",
-    "summary": "Le projet de fusion entre SpaceX et Tesla doit franchir un vote nécessitant 50% d'approbation et fait face à deux obstacles majeurs.",
-    "why": "Une fusion SpaceX-Tesla renforcerait les moyens financiers d'un concurrent majeur dans le spatial.",
-    "tabs": [
-     "concurrents"
-    ],
-    "themes": [
-     "financements"
-    ],
-    "industries": [],
-    "countries": [
-     "US"
-    ],
-    "impact": "moyen"
-   },
-   "analysed_at": "2026-12-03T07:24:30+01:00",
-   "analysed_size": 1,
-   "analysis_model": "claude_cli:sonnet"
-  },
-  {
-   "id": "sd486ac3ae7cb13bc",
-   "item_ids": [
-    "d486ac3ae7cb13bc",
-    "04e8e37963ea8582",
-    "e973b9ad0ab3c874"
-   ],
-   "analysis": {
-    "relevant": true,
-    "title_fr": "Le pétrole prolonge sa hausse face aux craintes d'attaques dans le Golfe",
-    "summary": "Les prix du pétrole progressent pour la troisième journée consécutive, portés par les craintes d'attaques contre le transport maritime dans le Golfe.",
-    "why": "La montée des tensions maritimes dans le Golfe accroît la demande de surveillance satellite du trafic pétrolier.",
-    "tabs": [
-     "geopolitique"
-    ],
-    "themes": [
-     "ressources"
-    ],
-    "industries": [
-     "maritime",
-     "ogme"
-    ],
-    "countries": [],
-    "impact": "moyen"
-   },
-   "analysed_at": "2026-12-03T07:24:30+01:00",
-   "analysed_size": 1,
-   "analysis_model": "claude_cli:sonnet"
-  },
-  {
    "id": "s55645e66d1969a88",
    "item_ids": [
     "55645e66d1969a88"
@@ -202861,11 +202840,12 @@
    ],
    "analysis": {
     "relevant": true,
-    "title_fr": "AT&T demande à la FCC d'examiner l'accord SpaceX-Grain",
-    "summary": "AT&T a exhorté la FCC à examiner de près l'accord entre SpaceX et l'opérateur de spectre Grain.",
-    "why": "L'accès au spectre pour la connectivité satellite de SpaceX impacte la concurrence dans les services de connectivité sécurisée.",
+    "title_fr": "AT&T demande à la FCC d'examiner le rachat de spectre à 8 Md$ de Starlink Mobile",
+    "summary": "AT&T presse le régulateur américain FCC d'examiner attentivement l'accord de 8 milliards de dollars entre SpaceX et Grain pour du spectre destiné à Starlink Mobile.",
+    "why": "Bataille réglementaire autour du spectre qui pourrait freiner ou favoriser l'expansion de Starlink Mobile, concurrent en connectivité directe au mobile.",
     "tabs": [
-     "concurrents"
+     "concurrents",
+     "economie"
     ],
     "themes": [
      "reglementation"
@@ -202876,10 +202856,10 @@
     "countries": [
      "US"
     ],
-    "impact": "faible"
+    "impact": "moyen"
    },
-   "analysed_at": "2026-12-03T07:24:30+01:00",
-   "analysed_size": 1,
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 3,
    "analysis_model": "claude_cli:sonnet"
   },
   {
@@ -202990,13 +202970,14 @@
   {
    "id": "s637c8ce98bf450c5",
    "item_ids": [
-    "637c8ce98bf450c5"
+    "637c8ce98bf450c5",
+    "5cdad1bc92044963"
    ],
    "analysis": {
     "relevant": true,
-    "title_fr": "Conseil Recherche et Espace de l'UE : FP10, EIA et EUSPA à l'ordre du jour",
-    "summary": "Le Conseil Recherche et Espace de l'Union européenne a abordé le programme FP10, l'Espace d'innovation européen (EIA) et l'agence EUSPA.",
-    "why": "Ces discussions influencent les budgets et la réglementation européenne du secteur spatial, dont dépend Airbus Defence and Space.",
+    "title_fr": "Le Conseil européen Recherche et Espace discute du FP10, de l'EIA et de l'avenir de l'EUSPA",
+    "summary": "Les ministres européens de la Recherche et de l'Espace ont examiné les propositions sur le programme FP10, l'Agence européenne de l'innovation et une réforme de l'EUSPA.",
+    "why": "Ces décisions structureront les budgets et l'organisation des programmes spatiaux européens dont dépend l'écosystème industriel, y compris Airbus.",
     "tabs": [
      "economie"
     ],
@@ -203008,8 +202989,8 @@
     "countries": [],
     "impact": "moyen"
    },
-   "analysed_at": "2026-12-03T07:24:30+01:00",
-   "analysed_size": 1,
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 2,
    "analysis_model": "claude_cli:sonnet"
   },
   {
@@ -203871,7 +203852,16 @@
     "9323b37ef8c9f287",
     "158c97760f7fae82",
     "dfa52b20a1213f95",
-    "8d9203733c840b50"
+    "8d9203733c840b50",
+    "66a3fe051182eea4",
+    "6930c3a776910ab7",
+    "32d457e6b40afd6a",
+    "7c44737b6c659719",
+    "291fc14102e786a0",
+    "e9cdc678c6f36df2",
+    "4123003ab02e47fb",
+    "9132ced8b67eeb41",
+    "43b4bcaf33cd973a"
    ],
    "analysis": {
     "relevant": true,
@@ -204061,42 +204051,6 @@
    "analysis_model": "claude_cli:sonnet"
   },
   {
-   "id": "s66a3fe051182eea4",
-   "item_ids": [
-    "66a3fe051182eea4",
-    "6930c3a776910ab7",
-    "32d457e6b40afd6a",
-    "7c44737b6c659719",
-    "291fc14102e786a0",
-    "e9cdc678c6f36df2",
-    "4123003ab02e47fb",
-    "9132ced8b67eeb41"
-   ],
-   "analysis": {
-    "relevant": true,
-    "title_fr": "Le bilan des inondations au Népal atteint 5366 morts",
-    "summary": "Le bilan officiel des inondations himalayennes au Népal passe à 5366 morts après trois mois de recherches sur les disparus.",
-    "why": "Catastrophe climatique majeure illustrant le besoin de cartographie satellite pour la gestion de crise et la reconstruction.",
-    "tabs": [
-     "geopolitique"
-    ],
-    "themes": [
-     "crises"
-    ],
-    "industries": [
-     "foret_environnement",
-     "infrastructures"
-    ],
-    "countries": [
-     "NP"
-    ],
-    "impact": "moyen"
-   },
-   "analysed_at": "2026-12-04T15:27:54+01:00",
-   "analysed_size": 2,
-   "analysis_model": "claude_cli:sonnet"
-  },
-  {
    "id": "s7ba4b1c5c02b23e2",
    "item_ids": [
     "7ba4b1c5c02b23e2",
@@ -204126,38 +204080,6 @@
    },
    "analysed_at": "2026-12-04T15:27:54+01:00",
    "analysed_size": 2,
-   "analysis_model": "claude_cli:sonnet"
-  },
-  {
-   "id": "s14ab022bf2571f8e",
-   "item_ids": [
-    "14ab022bf2571f8e",
-    "e2771a41ed400824",
-    "8d4aa2fa25960ee3",
-    "5bf96db8f7ad8474"
-   ],
-   "analysis": {
-    "relevant": true,
-    "title_fr": "Liban : le Hezbollah de plus en plus isolé malgré les manifestations de soutien",
-    "summary": "Malgré les manifestations de ses partisans, le Hezbollah apparaît de plus en plus isolé après le renvoi du dossier des explosifs saisis par l'armée libanaise devant la justice.",
-    "why": "L'affaiblissement politique du Hezbollah influence la stabilité régionale suivie par les acteurs sécurité et défense.",
-    "tabs": [
-     "geopolitique"
-    ],
-    "themes": [
-     "conflits"
-    ],
-    "industries": [
-     "defense",
-     "securite"
-    ],
-    "countries": [
-     "LB"
-    ],
-    "impact": "faible"
-   },
-   "analysed_at": "2026-12-03T07:24:30+01:00",
-   "analysed_size": 1,
    "analysis_model": "claude_cli:sonnet"
   },
   {
@@ -204621,16 +204543,6 @@
    "analysis_model": ""
   },
   {
-   "id": "s568b6059c33c2f78",
-   "item_ids": [
-    "568b6059c33c2f78"
-   ],
-   "analysis": {},
-   "analysed_at": "",
-   "analysed_size": 0,
-   "analysis_model": ""
-  },
-  {
    "id": "sf5e0f699cec58785",
    "item_ids": [
     "f5e0f699cec58785"
@@ -204893,12 +204805,31 @@
    "id": "sde371bbd199d5667",
    "item_ids": [
     "de371bbd199d5667",
-    "6de20af3fb773a50"
+    "6de20af3fb773a50",
+    "ef19b5ed1de6d24f"
    ],
-   "analysis": {},
-   "analysed_at": "",
-   "analysed_size": 0,
-   "analysis_model": ""
+   "analysis": {
+    "relevant": true,
+    "title_fr": "L'Indonésie annonce un gisement de terres rares estimé à plus de 200 milliards de dollars",
+    "summary": "L'Indonésie a découvert d'importants gisements de terres rares, évalués à plus de 200 milliards de dollars.",
+    "why": "Cette découverte renforce les besoins de cartographie et de surveillance satellite pour l'exploration et l'exploitation minière.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "ressources"
+    ],
+    "industries": [
+     "ogme"
+    ],
+    "countries": [
+     "ID"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 3,
+   "analysis_model": "claude_cli:sonnet"
   },
   {
    "id": "s0ef17ec07a2dd26a",
@@ -205168,7 +205099,15 @@
     "52e2677c3d5dc132",
     "af68bcafe9e11dea",
     "9003cde3e94d658b",
-    "8f2f0b29e9988565"
+    "8f2f0b29e9988565",
+    "5585ef074923cc86",
+    "1ed49a423895dd0d",
+    "c6d15ab4d4dce184",
+    "b1d38e44a73c49fa",
+    "3ac55afb6af6e0c9",
+    "8bd9a38b39eeb9a3",
+    "9dabd32f060c97b7",
+    "2ad3a546f4d2eb73"
    ],
    "analysis": {
     "relevant": true,
@@ -205369,27 +205308,32 @@
    "id": "s76880c60742fe1bf",
    "item_ids": [
     "76880c60742fe1bf",
-    "5d352c77e2aaec58"
+    "5d352c77e2aaec58",
+    "4170013b6f9ab867",
+    "c0ebc2003bd60fc3"
    ],
    "analysis": {
     "relevant": true,
-    "title_fr": "SES propose Dick Schoof pour un siège au conseil d'administration en 2027",
-    "summary": "L'opérateur satellite SES a nommé Dick Schoof comme candidat à son conseil d'administration lors de l'assemblée générale de 2027.",
-    "why": "Changement de gouvernance chez SES, acteur satellite concurrent en connectivité.",
+    "title_fr": "SES nomme l'ex-Premier ministre néerlandais Dick Schoof à son conseil d'administration",
+    "summary": "L'opérateur satellite SES propose la nomination de Dick Schoof, ancien Premier ministre des Pays-Bas, à son conseil d'administration pour 2027.",
+    "why": "Mouvement de gouvernance chez un concurrent satellite européen d'Airbus.",
     "tabs": [
      "concurrents"
     ],
-    "themes": [],
+    "themes": [
+     "programmes"
+    ],
     "industries": [
      "connectivite"
     ],
     "countries": [
+     "NL",
      "LU"
     ],
     "impact": "faible"
    },
-   "analysed_at": "2026-12-04T15:27:54+01:00",
-   "analysed_size": 2,
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 4,
    "analysis_model": "claude_cli:sonnet"
   },
   {
@@ -205637,7 +205581,8 @@
    "id": "s291e342c6e2a9a61",
    "item_ids": [
     "291e342c6e2a9a61",
-    "7dc4f866c5bbe345"
+    "7dc4f866c5bbe345",
+    "1eb520fb57136336"
    ],
    "analysis": {
     "relevant": true,
@@ -205906,12 +205851,34 @@
   {
    "id": "scec7e861b2a8566f",
    "item_ids": [
-    "cec7e861b2a8566f"
+    "cec7e861b2a8566f",
+    "6c92cc052e75ce64",
+    "a879234b697fb184",
+    "673990296c4d3897"
    ],
-   "analysis": {},
-   "analysed_at": "",
-   "analysed_size": 0,
-   "analysis_model": ""
+   "analysis": {
+    "relevant": true,
+    "title_fr": "La FCC approuve Starmind, le projet de SpaceX pour un million de satellites",
+    "summary": "La FCC a autorisé Starmind, le réseau de satellites basé sur l'IA que SpaceX veut déployer à hauteur d'un million d'unités.",
+    "why": "Approbation réglementaire majeure pour une mégaconstellation concurrente, qui redéfinirait le marché de la connectivité satellite.",
+    "tabs": [
+     "concurrents"
+    ],
+    "themes": [
+     "reglementation",
+     "produits"
+    ],
+    "industries": [
+     "connectivite"
+    ],
+    "countries": [
+     "US"
+    ],
+    "impact": "fort"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 3,
+   "analysis_model": "claude_cli:sonnet"
   },
   {
    "id": "s44b765cf9e6f9663",
@@ -205937,16 +205904,23 @@
     "a3df330c541e2b96",
     "bd75d84fdaf58f5e",
     "73563978e5b3960e",
-    "919f410baf6a4910"
+    "919f410baf6a4910",
+    "51e1c952bbeb98f2",
+    "458864a566652e22",
+    "b1314014f92cbf2f",
+    "1a7e73bf5444304d",
+    "2cd1d843f2b5bb6e",
+    "d9fd263ac0daf27a",
+    "c32bab2e8e8ac3a9",
+    "9cf489e22ee8011b"
    ],
    "analysis": {
     "relevant": true,
-    "title_fr": "Eutelsat lance 32 nouveaux satellites OneWeb pour renforcer sa connectivité internet",
-    "summary": "Eutelsat prévoit de lancer 32 satellites OneWeb à partir du 6 décembre pour renouveler et élargir sa constellation de connexion internet.",
-    "why": "Ce lancement renforce la constellation OneWeb face aux autres offres de connectivité en orbite basse.",
+    "title_fr": "Eutelsat et SpaceX lancent les premiers satellites du renouvellement OneWeb",
+    "summary": "Eutelsat doit lancer dimanche 32 satellites OneWeb avec SpaceX depuis Vandenberg, première étape de son programme de renouvellement de la constellation.",
+    "why": "Renforce la constellation concurrente OneWeb/Eutelsat en connectivité, un segment où Airbus est aussi présent.",
     "tabs": [
-     "concurrents",
-     "marche"
+     "concurrents"
     ],
     "themes": [
      "lancements",
@@ -205961,8 +205935,8 @@
     ],
     "impact": "moyen"
    },
-   "analysed_at": "2026-12-04T15:27:54+01:00",
-   "analysed_size": 8,
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 20,
    "analysis_model": "claude_cli:sonnet"
   },
   {
@@ -206235,12 +206209,34 @@
   {
    "id": "s2561dbdc8ff7abe0",
    "item_ids": [
-    "2561dbdc8ff7abe0"
+    "2561dbdc8ff7abe0",
+    "54443940ab13fb74"
    ],
-   "analysis": {},
-   "analysed_at": "",
-   "analysed_size": 0,
-   "analysis_model": ""
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Des images satellite montrent la Russie étendre ses infrastructures militaires près de l'Estonie",
+    "summary": "Des images satellite révèlent l'expansion d'infrastructures militaires russes à la frontière estonienne, alimentant les craintes d'une préparation à une offensive contre un pays de l'OTAN.",
+    "why": "Cette analyse illustre directement l'usage stratégique de l'imagerie satellite pour le renseignement militaire, un marché clé pour Airbus.",
+    "tabs": [
+     "geopolitique",
+     "concurrents"
+    ],
+    "themes": [
+     "conflits"
+    ],
+    "industries": [
+     "defense",
+     "securite"
+    ],
+    "countries": [
+     "RU",
+     "EE"
+    ],
+    "impact": "fort"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 2,
+   "analysis_model": "claude_cli:sonnet"
   },
   {
    "id": "sbae7327013716fd0",
@@ -206356,16 +206352,6 @@
    "id": "s8e73b66e6d5d6efd",
    "item_ids": [
     "8e73b66e6d5d6efd"
-   ],
-   "analysis": {},
-   "analysed_at": "",
-   "analysed_size": 0,
-   "analysis_model": ""
-  },
-  {
-   "id": "s2be3f6b54015294b",
-   "item_ids": [
-    "2be3f6b54015294b"
    ],
    "analysis": {},
    "analysed_at": "",
@@ -206735,19 +206721,22 @@
     "03f08beaa0508366",
     "4b72f3323ba1822e",
     "3ea37b0399be2ef4",
-    "998bb9e7d345e6e7"
+    "998bb9e7d345e6e7",
+    "422f321457070aa8",
+    "d6c48abbd2455c9b",
+    "5584a6d7af40db5b",
+    "32cf928e2b307802"
    ],
    "analysis": {
     "relevant": true,
-    "title_fr": "Le système de navigation indien NavIC redevient opérationnel grâce au satellite NVS-03",
-    "summary": "L'ISRO a remis en service son système de navigation NavIC après l'activation du satellite NVS-03, portant à quatre le nombre de satellites actifs.",
-    "why": "La restauration de NavIC renforce l'autonomie spatiale de l'Inde en navigation, un enjeu pour la défense et la connectivité souveraine.",
+    "title_fr": "L'Inde relance son système de navigation NavIC avec le satellite NVS-03",
+    "summary": "L'ISRO annonce la remise en service de la navigation NavIC après la mise en orbite réussie du satellite NVS-03, restaurant le service de positionnement indien.",
+    "why": "Illustre la montée en puissance des capacités spatiales souveraines indiennes, acteur à suivre en concurrence et partenariats.",
     "tabs": [
-     "concurrents",
-     "economie"
+     "concurrents"
     ],
     "themes": [
-     "programmes"
+     "produits"
     ],
     "industries": [
      "defense",
@@ -206756,10 +206745,10 @@
     "countries": [
      "IN"
     ],
-    "impact": "moyen"
+    "impact": "faible"
    },
-   "analysed_at": "2026-12-04T15:27:54+01:00",
-   "analysed_size": 3,
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 15,
    "analysis_model": "claude_cli:sonnet"
   },
   {
@@ -207183,16 +207172,6 @@
    "analysis_model": ""
   },
   {
-   "id": "s3ad8600d0cd125d0",
-   "item_ids": [
-    "3ad8600d0cd125d0"
-   ],
-   "analysis": {},
-   "analysed_at": "",
-   "analysed_size": 0,
-   "analysis_model": ""
-  },
-  {
    "id": "s0b6912e7d8f4d220",
    "item_ids": [
     "0b6912e7d8f4d220"
@@ -207338,7 +207317,11 @@
     "7b6bce24668a7fcd",
     "07e1463854894436",
     "e9da663496d898c6",
-    "88354462682b38cb"
+    "88354462682b38cb",
+    "8e0dbcaf9cf798b2",
+    "d486ac3ae7cb13bc",
+    "04e8e37963ea8582",
+    "e973b9ad0ab3c874"
    ],
    "analysis": {
     "relevant": true,
@@ -207670,12 +207653,30 @@
   {
    "id": "sdd48536538f074d7",
    "item_ids": [
-    "dd48536538f074d7"
+    "dd48536538f074d7",
+    "4ef68c2e3b0bed2d"
    ],
-   "analysis": {},
-   "analysed_at": "",
-   "analysed_size": 0,
-   "analysis_model": ""
+   "analysis": {
+    "relevant": true,
+    "title_fr": "La Chine met en garde les États-Unis contre un 'rideau de fer technologique'",
+    "summary": "Pékin accuse Washington de vouloir instaurer un 'rideau de fer technologique' via de nouveaux contrôles à l'exportation.",
+    "why": "Le durcissement des contrôles à l'export technologique peut affecter l'accès aux composants spatiaux critiques et les chaînes d'approvisionnement.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "sanctions"
+    ],
+    "industries": [],
+    "countries": [
+     "CN",
+     "US"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 2,
+   "analysis_model": "claude_cli:sonnet"
   },
   {
    "id": "sadabdb78ba5f6757",
@@ -208038,16 +208039,6 @@
    "id": "sb7f79a81603d57a2",
    "item_ids": [
     "b7f79a81603d57a2"
-   ],
-   "analysis": {},
-   "analysed_at": "",
-   "analysed_size": 0,
-   "analysis_model": ""
-  },
-  {
-   "id": "s9a887e7bcae1d4cb",
-   "item_ids": [
-    "9a887e7bcae1d4cb"
    ],
    "analysis": {},
    "analysed_at": "",
@@ -208591,7 +208582,11 @@
   {
    "id": "sbe051a822bea8fa1",
    "item_ids": [
-    "be051a822bea8fa1"
+    "be051a822bea8fa1",
+    "14ab022bf2571f8e",
+    "e2771a41ed400824",
+    "8d4aa2fa25960ee3",
+    "5bf96db8f7ad8474"
    ],
    "analysis": {
     "relevant": true,
@@ -208623,7 +208618,8 @@
    "item_ids": [
     "b5c87926aa1f756b",
     "79e8ad2fe648ebcf",
-    "74065f5ce9b17701"
+    "74065f5ce9b17701",
+    "d1e6a56b177de786"
    ],
    "analysis": {
     "relevant": true,
@@ -208846,13 +208842,16 @@
     "fcac2f62cafbb004",
     "cf9002de5b2c57b6",
     "c7bb66b128ccc0e9",
-    "1bfa7cacf42dc29f"
+    "1bfa7cacf42dc29f",
+    "66bc3cd8e953bf77",
+    "6972c234440b4efa",
+    "fccab7f24a897207"
    ],
    "analysis": {
     "relevant": true,
-    "title_fr": "Elon Musk voudrait fusionner SpaceX et Tesla avant Noël",
-    "summary": "Selon des informations de presse, Elon Musk souhaiterait fusionner SpaceX et Tesla d'ici Noël.",
-    "why": "Une fusion changerait la structure capitalistique de SpaceX, concurrent majeur d'Airbus en lancement et constellations.",
+    "title_fr": "Les pourparlers de fusion entre Tesla et SpaceX restent sans accord",
+    "summary": "Le président de Tesla a indiqué qu'aucun accord n'avait été conclu sur une éventuelle fusion avec SpaceX, malgré les discussions évoquées par Elon Musk.",
+    "why": "Une fusion modifierait la structure financière de SpaceX, concurrent majeur d'Airbus dans le spatial.",
     "tabs": [
      "concurrents"
     ],
@@ -208863,10 +208862,10 @@
     "countries": [
      "US"
     ],
-    "impact": "moyen"
+    "impact": "faible"
    },
-   "analysed_at": "2026-12-04T15:27:54+01:00",
-   "analysed_size": 2,
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 4,
    "analysis_model": "claude_cli:sonnet"
   },
   {
@@ -209075,13 +209074,18 @@
     "ddb5a4bb720c1b1f",
     "cd35688b21899019",
     "dddfaa369be2847e",
-    "ff4e78e72f4301d6"
+    "ff4e78e72f4301d6",
+    "aaa428503e435c20",
+    "2be3f6b54015294b",
+    "341467ff362badec",
+    "6ed0c408e3aac4aa",
+    "f2698ab6f7cab789"
    ],
    "analysis": {
     "relevant": true,
-    "title_fr": "SpaceX lance la mission d'observation de la Terre CHORUS pour MDA",
-    "summary": "Un Falcon 9 de SpaceX a mis en orbite des satellites d'observation de la Terre pour la mission CHORUS de MDA depuis Cape Canaveral.",
-    "why": "MDA, concurrent en imagerie radar, étend sa capacité d'observation de la Terre avec ce nouveau lancement.",
+    "title_fr": "MDA lance ses premiers satellites radar CHORUS avec SpaceX depuis la Floride",
+    "summary": "SpaceX a mis en orbite depuis Cape Canaveral les quatre premiers satellites radar CHORUS de MDA, accompagnés de deux satellites ICEYE et d'un satellite mystère.",
+    "why": "Lancement du premier bloc de la constellation radar CHORUS de MDA, concurrent direct d'Airbus en imagerie SAR.",
     "tabs": [
      "concurrents"
     ],
@@ -209091,16 +209095,18 @@
     ],
     "industries": [
      "defense",
+     "maritime",
      "securite"
     ],
     "countries": [
      "US",
-     "CA"
+     "CA",
+     "FI"
     ],
-    "impact": "moyen"
+    "impact": "fort"
    },
-   "analysed_at": "2026-12-04T15:27:54+01:00",
-   "analysed_size": 3,
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 6,
    "analysis_model": "claude_cli:sonnet"
   },
   {
@@ -209451,7 +209457,11 @@
   {
    "id": "sf453a1c6b7f66258",
    "item_ids": [
-    "f453a1c6b7f66258"
+    "f453a1c6b7f66258",
+    "9a887e7bcae1d4cb",
+    "7afdee098bcbbc4a",
+    "0c01454b335a6d6c",
+    "cd2b8df998fd956f"
    ],
    "analysis": {
     "relevant": true,
@@ -209485,7 +209495,10 @@
     "b9096cb63bac12f1",
     "08022eeb495b4281",
     "9f4866e593d4ea14",
-    "0410eacdc5765b38"
+    "0410eacdc5765b38",
+    "3db4bafaa63210b8",
+    "742b78d7ea98c384",
+    "d4011c337dc7512b"
    ],
    "analysis": {
     "relevant": true,
@@ -209544,23 +209557,30 @@
   {
    "id": "s69e65b9436fb54ad",
    "item_ids": [
-    "69e65b9436fb54ad"
+    "69e65b9436fb54ad",
+    "4246fcded91474d2",
+    "0feea687678230af",
+    "654d0539d271a827"
    ],
    "analysis": {
-    "relevant": false,
-    "title_fr": "Rocket Lab ou AST SpaceMobile : un analyste recommande d'acheter l'un, de garder l'autre",
-    "summary": "Un analyste boursier recommande d'acheter l'action Rocket Lab tout en conservant AST SpaceMobile, sans détail sur leurs activités spatiales.",
-    "why": "",
-    "tabs": [],
-    "themes": [],
+    "relevant": true,
+    "title_fr": "Analystes boursiers divisés entre Rocket Lab et AST SpaceMobile",
+    "summary": "Un analyste recommande d'acheter l'action AST SpaceMobile tout en restant prudent sur Rocket Lab, deux valeurs du secteur spatial.",
+    "why": "Indicateur du sentiment des marchés financiers envers des concurrents spatiaux émergents.",
+    "tabs": [
+     "concurrents"
+    ],
+    "themes": [
+     "financements"
+    ],
     "industries": [],
     "countries": [
      "US"
     ],
     "impact": "faible"
    },
-   "analysed_at": "2026-12-04T15:27:54+01:00",
-   "analysed_size": 1,
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 3,
    "analysis_model": "claude_cli:sonnet"
   },
   {
@@ -210004,13 +210024,18 @@
   {
    "id": "s22a13caac6a69406",
    "item_ids": [
-    "22a13caac6a69406"
+    "22a13caac6a69406",
+    "6ad21b213c6b2d97",
+    "f177c66f844eefc5",
+    "974c5cbf5fdc9457",
+    "13ddbbf6a2cf8b8b",
+    "3e264cb990791827"
    ],
    "analysis": {
     "relevant": true,
-    "title_fr": "Poutine ordonne aux régions arctiques russes de se préparer à un contexte de guerre",
-    "summary": "Vladimir Poutine a ordonné aux régions arctiques de la Russie de se préparer à un scénario de guerre.",
-    "why": "Militarisation accrue de l'Arctique qui renforce les besoins de surveillance satellite des zones polaires et des ressources.",
+    "title_fr": "Poutine ordonne aux régions arctiques russes de se préparer à l'économie de guerre",
+    "summary": "Vladimir Poutine a ordonné aux territoires arctiques russes de se préparer aux besoins économiques de temps de guerre.",
+    "why": "Renforce la militarisation de l'Arctique, zone stratégique pour les ressources et la surveillance satellite.",
     "tabs": [
      "geopolitique"
     ],
@@ -210020,15 +210045,16 @@
     ],
     "industries": [
      "defense",
-     "ogme"
+     "ogme",
+     "maritime"
     ],
     "countries": [
      "RU"
     ],
     "impact": "moyen"
    },
-   "analysed_at": "2026-12-04T15:27:54+01:00",
-   "analysed_size": 1,
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 3,
    "analysis_model": "claude_cli:sonnet"
   },
   {
@@ -210066,13 +210092,15 @@
    "id": "s8ed7e7d86b14c2f6",
    "item_ids": [
     "8ed7e7d86b14c2f6",
-    "20b141d9eb958a14"
+    "20b141d9eb958a14",
+    "3ad8600d0cd125d0",
+    "aafe745afa3571e5"
    ],
    "analysis": {
     "relevant": true,
-    "title_fr": "L'UE va renforcer les sanctions contre la flotte fantôme russe",
-    "summary": "L'Union européenne prépare un durcissement des sanctions visant la flotte fantôme utilisée par la Russie pour contourner les restrictions pétrolières.",
-    "why": "Accroît la demande de surveillance maritime par satellite pour identifier les navires sanctionnés.",
+    "title_fr": "L'UE prête à renforcer les sanctions contre la flotte fantôme russe",
+    "summary": "Les Européens envisagent de durcir les sanctions visant la flotte fantôme de pétroliers russes qui contourne l'embargo.",
+    "why": "Le renforcement des sanctions maritimes accroît la demande de surveillance satellite des flottes russes.",
     "tabs": [
      "geopolitique"
     ],
@@ -210088,7 +210116,4831 @@
     ],
     "impact": "moyen"
    },
-   "analysed_at": "2026-12-04T15:27:54+01:00",
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 4,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "sef332c1a08e3de90",
+   "item_ids": [
+    "ef332c1a08e3de90"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s3ae97b9c49ebff1f",
+   "item_ids": [
+    "3ae97b9c49ebff1f"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sf7a79c51911edda4",
+   "item_ids": [
+    "f7a79c51911edda4"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s3dfa58ca1e3eaa76",
+   "item_ids": [
+    "3dfa58ca1e3eaa76"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s5822903d10bd2708",
+   "item_ids": [
+    "5822903d10bd2708"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s8819f1f1fd5763f6",
+   "item_ids": [
+    "8819f1f1fd5763f6"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sdf691ecc0e371a9f",
+   "item_ids": [
+    "df691ecc0e371a9f"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sc9e9eda832f42ed1",
+   "item_ids": [
+    "c9e9eda832f42ed1"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sd8a5e27a5e459379",
+   "item_ids": [
+    "d8a5e27a5e459379"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s8c301375425d0ee5",
+   "item_ids": [
+    "8c301375425d0ee5"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sfa2628c9b221d206",
+   "item_ids": [
+    "fa2628c9b221d206"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s0f5ea54f82d4298a",
+   "item_ids": [
+    "0f5ea54f82d4298a"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s01006db576cc24e1",
+   "item_ids": [
+    "01006db576cc24e1"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sf8253543614064ca",
+   "item_ids": [
+    "f8253543614064ca"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s3b346a9108342461",
+   "item_ids": [
+    "3b346a9108342461"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s128fb399ac918636",
+   "item_ids": [
+    "128fb399ac918636"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "se19393b4ab66d9c3",
+   "item_ids": [
+    "e19393b4ab66d9c3",
+    "ed9da2c10201c45a"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s602c26ccb63154f0",
+   "item_ids": [
+    "602c26ccb63154f0"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sc6b8dd0e1c5be5f2",
+   "item_ids": [
+    "c6b8dd0e1c5be5f2"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "se899b9bdf3288a20",
+   "item_ids": [
+    "e899b9bdf3288a20",
+    "36d997b6d48d30a0",
+    "f008f9bf4aeb4194"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "L'OTAN divisée sur l'interception des missiles russes au-dessus de l'Ukraine",
+    "summary": "Le secrétaire général de l'OTAN Mark Rutte affirme qu'il n'y a pas de consensus sur l'abattage de missiles russes visant l'espace aérien ukrainien.",
+    "why": "Une telle décision modifierait la posture de défense aérienne de l'OTAN face à la Russie.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "conflits"
+    ],
+    "industries": [
+     "defense"
+    ],
+    "countries": [
+     "RU",
+     "UA"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 2,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "sdab6751edb717afb",
+   "item_ids": [
+    "dab6751edb717afb"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s65059584485a77b4",
+   "item_ids": [
+    "65059584485a77b4"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s29137ad6e057fd99",
+   "item_ids": [
+    "29137ad6e057fd99"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sfde78fa96ec799ee",
+   "item_ids": [
+    "fde78fa96ec799ee"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "saf4542ab2301c702",
+   "item_ids": [
+    "af4542ab2301c702"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s451d55640b7c075c",
+   "item_ids": [
+    "451d55640b7c075c"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s448ca2f50d65b037",
+   "item_ids": [
+    "448ca2f50d65b037"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s8a8db614c06f1906",
+   "item_ids": [
+    "8a8db614c06f1906"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s26c65a9a147328ed",
+   "item_ids": [
+    "26c65a9a147328ed"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s54191d9e4c9004f7",
+   "item_ids": [
+    "54191d9e4c9004f7"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s87956f70b1f99d38",
+   "item_ids": [
+    "87956f70b1f99d38"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sd242656d41ce1858",
+   "item_ids": [
+    "d242656d41ce1858"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s0ea12082a71e7409",
+   "item_ids": [
+    "0ea12082a71e7409"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sa5d806714b56a2fd",
+   "item_ids": [
+    "a5d806714b56a2fd"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s360fa8d77785e10b",
+   "item_ids": [
+    "360fa8d77785e10b"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s93afd72b4dcfefbe",
+   "item_ids": [
+    "93afd72b4dcfefbe"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s2af4bdcd3da48ed8",
+   "item_ids": [
+    "2af4bdcd3da48ed8"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s8e7c22f293913d4a",
+   "item_ids": [
+    "8e7c22f293913d4a"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s00ce9db40886f1dc",
+   "item_ids": [
+    "00ce9db40886f1dc"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s9c56c85f3beb5afa",
+   "item_ids": [
+    "9c56c85f3beb5afa"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s66ec04d99a80e5b8",
+   "item_ids": [
+    "66ec04d99a80e5b8"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s3e8a9fd29116ecf8",
+   "item_ids": [
+    "3e8a9fd29116ecf8"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s24641025e0ba8d70",
+   "item_ids": [
+    "24641025e0ba8d70"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s3a492e97e20fbb10",
+   "item_ids": [
+    "3a492e97e20fbb10"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s4dcceeac02300b51",
+   "item_ids": [
+    "4dcceeac02300b51"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "se6c6c9f2bcfe4b62",
+   "item_ids": [
+    "e6c6c9f2bcfe4b62"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s07fe673e408053e0",
+   "item_ids": [
+    "07fe673e408053e0"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s33014b96e7ba5d13",
+   "item_ids": [
+    "33014b96e7ba5d13"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s295cd7a491cf3210",
+   "item_ids": [
+    "295cd7a491cf3210"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s24ea745ffbe89791",
+   "item_ids": [
+    "24ea745ffbe89791"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sa04f01bafb360926",
+   "item_ids": [
+    "a04f01bafb360926"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sad81421776583f7e",
+   "item_ids": [
+    "ad81421776583f7e"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s9a71b803c6e8b516",
+   "item_ids": [
+    "9a71b803c6e8b516"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s7ea2822645bc2fad",
+   "item_ids": [
+    "7ea2822645bc2fad"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s960651fd4a319a90",
+   "item_ids": [
+    "960651fd4a319a90"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sefbbda3bbe3462ad",
+   "item_ids": [
+    "efbbda3bbe3462ad"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s8f768558237a3438",
+   "item_ids": [
+    "8f768558237a3438"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s96755e95702218ac",
+   "item_ids": [
+    "96755e95702218ac"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s1fcaad31955e3304",
+   "item_ids": [
+    "1fcaad31955e3304"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sbe696fc84df6131b",
+   "item_ids": [
+    "be696fc84df6131b"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s62029415dbf600e6",
+   "item_ids": [
+    "62029415dbf600e6"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sd970f6802e7f5c1c",
+   "item_ids": [
+    "d970f6802e7f5c1c"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s8e2719760431024a",
+   "item_ids": [
+    "8e2719760431024a"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s642f8b1eca596fbb",
+   "item_ids": [
+    "642f8b1eca596fbb"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sa97f0589051f00df",
+   "item_ids": [
+    "a97f0589051f00df"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s5f7a5ccfb6deb524",
+   "item_ids": [
+    "5f7a5ccfb6deb524"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s2444c81a7ecf8e2f",
+   "item_ids": [
+    "2444c81a7ecf8e2f"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s9fe8c89b7501593d",
+   "item_ids": [
+    "9fe8c89b7501593d"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sa4c4434d1ff4306e",
+   "item_ids": [
+    "a4c4434d1ff4306e"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "se2d234204695ee89",
+   "item_ids": [
+    "e2d234204695ee89"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s90cb8b643e3543d9",
+   "item_ids": [
+    "90cb8b643e3543d9"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s3ae6042a24a40e57",
+   "item_ids": [
+    "3ae6042a24a40e57"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sec71653865069168",
+   "item_ids": [
+    "ec71653865069168"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sff4800a94a2b5772",
+   "item_ids": [
+    "ff4800a94a2b5772"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sbe927093dc0bd42f",
+   "item_ids": [
+    "be927093dc0bd42f"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s0bbe1eda2c1a67f9",
+   "item_ids": [
+    "0bbe1eda2c1a67f9"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s7dc32434e524f71d",
+   "item_ids": [
+    "7dc32434e524f71d"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s51ece790f95f72f7",
+   "item_ids": [
+    "51ece790f95f72f7"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s31d2428f541d65f2",
+   "item_ids": [
+    "31d2428f541d65f2"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sc3bb0be640ed0f83",
+   "item_ids": [
+    "c3bb0be640ed0f83"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sd873001dd2001dbd",
+   "item_ids": [
+    "d873001dd2001dbd"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s5ac1408be6f22bcc",
+   "item_ids": [
+    "5ac1408be6f22bcc"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s249b23966cbfc7f5",
+   "item_ids": [
+    "249b23966cbfc7f5"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s233fb9a2d7d1cc72",
+   "item_ids": [
+    "233fb9a2d7d1cc72"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s717733bee1ff0425",
+   "item_ids": [
+    "717733bee1ff0425"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s5c3ffe9d75a3bf7d",
+   "item_ids": [
+    "5c3ffe9d75a3bf7d"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s15fa773fc33486cb",
+   "item_ids": [
+    "15fa773fc33486cb"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s0b7f3f28f1d70567",
+   "item_ids": [
+    "0b7f3f28f1d70567"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "scdbda61b3913c984",
+   "item_ids": [
+    "cdbda61b3913c984"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s5553bf4cbef47827",
+   "item_ids": [
+    "5553bf4cbef47827"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s29ef5b38f1d69dca",
+   "item_ids": [
+    "29ef5b38f1d69dca"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s7da5f81f0e56a90e",
+   "item_ids": [
+    "7da5f81f0e56a90e"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s2f9cba11fba06c51",
+   "item_ids": [
+    "2f9cba11fba06c51"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s5e6f623d6ce002a0",
+   "item_ids": [
+    "5e6f623d6ce002a0"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sad51e2035d5d97d4",
+   "item_ids": [
+    "ad51e2035d5d97d4"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s933d3d9ada741a87",
+   "item_ids": [
+    "933d3d9ada741a87"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s2a9393c154b81101",
+   "item_ids": [
+    "2a9393c154b81101"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sbb2f8de13014b89c",
+   "item_ids": [
+    "bb2f8de13014b89c",
+    "fb166b7eeae308ad",
+    "3649993552d97995"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "MaiaSpace avance sur sa fusée européenne réutilisable à quatre configurations",
+    "summary": "La filiale d'ArianeGroup MaiaSpace franchit une étape dans le développement de son lanceur réutilisable, avec des tests préparatoires à Kourou.",
+    "why": "Développement d'un lanceur européen réutilisable, enjeu d'autonomie d'accès à l'espace pour les acteurs européens dont Airbus.",
+    "tabs": [
+     "concurrents"
+    ],
+    "themes": [
+     "produits",
+     "programmes"
+    ],
+    "industries": [],
+    "countries": [
+     "FR"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 3,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "sf35af6d7fa00f0e1",
+   "item_ids": [
+    "f35af6d7fa00f0e1"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s6d5ae6ebe2b33b2b",
+   "item_ids": [
+    "6d5ae6ebe2b33b2b"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sf850c110b81f66fa",
+   "item_ids": [
+    "f850c110b81f66fa"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sb2865adbe63b2c87",
+   "item_ids": [
+    "b2865adbe63b2c87"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s8e142f47fc870ceb",
+   "item_ids": [
+    "8e142f47fc870ceb"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s378a1965dbe83255",
+   "item_ids": [
+    "378a1965dbe83255"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s98f9f9bd72b5f1dc",
+   "item_ids": [
+    "98f9f9bd72b5f1dc"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sd68cc44f5b4afbc4",
+   "item_ids": [
+    "d68cc44f5b4afbc4"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sa54f2fcd988f06e8",
+   "item_ids": [
+    "a54f2fcd988f06e8"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s8db3650810c11e7a",
+   "item_ids": [
+    "8db3650810c11e7a",
+    "c1a43d973fa8660b"
+   ],
+   "analysis": {
+    "relevant": false,
+    "title_fr": "Un astronaute de la NASA va courir un marathon dans l'espace",
+    "summary": "Un astronaute de la NASA prévoit de courir un marathon de 42 km à bord de la Station spatiale internationale, à 400 km d'altitude.",
+    "why": "",
+    "tabs": [],
+    "themes": [],
+    "industries": [],
+    "countries": [
+     "US"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 2,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s3247d27bdfac9081",
+   "item_ids": [
+    "3247d27bdfac9081"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "safbac1a6df7b91ab",
+   "item_ids": [
+    "afbac1a6df7b91ab"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s715800d41b7be6d0",
+   "item_ids": [
+    "715800d41b7be6d0"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sbfb00875db46761d",
+   "item_ids": [
+    "bfb00875db46761d"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s032255e29832bbdd",
+   "item_ids": [
+    "032255e29832bbdd"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s3057228e8bced29d",
+   "item_ids": [
+    "3057228e8bced29d",
+    "2979a4e80edf7453"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "BlackSky tient sa journée investisseurs et analystes",
+    "summary": "BlackSky Technology a présenté sa stratégie et ses perspectives lors d'une journée dédiée aux analystes et investisseurs le 4 décembre.",
+    "why": "Cet événement éclaire la stratégie commerciale d'un concurrent direct d'Airbus sur l'imagerie satellite et le renseignement géospatial.",
+    "tabs": [
+     "concurrents"
+    ],
+    "themes": [
+     "produits"
+    ],
+    "industries": [
+     "defense",
+     "securite"
+    ],
+    "countries": [
+     "US"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 2,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s1676a1588c61a2c4",
+   "item_ids": [
+    "1676a1588c61a2c4"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sc53da773a8de058e",
+   "item_ids": [
+    "c53da773a8de058e"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s0bfff4e6de32309d",
+   "item_ids": [
+    "0bfff4e6de32309d"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s536d961eb23d0da5",
+   "item_ids": [
+    "536d961eb23d0da5"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s5a4fe5b2dc4dc776",
+   "item_ids": [
+    "5a4fe5b2dc4dc776"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s9535f48ea2b21181",
+   "item_ids": [
+    "9535f48ea2b21181"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s73aecf3fa43698ab",
+   "item_ids": [
+    "73aecf3fa43698ab"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s0f0590f74e8fff54",
+   "item_ids": [
+    "0f0590f74e8fff54"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s6bc96abf7cee5e14",
+   "item_ids": [
+    "6bc96abf7cee5e14",
+    "a5d4a33c1e57cc24",
+    "2c3ed9531eb43a3c",
+    "d73f95dbb2211a6e",
+    "a5459faaaab23d59",
+    "8d24e832d2e1d844"
+   ],
+   "analysis": {
+    "relevant": false,
+    "title_fr": "Un ex-sous-traitant de la NASA plaide coupable pour vol d'une roue de rover lunaire",
+    "summary": "Un ancien contractant de la NASA a reconnu avoir volé une roue du rover lunaire VIPER d'une valeur de 40 000 dollars et tenté de la vendre sur Facebook.",
+    "why": "",
+    "tabs": [],
+    "themes": [],
+    "industries": [],
+    "countries": [
+     "US"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 6,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s228634868e689510",
+   "item_ids": [
+    "228634868e689510"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s27ba27da62b8ca8b",
+   "item_ids": [
+    "27ba27da62b8ca8b"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s77afa3ea0a74051d",
+   "item_ids": [
+    "77afa3ea0a74051d"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s90b815b1a4944c27",
+   "item_ids": [
+    "90b815b1a4944c27"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s27b2cc665c832c33",
+   "item_ids": [
+    "27b2cc665c832c33"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sf37dab17bc11e46f",
+   "item_ids": [
+    "f37dab17bc11e46f"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s1ed8cc23a6caea5b",
+   "item_ids": [
+    "1ed8cc23a6caea5b"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s79e9b0066c3b1636",
+   "item_ids": [
+    "79e9b0066c3b1636"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s792cc04f3c8ada59",
+   "item_ids": [
+    "792cc04f3c8ada59"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s11780501f4eebc46",
+   "item_ids": [
+    "11780501f4eebc46"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s9035fe5badfb70fb",
+   "item_ids": [
+    "9035fe5badfb70fb"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s83d15b06684cefaa",
+   "item_ids": [
+    "83d15b06684cefaa"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s357a8bdf05f5475d",
+   "item_ids": [
+    "357a8bdf05f5475d"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s66c5fdbd26051da2",
+   "item_ids": [
+    "66c5fdbd26051da2"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s2a3000e63242eb0c",
+   "item_ids": [
+    "2a3000e63242eb0c"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s0533be88dabd9163",
+   "item_ids": [
+    "0533be88dabd9163"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sed26e97bb272b007",
+   "item_ids": [
+    "ed26e97bb272b007",
+    "6b496b1d9a520754"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "SpaceX demande le reclassement de 600 acres supplémentaires pour un data center",
+    "summary": "SpaceX sollicite les autorités du comté de Cochise, en Arizona, pour obtenir le reclassement de 600 acres supplémentaires destinés à un projet de centre de données.",
+    "why": "L'extension des infrastructures terrestres de SpaceX soutient ses futures capacités de traitement de données pour la connectivité et l'imagerie.",
+    "tabs": [
+     "concurrents"
+    ],
+    "themes": [
+     "programmes"
+    ],
+    "industries": [
+     "connectivite",
+     "infrastructures"
+    ],
+    "countries": [
+     "US"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 2,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s4024a4e5fbca6ef0",
+   "item_ids": [
+    "4024a4e5fbca6ef0"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sdad653e048e992ca",
+   "item_ids": [
+    "dad653e048e992ca"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s3c3585ad4262d168",
+   "item_ids": [
+    "3c3585ad4262d168"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sbdf0528cd95d46ca",
+   "item_ids": [
+    "bdf0528cd95d46ca"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s765556a1c81830cf",
+   "item_ids": [
+    "765556a1c81830cf"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sbb5419756763548c",
+   "item_ids": [
+    "bb5419756763548c"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sa8365feddc5e5a5f",
+   "item_ids": [
+    "a8365feddc5e5a5f"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s98be8422b89616f3",
+   "item_ids": [
+    "98be8422b89616f3"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sbe4483e083348357",
+   "item_ids": [
+    "be4483e083348357"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sc248615e99ca7ac9",
+   "item_ids": [
+    "c248615e99ca7ac9"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sfe0c3183b0c74588",
+   "item_ids": [
+    "fe0c3183b0c74588"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s0d4015a40d29e762",
+   "item_ids": [
+    "0d4015a40d29e762"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s9cc01638bdc23e16",
+   "item_ids": [
+    "9cc01638bdc23e16"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sc3260c600a3a1c4c",
+   "item_ids": [
+    "c3260c600a3a1c4c"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sad74bd3a0e70b914",
+   "item_ids": [
+    "ad74bd3a0e70b914"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s7f7e688fabf1a59d",
+   "item_ids": [
+    "7f7e688fabf1a59d"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sfe98d1a57c567e38",
+   "item_ids": [
+    "fe98d1a57c567e38"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sb2d9184f963908ca",
+   "item_ids": [
+    "b2d9184f963908ca"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s8e908d06d2bbc81b",
+   "item_ids": [
+    "8e908d06d2bbc81b"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sc7a4b4253cf8927e",
+   "item_ids": [
+    "c7a4b4253cf8927e"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sbbe6fd70d2f4006a",
+   "item_ids": [
+    "bbe6fd70d2f4006a"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s31ee188a90d60c62",
+   "item_ids": [
+    "31ee188a90d60c62"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sa937ccbb72adf56b",
+   "item_ids": [
+    "a937ccbb72adf56b"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s8915adc517f5cf50",
+   "item_ids": [
+    "8915adc517f5cf50"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sf1f2a7e15b702706",
+   "item_ids": [
+    "f1f2a7e15b702706"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s85ce8893c38fc1cb",
+   "item_ids": [
+    "85ce8893c38fc1cb"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s3e3317eee4c22908",
+   "item_ids": [
+    "3e3317eee4c22908"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s6e5122bd71df81b6",
+   "item_ids": [
+    "6e5122bd71df81b6"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sa9fd236ca81b7665",
+   "item_ids": [
+    "a9fd236ca81b7665"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s8988da9bbc200ec3",
+   "item_ids": [
+    "8988da9bbc200ec3"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sa3adab742f63aa16",
+   "item_ids": [
+    "a3adab742f63aa16"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s6de75fb85ae009c8",
+   "item_ids": [
+    "6de75fb85ae009c8"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s7e64a946945bf3f3",
+   "item_ids": [
+    "7e64a946945bf3f3"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sf955c41c6c50c830",
+   "item_ids": [
+    "f955c41c6c50c830"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s3cf807e07361fd5d",
+   "item_ids": [
+    "3cf807e07361fd5d"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s2812e6c5ab4458d2",
+   "item_ids": [
+    "2812e6c5ab4458d2"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sae0b03a25da36c2d",
+   "item_ids": [
+    "ae0b03a25da36c2d"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s90786a0d2f273a3b",
+   "item_ids": [
+    "90786a0d2f273a3b"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s5ff80b4c49ec800f",
+   "item_ids": [
+    "5ff80b4c49ec800f"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s8804df6f688f0f7d",
+   "item_ids": [
+    "8804df6f688f0f7d"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sf82204e5dd23ff48",
+   "item_ids": [
+    "f82204e5dd23ff48"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s3a4ea251940ccba4",
+   "item_ids": [
+    "3a4ea251940ccba4"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s7ad704d11af893b0",
+   "item_ids": [
+    "7ad704d11af893b0"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sc7a1b64620a15a34",
+   "item_ids": [
+    "c7a1b64620a15a34"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s15e37d2109e5d3d2",
+   "item_ids": [
+    "15e37d2109e5d3d2"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sb5bb55bcf4495057",
+   "item_ids": [
+    "b5bb55bcf4495057"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s072dafd70352d394",
+   "item_ids": [
+    "072dafd70352d394"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sc8360be68e5c4eff",
+   "item_ids": [
+    "c8360be68e5c4eff"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sfe4743a75527fbcf",
+   "item_ids": [
+    "fe4743a75527fbcf"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s7f5947488daf8fc4",
+   "item_ids": [
+    "7f5947488daf8fc4"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sdf4a38fe44792a5b",
+   "item_ids": [
+    "df4a38fe44792a5b"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sb0b5dd387e34907c",
+   "item_ids": [
+    "b0b5dd387e34907c"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s18d07f52836ecbe3",
+   "item_ids": [
+    "18d07f52836ecbe3"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s66f5707b3aa2f04f",
+   "item_ids": [
+    "66f5707b3aa2f04f"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s5a50dfdec599e620",
+   "item_ids": [
+    "5a50dfdec599e620"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sf57b69a54b439a80",
+   "item_ids": [
+    "f57b69a54b439a80"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s871c1d16c25d0119",
+   "item_ids": [
+    "871c1d16c25d0119"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sa1748d65e0c21fe1",
+   "item_ids": [
+    "a1748d65e0c21fe1"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s253de65ed112682c",
+   "item_ids": [
+    "253de65ed112682c"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s9398ddce97ecac42",
+   "item_ids": [
+    "9398ddce97ecac42"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s6efb0652ed825b26",
+   "item_ids": [
+    "6efb0652ed825b26",
+    "5f93eb2a4f448cd6",
+    "5e6a1664a11e7665",
+    "f3d10e64cb38fe1e",
+    "37019513185dacd4",
+    "1e0843ab821ba3cd",
+    "684c647521d9f1d6",
+    "6ef47dd382072424",
+    "2a7a7f1f02a6600f"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Un pilote américain de F-16 secouru après le crash de son avion près du détroit d'Ormuz",
+    "summary": "Un pilote de chasse F-16 américain a été secouru après s'être éjecté près du détroit d'Ormuz, la cause du crash restant inconnue.",
+    "why": "Incident militaire supplémentaire dans une zone maritime sous tension, utile au suivi sécuritaire.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "conflits"
+    ],
+    "industries": [
+     "defense",
+     "maritime"
+    ],
+    "countries": [
+     "US",
+     "OM"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 3,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "sad864c688895a04e",
+   "item_ids": [
+    "ad864c688895a04e"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sfeae1be54fd3742a",
+   "item_ids": [
+    "feae1be54fd3742a"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "se9e5a69792012c28",
+   "item_ids": [
+    "e9e5a69792012c28"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s7470fe0eea53f1d3",
+   "item_ids": [
+    "7470fe0eea53f1d3"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s0fee045b300b41e3",
+   "item_ids": [
+    "0fee045b300b41e3"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s0c436fb780c91273",
+   "item_ids": [
+    "0c436fb780c91273"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sb399f647fa840eb8",
+   "item_ids": [
+    "b399f647fa840eb8"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s411e95e4b7adc458",
+   "item_ids": [
+    "411e95e4b7adc458",
+    "e81db5376e2ecc08",
+    "c7a92ed948e3c2fd",
+    "0c593e1d0c9cb47f",
+    "379bf2ac2f234981"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "L'Iran affirme avoir capturé un navire autonome américain dans le détroit d'Ormuz",
+    "summary": "Les Gardiens de la révolution iraniens déclarent avoir saisi un navire sans équipage américain lors d'une opération de renseignement dans le détroit d'Ormuz.",
+    "why": "Nouvel épisode des tensions maritimes dans le Golfe, zone clé pour la surveillance maritime par satellite.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "conflits",
+     "ressources"
+    ],
+    "industries": [
+     "maritime",
+     "defense",
+     "securite"
+    ],
+    "countries": [
+     "US",
+     "IR"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 4,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "sb708768ffd10fa79",
+   "item_ids": [
+    "b708768ffd10fa79"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sedef896ca396403d",
+   "item_ids": [
+    "edef896ca396403d"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s50c4f040ba36acb2",
+   "item_ids": [
+    "50c4f040ba36acb2",
+    "865a89344cb9b5bd",
+    "ad2f723de45688d3",
+    "38a9b71cccb721b8",
+    "ddaa843c6fb136b3",
+    "6dc1126295695e08",
+    "8dda568cf12bf324"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Pakistan : au moins cinq morts dans l'attaque d'une mine et une prise d'otages au Baloutchistan",
+    "summary": "Des séparatistes baloutches ont attaqué une mine au Pakistan, tuant au moins cinq personnes et prenant une trentaine d'otages, dont des étrangers.",
+    "why": "Insécurité croissante autour des sites miniers pakistanais, facteur de risque pour les opérateurs du secteur minier.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "conflits"
+    ],
+    "industries": [
+     "ogme",
+     "securite"
+    ],
+    "countries": [
+     "PK"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 3,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "sf43195183f9d5693",
+   "item_ids": [
+    "f43195183f9d5693"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sfe41bc5278844665",
+   "item_ids": [
+    "fe41bc5278844665"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s99bdbf7de294cc38",
+   "item_ids": [
+    "99bdbf7de294cc38"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sa1e5fb4cd103a307",
+   "item_ids": [
+    "a1e5fb4cd103a307"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s732d5e9a418b83a9",
+   "item_ids": [
+    "732d5e9a418b83a9"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s5fbcfa518158cf6f",
+   "item_ids": [
+    "5fbcfa518158cf6f"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sd9281b53cc199f0e",
+   "item_ids": [
+    "d9281b53cc199f0e"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s5c8e6f35d5b11516",
+   "item_ids": [
+    "5c8e6f35d5b11516"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s6bd535cd64e1f933",
+   "item_ids": [
+    "6bd535cd64e1f933"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s4160e3c8ea8d2487",
+   "item_ids": [
+    "4160e3c8ea8d2487"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sf714b5d7d37f6a12",
+   "item_ids": [
+    "f714b5d7d37f6a12"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s751d9cbce3d347ca",
+   "item_ids": [
+    "751d9cbce3d347ca"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s53855f74b695bb27",
+   "item_ids": [
+    "53855f74b695bb27"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s084a04ebf448de5f",
+   "item_ids": [
+    "084a04ebf448de5f"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s2b3947fa0368a568",
+   "item_ids": [
+    "2b3947fa0368a568"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s6ed81cef67a2bb1c",
+   "item_ids": [
+    "6ed81cef67a2bb1c"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s3cd9243883c86d55",
+   "item_ids": [
+    "3cd9243883c86d55"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s11fae8b541758769",
+   "item_ids": [
+    "11fae8b541758769"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s3af2a3b9ffce7af4",
+   "item_ids": [
+    "3af2a3b9ffce7af4"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sa07a48bdfee583f1",
+   "item_ids": [
+    "a07a48bdfee583f1"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sfadc2aa5302f72be",
+   "item_ids": [
+    "fadc2aa5302f72be"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s6a44357cb0585213",
+   "item_ids": [
+    "6a44357cb0585213"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s59d46538b759b9ba",
+   "item_ids": [
+    "59d46538b759b9ba"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sdaa0854ea2240b1b",
+   "item_ids": [
+    "daa0854ea2240b1b"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s810179e484a7321a",
+   "item_ids": [
+    "810179e484a7321a"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s973da3e90a5ecb9a",
+   "item_ids": [
+    "973da3e90a5ecb9a"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sadf604e7c695e8b8",
+   "item_ids": [
+    "adf604e7c695e8b8"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s56e9e87124f2896a",
+   "item_ids": [
+    "56e9e87124f2896a"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s8d837b765b9d686b",
+   "item_ids": [
+    "8d837b765b9d686b"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s12d49d707f1961ff",
+   "item_ids": [
+    "12d49d707f1961ff"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "se411c79af650c23a",
+   "item_ids": [
+    "e411c79af650c23a"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s3e9f536ff7f15527",
+   "item_ids": [
+    "3e9f536ff7f15527"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s9b7e2543b4ad04b7",
+   "item_ids": [
+    "9b7e2543b4ad04b7"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s3080940d71d8d087",
+   "item_ids": [
+    "3080940d71d8d087",
+    "04ebbc77a1e0d095",
+    "074f61a59ce019cb",
+    "e1f7866243d89215"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Un port saoudien de la mer Rouge visé par un missile houthi",
+    "summary": "La coalition dirigée par l'Arabie saoudite affirme qu'un port sur la mer Rouge a été visé par un missile tiré par les rebelles houthis du Yémen.",
+    "why": "Escalade des attaques houthies contre les infrastructures maritimes et pétrolières du Golfe.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "conflits",
+     "ressources"
+    ],
+    "industries": [
+     "maritime",
+     "ogme"
+    ],
+    "countries": [
+     "SA",
+     "YE"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 3,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "sa77e1a9b31128e1c",
+   "item_ids": [
+    "a77e1a9b31128e1c"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s075d1284d639846a",
+   "item_ids": [
+    "075d1284d639846a",
+    "9355b7886e116678",
+    "ed5f194a1cdbacbf",
+    "8960b2193b65347a",
+    "f8da5fa0cc4ee944",
+    "72af72b00f4c0ae6"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Blue Origin réalise le premier essai à feu du second étage de New Glenn à Stennis",
+    "summary": "Blue Origin a mené le premier essai à feu statique du second étage GS2 de sa fusée New Glenn sur le site rénové de Stennis.",
+    "why": "Ce test valide une étape clé pour la montée en cadence de Blue Origin, concurrent potentiel pour les lancements de satellites d'observation.",
+    "tabs": [
+     "concurrents"
+    ],
+    "themes": [
+     "lancements"
+    ],
+    "industries": [],
+    "countries": [
+     "US"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 2,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s95fe1ad1a8793161",
+   "item_ids": [
+    "95fe1ad1a8793161"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "seab882d3c283b520",
+   "item_ids": [
+    "eab882d3c283b520"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sde321fea2877e5fd",
+   "item_ids": [
+    "de321fea2877e5fd"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sbbc433c050e7bef0",
+   "item_ids": [
+    "bbc433c050e7bef0"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s6c5c5155526e5cc7",
+   "item_ids": [
+    "6c5c5155526e5cc7"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s32920a9cd844a12c",
+   "item_ids": [
+    "32920a9cd844a12c"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s82f0e455da5e8ce9",
+   "item_ids": [
+    "82f0e455da5e8ce9",
+    "45be4cc607d3f414",
+    "6c5074608762dad6"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Un pétrolier indien attaqué au large des Émirats arabes unis, équipage indemne",
+    "summary": "Un pétrolier battant pavillon indien transportant 33 marins a été visé par un projectile près des Émirats arabes unis, sans victime.",
+    "why": "Nouvelle attaque dans le Golfe qui accroît la demande de surveillance maritime par satellite.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "conflits",
+     "ressources"
+    ],
+    "industries": [
+     "maritime",
+     "ogme"
+    ],
+    "countries": [
+     "IN",
+     "AE"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 3,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "sf75a99306a74a9d3",
+   "item_ids": [
+    "f75a99306a74a9d3"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "seb5f3493928fef65",
+   "item_ids": [
+    "eb5f3493928fef65"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "seefb8805c77d022e",
+   "item_ids": [
+    "eefb8805c77d022e"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s2b39c62f5b7e7b5b",
+   "item_ids": [
+    "2b39c62f5b7e7b5b"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "s56dddfeaea59b0be",
+   "item_ids": [
+    "56dddfeaea59b0be"
+   ],
+   "analysis": {},
+   "analysed_at": "",
+   "analysed_size": 0,
+   "analysis_model": ""
+  },
+  {
+   "id": "sf39d5539c8aa9699",
+   "item_ids": [
+    "f39d5539c8aa9699"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Mettre fin aux guerres à l'ère du 'hard power' de Trump : l'art de la négociation est-il mort ?",
+    "summary": "Un reportage examine si l'art de la négociation diplomatique survit face aux accords rapides, à la guerre de drones et aux nouvelles puissances de l'ère Trump.",
+    "why": "Les nouvelles formes de conflit, notamment la guerre de drones, renforcent le besoin de renseignement géospatial.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "conflits"
+    ],
+    "industries": [
+     "defense"
+    ],
+    "countries": [],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s0407bc9eefb71dc5",
+   "item_ids": [
+    "0407bc9eefb71dc5"
+   ],
+   "analysis": {
+    "relevant": false,
+    "title_fr": "Une entreprise d'Ottawa peine à se relever des inondations du 1er juillet",
+    "summary": "Une entreprise locale à Ottawa continue de subir les conséquences des inondations survenues le 1er juillet.",
+    "why": "",
+    "tabs": [],
+    "themes": [],
+    "industries": [],
+    "countries": [],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s9c9a115312b8983d",
+   "item_ids": [
+    "9c9a115312b8983d"
+   ],
+   "analysis": {
+    "relevant": false,
+    "title_fr": "Famacolor défend la hausse à 17,5% des droits de douane sur le polyester",
+    "summary": "L'entreprise Famacolor justifie le relèvement à 17,5% des droits de douane appliqués au polyester.",
+    "why": "",
+    "tabs": [],
+    "themes": [],
+    "industries": [],
+    "countries": [],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s0350d405129038c1",
+   "item_ids": [
+    "0350d405129038c1"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Liban : risque de confrontation entre le gouvernement et le Hezbollah",
+    "summary": "Des manifestations se poursuivent au Liban alors que le gouvernement cherche à désarmer le Hezbollah, soutenu par l'Iran, faisant craindre un conflit.",
+    "why": "Une escalade au Liban affecterait la stabilité régionale et la demande de surveillance pour les clients de défense et de sécurité.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "conflits"
+    ],
+    "industries": [
+     "defense",
+     "securite"
+    ],
+    "countries": [
+     "LB",
+     "IR"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "saf77cf57bad988bb",
+   "item_ids": [
+    "af77cf57bad988bb"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Des troupes françaises et britanniques s'entraînent sur le flanc est de l'OTAN face à la menace russe",
+    "summary": "La France, l'Estonie, la Lettonie et la Lituanie signent une déclaration pour renforcer leur coopération contre les opérations hybrides russes, tandis que des troupes françaises et britanniques s'entraînent sur le flanc est de l'OTAN.",
+    "why": "Le renforcement de la posture OTAN à l'est accroît la demande de renseignement et de surveillance géospatiale sur la Russie.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "conflits"
+    ],
+    "industries": [
+     "defense"
+    ],
+    "countries": [
+     "RU",
+     "FR",
+     "GB",
+     "EE",
+     "LV",
+     "LT"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s0f5b657f1821a8ed",
+   "item_ids": [
+    "0f5b657f1821a8ed"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Le Pentagone rassure les industriels de la défense sur les exemptions aux restrictions sur les minéraux chinois",
+    "summary": "Le Pentagone promet des exemptions d'urgence aux fabricants d'armement américains concernant l'interdiction des minéraux critiques chinois.",
+    "why": "La disponibilité des minéraux critiques affecte la production de systèmes de défense et spatiaux.",
+    "tabs": [
+     "economie"
+    ],
+    "themes": [
+     "sanctions",
+     "budgets"
+    ],
+    "industries": [
+     "defense"
+    ],
+    "countries": [
+     "US",
+     "CN"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s4dfef0074ba2d611",
+   "item_ids": [
+    "4dfef0074ba2d611"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Premier allumage pour la mission d'astéroïde Ramses de l'ESA et de la JAXA",
+    "summary": "La mission conjointe ESA-JAXA Ramses, dédiée à l'étude d'un astéroïde, effectue sa première mise sous tension.",
+    "why": "Illustre la coopération spatiale institutionnelle ESA-JAXA, pertinente pour l'écosystème spatial européen.",
+    "tabs": [
+     "economie"
+    ],
+    "themes": [
+     "programmes"
+    ],
+    "industries": [],
+    "countries": [
+     "JP"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s13ccbab8a8159c2b",
+   "item_ids": [
+    "13ccbab8a8159c2b"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "SpaceX ouvre son capital aux investisseurs particuliers",
+    "summary": "SpaceX envisage d'ouvrir son actionnariat aux investisseurs particuliers, une évolution surveillée par Wall Street.",
+    "why": "SpaceX est un concurrent direct majeur d'Airbus en lancement et constellations, son financement influence sa capacité d'expansion.",
+    "tabs": [
+     "concurrents"
+    ],
+    "themes": [
+     "financements"
+    ],
+    "industries": [
+     "connectivite"
+    ],
+    "countries": [
+     "US"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "sb09a01c599d7435a",
+   "item_ids": [
+    "b09a01c599d7435a"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Une plateforme numérique française pour mobiliser des citoyens bénévoles en cas de catastrophe",
+    "summary": "Une nouvelle plateforme numérique vise à mobiliser rapidement des citoyens en renfort des secours lors d'inondations ou d'incendies.",
+    "why": "Les outils numériques de gestion de crise complètent la surveillance satellite pour la réponse aux catastrophes.",
+    "tabs": [
+     "economie"
+    ],
+    "themes": [
+     "crises",
+     "programmes"
+    ],
+    "industries": [
+     "securite",
+     "foret_environnement"
+    ],
+    "countries": [
+     "FR"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s1fca51a3f4312785",
+   "item_ids": [
+    "1fca51a3f4312785"
+   ],
+   "analysis": {
+    "relevant": false,
+    "title_fr": "La guerre des prix des véhicules électriques chinois arrive au Royaume-Uni",
+    "summary": "Le patron de Geely estime que les exportateurs chinois ciblent le Royaume-Uni, marché automobile riche sans droits de douane élevés.",
+    "why": "",
+    "tabs": [],
+    "themes": [],
+    "industries": [],
+    "countries": [
+     "CN",
+     "GB"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s792d46c53786de75",
+   "item_ids": [
+    "792d46c53786de75",
+    "99e14a5201d1ac2d"
+   ],
+   "analysis": {
+    "relevant": false,
+    "title_fr": "Les États-Unis exécutent le tireur de Fort Hood par peloton militaire",
+    "summary": "Nidal Hasan, condamné pour avoir tué 13 personnes en 2009, doit être exécuté par l'armée américaine après le rejet de son dernier recours.",
+    "why": "",
+    "tabs": [],
+    "themes": [],
+    "industries": [],
+    "countries": [
+     "US"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "sd40ca6c000a9d87b",
+   "item_ids": [
+    "d40ca6c000a9d87b"
+   ],
+   "analysis": {
+    "relevant": false,
+    "title_fr": "Buffett met en garde contre les tarifs douaniers comme 'guerre' économique mondiale",
+    "summary": "Warren Buffett avertit que les tarifs douaniers constituent une guerre économique affectant 7,5 milliards de personnes.",
+    "why": "",
+    "tabs": [],
+    "themes": [],
+    "industries": [],
+    "countries": [],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s94fa94ff338e20b4",
+   "item_ids": [
+    "94fa94ff338e20b4"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Un soutien accru à l'Ukraine et des sanctions pourraient pousser Moscou à négocier, selon l'ambassadeur Crompton",
+    "summary": "Selon l'ambassadeur Crompton, un renforcement du soutien à l'Ukraine et des sanctions contre la Russie pourrait inciter le Kremlin à ouvrir des négociations.",
+    "why": "Le niveau des sanctions et du soutien occidental conditionne la demande militaire et de surveillance en Europe de l'Est.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "sanctions",
+     "conflits"
+    ],
+    "industries": [
+     "defense"
+    ],
+    "countries": [
+     "RU",
+     "UA"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s20c0a1aadc6062dc",
+   "item_ids": [
+    "20c0a1aadc6062dc"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "OHB rejette un rapport de Grizzly après une hausse boursière de 10,77%",
+    "summary": "Le fabricant allemand de satellites OHB rejette les accusations d'un rapport de Grizzly Research après un gain hebdomadaire de 10,77% de son action.",
+    "why": "OHB est un fournisseur et partenaire du secteur spatial européen, concurrent potentiel d'Airbus sur certains segments.",
+    "tabs": [
+     "concurrents"
+    ],
+    "themes": [
+     "financements"
+    ],
+    "industries": [
+     "defense"
+    ],
+    "countries": [
+     "DE"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "sd80ed63da6e4989a",
+   "item_ids": [
+    "d80ed63da6e4989a",
+    "d4533873df413db0"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Soudan : les cuisines communautaires bénévoles, un coût élevé mais vital",
+    "summary": "Au Soudan, les cuisines solidaires nourrissent des millions de familles malgré des coûts croissants, alors que l'aide humanitaire internationale diminue.",
+    "why": "",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "crises"
+    ],
+    "industries": [],
+    "countries": [
+     "SD"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 2,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s9e3efcd9b3c54e2d",
+   "item_ids": [
+    "9e3efcd9b3c54e2d"
+   ],
+   "analysis": {
+    "relevant": false,
+    "title_fr": "Interview de Shaka Hislop sur la NASA, Newcastle et la Coupe du monde 2006",
+    "summary": "Entretien avec l'ancien footballeur Shaka Hislop évoquant la NASA, Newcastle et la Coupe du monde 2006.",
+    "why": "",
+    "tabs": [],
+    "themes": [],
+    "industries": [],
+    "countries": [
+     "US"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s963ce755bd8645bf",
+   "item_ids": [
+    "963ce755bd8645bf"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Guerre Russie-Ukraine : risque d'escalade entre provocations et négociations",
+    "summary": "Un article analyse le risque de déflagration dans la guerre russe contre l'Ukraine, entre tentatives de provocation et pistes de négociation.",
+    "why": "L'évolution du conflit influence la demande de renseignement géospatial et les budgets de défense européens.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "conflits"
+    ],
+    "industries": [
+     "defense"
+    ],
+    "countries": [
+     "RU",
+     "UA"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "sc6fc841f0db913f5",
+   "item_ids": [
+    "c6fc841f0db913f5"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Des drones RSF visent des sites civils dans l'État du Nil Bleu au Soudan",
+    "summary": "Les Forces de soutien rapide (RSF) ont mené des frappes de drones contre des sites civils dans l'État du Nil Bleu, selon un groupe de défense des droits humains.",
+    "why": "Cette escalade des frappes de drones au Soudan illustre la demande croissante de surveillance satellite dans les zones de conflit africain.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "conflits"
+    ],
+    "industries": [
+     "defense",
+     "securite"
+    ],
+    "countries": [
+     "SD"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "sd1dcee9205bf4af7",
+   "item_ids": [
+    "d1dcee9205bf4af7"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Trump affirme que l'accord sur les terres rares avec l'Ukraine rapporte des milliards aux USA",
+    "summary": "Le président américain Trump déclare que l'accord sur les terres rares conclu avec l'Ukraine génère des milliards de dollars de revenus pour les États-Unis.",
+    "why": "L'accès aux terres rares est stratégique pour les technologies de défense et spatiales, un enjeu suivi par le secteur.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "ressources"
+    ],
+    "industries": [
+     "defense"
+    ],
+    "countries": [
+     "UA",
+     "US"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s9e69dba85e3ee2c8",
+   "item_ids": [
+    "9e69dba85e3ee2c8"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Au Forum de Doha, frustration face à la guerre USA-Iran et aux frappes à Gaza",
+    "summary": "Des dirigeants réunis au Forum de Doha expriment leur frustration devant la poursuite du conflit USA-Iran et des frappes sur Gaza.",
+    "why": "La persistance de ces conflits maintient une forte demande de renseignement géospatial dans la région.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "conflits"
+    ],
+    "industries": [
+     "defense",
+     "securite"
+    ],
+    "countries": [
+     "US",
+     "IR",
+     "PS"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s2220270aff23046e",
+   "item_ids": [
+    "2220270aff23046e",
+    "23b228ae7fded45a"
+   ],
+   "analysis": {
+    "relevant": false,
+    "title_fr": "Un gouvernement prévoit un cadre salarial pour prévenir les tensions sociales",
+    "summary": "Un gouvernement non précisé annonce un plan de révision salariale visant à éviter des troubles sociaux et stimuler la productivité.",
+    "why": "",
+    "tabs": [],
+    "themes": [],
+    "industries": [],
+    "countries": [],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s0c7d40c9f28a481a",
+   "item_ids": [
+    "0c7d40c9f28a481a"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Le télescope Hubble perd de l'altitude, la NASA cherche de l'aide pour le sauver",
+    "summary": "Depuis 2022, Hubble a perdu 45 km d'altitude et pourrait se désintégrer sans intervention ; la NASA sollicite une aide extérieure pour relever son orbite.",
+    "why": "Ce besoin illustre la demande croissante de services de maintenance et de relevage orbital pour satellites vieillissants.",
+    "tabs": [
+     "economie"
+    ],
+    "themes": [
+     "programmes"
+    ],
+    "industries": [],
+    "countries": [
+     "US"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "sdc072b101e046851",
+   "item_ids": [
+    "dc072b101e046851"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Kratos sous-performe face à Rocket Lab sur les marchés boursiers",
+    "summary": "Un article financier compare les performances boursières de Kratos et Rocket Lab, ce dernier surperformant son concurrent spatial.",
+    "why": "Suivre la performance de concurrents comme Rocket Lab et Kratos aide à évaluer la dynamique du marché spatial.",
+    "tabs": [
+     "concurrents"
+    ],
+    "themes": [
+     "financements"
+    ],
+    "industries": [],
+    "countries": [
+     "US"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s787881d26f71f791",
+   "item_ids": [
+    "787881d26f71f791"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Les frappes de drones 'fantômes' transforment la guerre en Afrique",
+    "summary": "De nouveaux drones furtifs modifient les tactiques militaires sur le continent africain selon un rapport sur cette évolution.",
+    "why": "La prolifération des drones en Afrique crée une demande accrue de renseignement géospatial pour suivre ces conflits.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "conflits"
+    ],
+    "industries": [
+     "defense",
+     "securite"
+    ],
+    "countries": [],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "sd7351930ac12f112",
+   "item_ids": [
+    "d7351930ac12f112"
+   ],
+   "analysis": {
+    "relevant": false,
+    "title_fr": "France : les droits de douane sur smartphones et pièces auto examinés dans le PLF 2027",
+    "summary": "Le projet de loi de finances 2027 français examine les droits de douane applicables aux smartphones et pièces automobiles.",
+    "why": "",
+    "tabs": [],
+    "themes": [],
+    "industries": [],
+    "countries": [
+     "FR"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s8568047655567aff",
+   "item_ids": [
+    "8568047655567aff"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Les tensions à Ormuz retardent l'expansion gazière du North Field qatari",
+    "summary": "Le ministre qatari de l'Énergie indique que les perturbations dans le détroit d'Ormuz retardent le projet d'expansion du North Field.",
+    "why": "Un retard sur ce méga-projet gazier illustre l'impact des tensions maritimes sur les infrastructures énergétiques, secteur client clé.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "conflits",
+     "ressources"
+    ],
+    "industries": [
+     "ogme",
+     "maritime"
+    ],
+    "countries": [
+     "QA"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s54fb7acf23d1ba5b",
+   "item_ids": [
+    "54fb7acf23d1ba5b"
+   ],
+   "analysis": {
+    "relevant": false,
+    "title_fr": "Remaniement aux institutions postales et télécoms congolaises",
+    "summary": "Un bouleversement affecte l'ARPTC, le FDSU et la SCPT, institutions de régulation postale et télécom en RDC.",
+    "why": "",
+    "tabs": [],
+    "themes": [],
+    "industries": [],
+    "countries": [],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s1ee769d8da89a703",
+   "item_ids": [
+    "1ee769d8da89a703"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Le Royaume-Uni presse la Russie, Burnham ajoute des sanctions",
+    "summary": "Le gouvernement britannique intensifie la pression sur la Russie tandis qu'Andy Burnham annonce de nouvelles sanctions.",
+    "why": "De nouvelles sanctions contre la Russie peuvent renforcer la demande de suivi satellite des flottes et activités sanctionnées.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "sanctions"
+    ],
+    "industries": [
+     "maritime",
+     "finance_assurance"
+    ],
+    "countries": [
+     "GB",
+     "RU"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s8c88d24fcb722e47",
+   "item_ids": [
+    "8c88d24fcb722e47"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "L'Iran signale l'explosion d'un pétrolier près du détroit d'Ormuz",
+    "summary": "Les Gardiens de la révolution iraniens rapportent l'explosion d'un pétrolier près du détroit d'Ormuz, dans un contexte de tensions croissantes.",
+    "why": "Ces incidents maritimes accroissent les risques pour le trafic pétrolier et la demande de surveillance satellite.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "conflits",
+     "ressources"
+    ],
+    "industries": [
+     "maritime",
+     "ogme"
+    ],
+    "countries": [
+     "IR"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "sebfc4234ac3d4bff",
+   "item_ids": [
+    "ebfc4234ac3d4bff"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Guterres : l'Iran pourrait réouvrir le détroit d'Ormuz contre reconnaissance nucléaire",
+    "summary": "Le secrétaire général de l'ONU suggère qu'un compromis sur le statut nucléaire de l'Iran pourrait aboutir à la réouverture du détroit d'Ormuz, fermé dans le conflit Iran-USA.",
+    "why": "Le détroit d'Ormuz est vital pour le trafic pétrolier mondial ; sa fermeture ou réouverture a un impact majeur sur le maritime et l'énergie.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "conflits",
+     "ressources"
+    ],
+    "industries": [
+     "maritime",
+     "ogme"
+    ],
+    "countries": [
+     "IR",
+     "US"
+    ],
+    "impact": "fort"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "sf490b9f9dfb1555d",
+   "item_ids": [
+    "f490b9f9dfb1555d"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "La coalition saoudienne intercepte un drone houthi après une frappe portuaire",
+    "summary": "La coalition dirigée par l'Arabie saoudite a intercepté un drone houthi peu après une frappe sur un port saoudien en mer Rouge.",
+    "why": "Les attaques houthies menacent la sécurité maritime et les infrastructures portuaires, un enjeu suivi par la surveillance géospatiale.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "conflits",
+     "ressources"
+    ],
+    "industries": [
+     "maritime",
+     "securite"
+    ],
+    "countries": [
+     "SA",
+     "YE"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s3d0b07aeca176b4e",
+   "item_ids": [
+    "3d0b07aeca176b4e"
+   ],
+   "analysis": {
+    "relevant": false,
+    "title_fr": "Masrour Barzani vient en aide aux victimes des inondations de Kirkouk",
+    "summary": "Le dirigeant kurde irakien Masrour Barzani apporte une aide aux populations touchées par des inondations à Kirkouk.",
+    "why": "",
+    "tabs": [],
+    "themes": [],
+    "industries": [],
+    "countries": [],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "sef8af4037f0f2ef6",
+   "item_ids": [
+    "ef8af4037f0f2ef6"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Rocket Lab : l'accord Iridium pourrait faire grimper l'action à 80$ d'ici 2030",
+    "summary": "Un analyste financier estime que l'accord entre Rocket Lab et Iridium pourrait porter l'action du lanceur à 80 dollars d'ici 2030 en modifiant ses perspectives de revenus.",
+    "why": "Rocket Lab est un concurrent direct d'Airbus en lancement et services spatiaux ; sa dynamique financière influence le marché.",
+    "tabs": [
+     "concurrents"
+    ],
+    "themes": [
+     "financements"
+    ],
+    "industries": [
+     "connectivite"
+    ],
+    "countries": [
+     "US"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s2f1d9eec0b6699d2",
+   "item_ids": [
+    "2f1d9eec0b6699d2"
+   ],
+   "analysis": {
+    "relevant": false,
+    "title_fr": "Pourquoi les tarifs douaniers de Trump ne relanceront pas l'industrie américaine",
+    "summary": "Une analyse explique que la guerre commerciale de Trump contre la Chine ne suffira pas à relocaliser la production manufacturière américaine.",
+    "why": "",
+    "tabs": [],
+    "themes": [],
+    "industries": [],
+    "countries": [
+     "CN",
+     "US"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "sc3c66e3cb848dd99",
+   "item_ids": [
+    "c3c66e3cb848dd99"
+   ],
+   "analysis": {
+    "relevant": false,
+    "title_fr": "Petits commerçants américains pénalisés par les tarifs douaniers de Trump",
+    "summary": "Les petits détaillants américains dépendants des importations répercutent la hausse des tarifs douaniers sur les prix pendant les fêtes.",
+    "why": "",
+    "tabs": [],
+    "themes": [],
+    "industries": [],
+    "countries": [
+     "US"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "sff0d4a1f7b0847c8",
+   "item_ids": [
+    "ff0d4a1f7b0847c8"
+   ],
+   "analysis": {
+    "relevant": false,
+    "title_fr": "Chine : au moins 26 morts dans l'incendie d'un tunnel autoroutier",
+    "summary": "Un incendie provoqué par un camion en flammes dans un tunnel autoroutier de l'est de la Chine a fait au moins 26 morts.",
+    "why": "",
+    "tabs": [],
+    "themes": [],
+    "industries": [],
+    "countries": [
+     "CN"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s0f25ab5bf524c64f",
+   "item_ids": [
+    "0f25ab5bf524c64f"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "SpaceX envisage le Vietnam comme pôle mondial de fabrication de Starlink",
+    "summary": "SpaceX étudierait le Vietnam comme site de fabrication mondial pour ses terminaux et satellites Starlink.",
+    "why": "Une implantation industrielle au Vietnam renforcerait la capacité de production de SpaceX face aux autres opérateurs de connectivité satellite.",
+    "tabs": [
+     "concurrents",
+     "economie"
+    ],
+    "themes": [
+     "produits",
+     "programmes"
+    ],
+    "industries": [
+     "connectivite"
+    ],
+    "countries": [
+     "VN",
+     "US"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s047c4842e3b892b3",
+   "item_ids": [
+    "047c4842e3b892b3",
+    "19ab5b8df558c329"
+   ],
+   "analysis": {
+    "relevant": false,
+    "title_fr": "Niger : un candidat réclame l'état d'urgence face à l'insécurité",
+    "summary": "Le candidat du parti SDP, Ndarani, demande l'instauration d'un état d'urgence au Niger en raison de la dégradation sécuritaire.",
+    "why": "",
+    "tabs": [],
+    "themes": [],
+    "industries": [],
+    "countries": [
+     "NE"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 2,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s23b5a995cb668033",
+   "item_ids": [
+    "23b5a995cb668033"
+   ],
+   "analysis": {
+    "relevant": false,
+    "title_fr": "Le pétrole saoudien devient moins cher pour les acheteurs asiatiques",
+    "summary": "Les prix du pétrole brut saoudien ont baissé pour les clients asiatiques, reflétant les évolutions du marché pétrolier.",
+    "why": "",
+    "tabs": [],
+    "themes": [],
+    "industries": [],
+    "countries": [
+     "SA"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s59f63d0f53f0531f",
+   "item_ids": [
+    "59f63d0f53f0531f",
+    "7aa9750ceeec6a24"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "La Chine aurait testé une interception orbitale avant les États-Unis via le satellite Shiyan-33",
+    "summary": "Selon Reuters, la Chine aurait testé un intercepteur orbital lancé depuis son satellite Shiyan-33, devançant les États-Unis dans ce domaine.",
+    "why": "Cette démonstration de capacité anti-satellite chinoise redéfinit la course aux armements spatiaux et la sécurité des constellations.",
+    "tabs": [
+     "geopolitique",
+     "concurrents"
+    ],
+    "themes": [
+     "conflits",
+     "programmes"
+    ],
+    "industries": [
+     "defense"
+    ],
+    "countries": [
+     "CN",
+     "US"
+    ],
+    "impact": "fort"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s2fca55f4e3ec6832",
+   "item_ids": [
+    "2fca55f4e3ec6832"
+   ],
+   "analysis": {
+    "relevant": false,
+    "title_fr": "Titusville : actualités locales sur inondations, routes et SpaceX",
+    "summary": "Bulletin local de Titusville évoquant inondations, travaux routiers et activités de SpaceX, sans portée stratégique.",
+    "why": "",
+    "tabs": [],
+    "themes": [],
+    "industries": [],
+    "countries": [
+     "US"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s8564103dc83cf544",
+   "item_ids": [
+    "8564103dc83cf544"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Un cessez-le-feu localisé permet de restaurer l'électricité de la centrale de Zaporijjia",
+    "summary": "Un cessez-le-feu ponctuel a été instauré autour de la centrale nucléaire de Zaporijjia en Ukraine pour rétablir son approvisionnement électrique.",
+    "why": "La sécurité des infrastructures critiques comme les centrales nucléaires nécessite une surveillance satellite constante en zone de conflit.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "conflits",
+     "crises"
+    ],
+    "industries": [
+     "infrastructures"
+    ],
+    "countries": [
+     "UA"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "sb39cb77605c5f9f6",
+   "item_ids": [
+    "b39cb77605c5f9f6",
+    "c3f20582b7e9a1ee"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Nouvelles attaques de drones et missiles houthis contre la région de Farasan en Arabie saoudite",
+    "summary": "La coalition saoudienne rapporte de nouvelles attaques de missiles et drones houthis visant Farasan, dans le sud du royaume.",
+    "why": "Ces attaques répétées confirment l'instabilité persistante en mer Rouge, zone clé pour le commerce maritime mondial.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "conflits"
+    ],
+    "industries": [
+     "maritime"
+    ],
+    "countries": [
+     "SA",
+     "YE"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "sb889c1ec0bac0699",
+   "item_ids": [
+    "b889c1ec0bac0699"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "La Finlande confirme une explosion sur un navire de guerre russe près de sa frontière maritime",
+    "summary": "La Finlande a confirmé une explosion survenue sur un navire de guerre russe proche de sa frontière maritime, sans précision sur les causes.",
+    "why": "Cet incident près de la frontière finlandaise accroît les tensions en mer Baltique et les besoins de surveillance maritime régionale.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "conflits",
+     "ressources"
+    ],
+    "industries": [
+     "maritime",
+     "defense"
+    ],
+    "countries": [
+     "FI",
+     "RU"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s2ff09bea3dc91b40",
+   "item_ids": [
+    "2ff09bea3dc91b40"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "L'ONU juge probables des crimes de guerre israéliens au Liban",
+    "summary": "Un rapport de l'ONU conclut qu'il est probable qu'Israël ait commis des crimes de guerre au Liban, bien que la conclusion soit non contraignante.",
+    "why": "Ce constat alimente les tensions régionales et pourrait accroître la demande de preuves géospatiales sur les conflits.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "conflits"
+    ],
+    "industries": [
+     "defense"
+    ],
+    "countries": [
+     "IL",
+     "LB"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s05a75bc8364ab830",
+   "item_ids": [
+    "05a75bc8364ab830"
+   ],
+   "analysis": {
+    "relevant": false,
+    "title_fr": "Japon : régime disciplinaire renforcé pour les militaires américains à Okinawa",
+    "summary": "Le Japon et les États-Unis renforcent l'encadrement des 54 000 soldats américains stationnés à Okinawa, avec restrictions sur l'alcool et couvre-feu.",
+    "why": "",
+    "tabs": [],
+    "themes": [],
+    "industries": [],
+    "countries": [
+     "JP",
+     "US"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s11b677f113027ded",
+   "item_ids": [
+    "11b677f113027ded"
+   ],
+   "analysis": {
+    "relevant": false,
+    "title_fr": "Amende de 50 000 dollars et peine de prison pour non-respect des ordres anti-sécheresse",
+    "summary": "Des sanctions pénales sont prévues pour les contrevenants aux restrictions liées à la sécheresse, sans précision du pays concerné.",
+    "why": "",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "crises"
+    ],
+    "industries": [
+     "agriculture"
+    ],
+    "countries": [],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s6e3aec9984bd153d",
+   "item_ids": [
+    "6e3aec9984bd153d"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Israël en alerte maximale face à une possible attaque iranienne de missiles",
+    "summary": "L'armée israélienne est en état d'alerte élevée en raison d'une menace de frappe de missiles iraniens.",
+    "why": "Signale une possible escalade militaire au Moyen-Orient, renforçant la demande de surveillance par imagerie satellite.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "conflits"
+    ],
+    "industries": [
+     "defense",
+     "securite"
+    ],
+    "countries": [
+     "IL",
+     "IR"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s76182b0ca47b80c1",
+   "item_ids": [
+    "76182b0ca47b80c1"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Un pétrolier russe saisi menace de polluer la côte jurassique britannique",
+    "summary": "Un pétrolier lié à la Russie, saisi par les Royal Marines, fait craindre un risque de marée noire sur le site classé Unesco de la côte jurassique, en pleine tempête.",
+    "why": "Souligne les risques environnementaux liés à la flotte fantôme russe, un enjeu pour la surveillance maritime par satellite.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "sanctions",
+     "ressources"
+    ],
+    "industries": [
+     "maritime",
+     "foret_environnement",
+     "ogme"
+    ],
+    "countries": [
+     "GB",
+     "RU"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "see5d8bcf3c46d543",
+   "item_ids": [
+    "ee5d8bcf3c46d543"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Népal : les rescapés des inondations luttent pour se reconstruire 100 jours après la catastrophe",
+    "summary": "Cent jours après les inondations d'août, les survivants au Népal peinent encore à rebâtir leur vie et leurs infrastructures.",
+    "why": "Illustre les besoins persistants en cartographie et suivi satellite pour la reconstruction post-catastrophe.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "crises"
+    ],
+    "industries": [
+     "foret_environnement",
+     "infrastructures"
+    ],
+    "countries": [
+     "NP"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s65d8c965e2a057ca",
+   "item_ids": [
+    "65d8c965e2a057ca",
+    "6d05cd5c1c7edc5b"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "L'UE estime que de récentes attaques russes en Ukraine pourraient être des crimes de guerre",
+    "summary": "L'Union européenne affirme que les frappes russes récentes contre l'Ukraine pourraient constituer des crimes de guerre.",
+    "why": "Renforce la pression géopolitique sur la Russie et la demande de preuves, notamment via l'imagerie satellite, pour documenter les violations.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "conflits"
+    ],
+    "industries": [
+     "defense",
+     "securite"
+    ],
+    "countries": [
+     "UA",
+     "RU"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s7b7001ee63ead616",
+   "item_ids": [
+    "7b7001ee63ead616"
+   ],
+   "analysis": {
+    "relevant": false,
+    "title_fr": "Un gouvernement envisage un cadre salarial permanent pour éviter les troubles sociaux",
+    "summary": "Un gouvernement étudie la mise en place d'un cadre de rémunération permanent pour prévenir les conflits du travail.",
+    "why": "",
+    "tabs": [
+     "economie"
+    ],
+    "themes": [],
+    "industries": [],
+    "countries": [],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s10b503fa590e5a41",
+   "item_ids": [
+    "10b503fa590e5a41",
+    "a338430c7a2d8fc9",
+    "40ffad713cb92f78",
+    "931138ad272d6d56"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Le MI6 affirme que plus de 600 000 soldats russes ont été tués en Ukraine",
+    "summary": "Dans un discours rare, le chef du MI6 britannique estime à plus de 600 000 le nombre de soldats russes tués depuis le début de la guerre en Ukraine.",
+    "why": "Cette estimation souligne l'ampleur du conflit et le besoin continu de renseignement géospatial pour le suivre.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "conflits"
+    ],
+    "industries": [
+     "defense"
+    ],
+    "countries": [
+     "RU",
+     "UA",
+     "GB"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 2,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s98223d452e1925b0",
+   "item_ids": [
+    "98223d452e1925b0"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Les valeurs spatiales jugées sous-évaluées hors SpaceX selon un analyste",
+    "summary": "Un article d'investissement estime que les valeurs du secteur spatial, à l'exception de SpaceX, sont redevenues bon marché et recommande un achat pour 2027.",
+    "why": "Donne un indicateur du sentiment des investisseurs envers les acteurs spatiaux concurrents d'Airbus.",
+    "tabs": [
+     "concurrents"
+    ],
+    "themes": [
+     "financements"
+    ],
+    "industries": [],
+    "countries": [
+     "US"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "se15a73088c6fb8bf",
+   "item_ids": [
+    "e15a73088c6fb8bf",
+    "8249b703f5b0e8b2"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Rocket Lab esquisse ses perspectives à cinq ans pour les investisseurs",
+    "summary": "Un article boursier analyse les perspectives de croissance de Rocket Lab sur cinq ans, en s'appuyant sur ses activités actuelles de lancement et de satellites.",
+    "why": "Rocket Lab est un concurrent direct d'Airbus en lancement et constellations ; ses perspectives financières éclairent la dynamique concurrentielle.",
+    "tabs": [
+     "concurrents"
+    ],
+    "themes": [
+     "produits"
+    ],
+    "industries": [
+     "defense",
+     "connectivite"
+    ],
+    "countries": [
+     "US"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s71a5e4852ea3cb89",
+   "item_ids": [
+    "71a5e4852ea3cb89"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "L'Inde avertit qu'elle agira si l'Iran relance un programme nucléaire militaire",
+    "summary": "Des responsables indiens affirment que New Delhi réagira si Téhéran reprend la poursuite d'armes nucléaires.",
+    "why": "Signale l'implication croissante d'acteurs tiers dans la crise nucléaire iranienne, facteur de tension régionale.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "conflits"
+    ],
+    "industries": [
+     "defense"
+    ],
+    "countries": [
+     "IR",
+     "IN"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "sf949d2089e83c085",
+   "item_ids": [
+    "f949d2089e83c085",
+    "0b421c7965796f29"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Les Houthis menacent les États-Unis en cas d'escalade militaire contre l'Iran",
+    "summary": "Les rebelles houthis du Yémen avertissent Washington de ne pas reprendre une action militaire contre l'Iran, dans un contexte de tensions croissantes dans le Golfe.",
+    "why": "Risque d'escalade régionale affectant la sécurité maritime et énergétique du détroit d'Ormuz et de la mer Rouge.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "conflits"
+    ],
+    "industries": [
+     "defense",
+     "maritime",
+     "ogme"
+    ],
+    "countries": [
+     "YE",
+     "US",
+     "IR"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s3c0d0d4cd540aaf4",
+   "item_ids": [
+    "3c0d0d4cd540aaf4"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "La France réduira de 50 % les visas touristiques délivrés aux Russes en 2027",
+    "summary": "Le ministre français des affaires étrangères Jean-Noël Barrot annonce une baisse de 50 % des visas touristiques pour les Russes et un renforcement des contrôles aux frontières Schengen.",
+    "why": "Illustre le durcissement des mesures occidentales contre la Russie dans le cadre de la guerre en Ukraine.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "sanctions"
+    ],
+    "industries": [],
+    "countries": [
+     "FR",
+     "RU",
+     "EE",
+     "UA"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s58ad5b566204422f",
+   "item_ids": [
+    "58ad5b566204422f"
+   ],
+   "analysis": {
+    "relevant": false,
+    "title_fr": "Un astronaute de la NASA court un marathon à 400 km au-dessus de la Terre",
+    "summary": "Un astronaute américain réalise un marathon de 42 km à bord de la Station spatiale internationale.",
+    "why": "",
+    "tabs": [
+     "concurrents"
+    ],
+    "themes": [],
+    "industries": [],
+    "countries": [
+     "US"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s98d56398deaddeda",
+   "item_ids": [
+    "98d56398deaddeda"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Le chef du MI6 alerte sur les risques de l'IA et la guerre cognitive russe",
+    "summary": "Blaise Metreweli, cheffe du MI6, avertit que l'IA rapproche le front des foyers et appelle à préserver l'agentivité humaine face à la guerre cognitive menée par la Russie.",
+    "why": "Souligne la montée des menaces hybrides et cognitives, un enjeu croissant pour le renseignement et la défense.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "conflits"
+    ],
+    "industries": [
+     "defense",
+     "securite"
+    ],
+    "countries": [
+     "RU",
+     "GB"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s9643aab7d9cb5ceb",
+   "item_ids": [
+    "9643aab7d9cb5ceb"
+   ],
+   "analysis": {
+    "relevant": false,
+    "title_fr": "Des « mers mortes » découvertes à 1770 mètres sous la mer Rouge",
+    "summary": "Des scientifiques ont trouvé des bassins hypersalins abritant des organismes extrêmophiles pouvant renseigner sur les origines de la vie sur Terre.",
+    "why": "",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [],
+    "industries": [],
+    "countries": [],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s2d921d7a4bf38a9f",
+   "item_ids": [
+    "2d921d7a4bf38a9f"
+   ],
+   "analysis": {
+    "relevant": false,
+    "title_fr": "Sénégal : Amnesty réclame des sanctions après un décès à Yoff",
+    "summary": "Amnesty International Sénégal demande des sanctions policières après un décès survenu à Yoff.",
+    "why": "",
+    "tabs": [],
+    "themes": [],
+    "industries": [],
+    "countries": [
+     "SN"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "sa184d4d24a7f6a10",
+   "item_ids": [
+    "a184d4d24a7f6a10",
+    "b1a7809209fcbeb2"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Gaza : 22 000 tentes inondées par les intempéries hivernales",
+    "summary": "Les tempêtes hivernales ont rendu inhabitables des milliers de tentes à Gaza, menaçant près d'un million de Palestiniens d'inondation.",
+    "why": "Illustre les besoins de cartographie satellite pour la réponse humanitaire aux catastrophes.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "crises"
+    ],
+    "industries": [
+     "foret_environnement",
+     "infrastructures"
+    ],
+    "countries": [
+     "PS"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s4e0fa6b7abe5d4c9",
+   "item_ids": [
+    "4e0fa6b7abe5d4c9"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Le trafic maritime reprend dans le détroit de Bab al-Mandeb malgré la menace houthie",
+    "summary": "Le trafic de navires dans le détroit de Bab al-Mandeb atteint son plus haut niveau depuis décembre 2023 malgré le conflit au Yémen.",
+    "why": "Surveille les routes maritimes stratégiques menacées, un cas d'usage clé pour l'imagerie satellite maritime.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "ressources",
+     "conflits"
+    ],
+    "industries": [
+     "maritime"
+    ],
+    "countries": [
+     "YE"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "sf0b3897a877a0d91",
+   "item_ids": [
+    "f0b3897a877a0d91"
+   ],
+   "analysis": {
+    "relevant": false,
+    "title_fr": "Un planétarium américain diffuse en direct les premières images du télescope Roman",
+    "summary": "Le planétarium TAMIU organise une diffusion en direct de la NASA montrant les premières images du télescope Roman.",
+    "why": "",
+    "tabs": [],
+    "themes": [],
+    "industries": [],
+    "countries": [
+     "US"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s1a653d38bc6a2437",
+   "item_ids": [
+    "1a653d38bc6a2437"
+   ],
+   "analysis": {
+    "relevant": false,
+    "title_fr": "SpaceX construirait 3GW de capacité de calcul selon SemiAnalysis",
+    "summary": "Un rapport évoque un projet SpaceX de 3GW de puissance de calcul alors que les prix de location de GPU reculent de 10%.",
+    "why": "",
+    "tabs": [],
+    "themes": [],
+    "industries": [],
+    "countries": [
+     "US"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s9b97b5b2c7b0e120",
+   "item_ids": [
+    "9b97b5b2c7b0e120"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "La Corée du Nord achève son premier sous-marin nucléaire lance-missiles",
+    "summary": "Pyongyang serait proche d'achever son premier sous-marin stratégique nucléaire de 8700 tonnes capable de tirer des missiles.",
+    "why": "Renforce les besoins de surveillance satellite des capacités militaires nord-coréennes.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "conflits"
+    ],
+    "industries": [
+     "defense"
+    ],
+    "countries": [
+     "KP"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s1f97e2f2d0aca1f4",
+   "item_ids": [
+    "1f97e2f2d0aca1f4",
+    "fb7763ce24d254e3"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Téhéran exclut toute solution militaire ou par sanctions avec Washington",
+    "summary": "Le ministre iranien des Affaires étrangères Araghchi affirme qu'il n'existe pas de solution militaire ou fondée sur les sanctions à la crise avec les États-Unis.",
+    "why": "Maintient la tension dans le Golfe, zone surveillée par imagerie satellite pour le trafic maritime et militaire.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "sanctions",
+     "conflits"
+    ],
+    "industries": [
+     "defense",
+     "maritime"
+    ],
+    "countries": [
+     "IR",
+     "US"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s6fa81192b7fd1482",
+   "item_ids": [
+    "6fa81192b7fd1482"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "La France veut devenir une puissance militaire en Arctique",
+    "summary": "Paris affiche l'ambition de renforcer sa présence militaire dans l'Arctique, du Groenland à la Finlande.",
+    "why": "L'intérêt croissant pour l'Arctique accroît la demande de surveillance satellite des zones polaires.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "conflits",
+     "ressources"
+    ],
+    "industries": [
+     "defense"
+    ],
+    "countries": [
+     "FR",
+     "FI"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "scc26a8552d5de90f",
+   "item_ids": [
+    "cc26a8552d5de90f"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Ukraine : des agentes du renseignement aident à localiser les tirs russes",
+    "summary": "Dans la région de Donetsk, des militaires ukrainiennes du renseignement de combat exploitent les failles de sécurité russes pour anticiper les frappes et sauver des soldats.",
+    "why": "Illustre l'importance du renseignement tactique et de la surveillance dans la guerre en Ukraine.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "conflits"
+    ],
+    "industries": [
+     "defense",
+     "securite"
+    ],
+    "countries": [
+     "UA",
+     "RU"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "se490fd97beeda43f",
+   "item_ids": [
+    "e490fd97beeda43f",
+    "6cf56efc45b5042b"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "Terres rares : la France et l'Europe face à un défi stratégique",
+    "summary": "L'Europe cherche à réduire sa dépendance aux terres rares critiques pour ses industries technologiques et de défense.",
+    "why": "La dépendance aux terres rares affecte la production de satellites et d'équipements de défense européens.",
+    "tabs": [
+     "geopolitique"
+    ],
+    "themes": [
+     "ressources"
+    ],
+    "industries": [
+     "defense",
+     "ogme"
+    ],
+    "countries": [
+     "FR"
+    ],
+    "impact": "moyen"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "s7206be4446a05fc4",
+   "item_ids": [
+    "7206be4446a05fc4"
+   ],
+   "analysis": {
+    "relevant": false,
+    "title_fr": "Les avoirs en bitcoin de Tesla et SpaceX perdent 1,2 Md$",
+    "summary": "Les réserves de bitcoin de Tesla et SpaceX ont perdu 1,2 milliard de dollars depuis septembre, sans risque immédiat selon Musk.",
+    "why": "",
+    "tabs": [],
+    "themes": [],
+    "industries": [],
+    "countries": [
+     "US"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
+   "analysed_size": 1,
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "sfa86dafc868558bf",
+   "item_ids": [
+    "fa86dafc868558bf"
+   ],
+   "analysis": {
+    "relevant": true,
+    "title_fr": "SpaceX envisagerait de lancer un million de centres de données en orbite",
+    "summary": "Un article destiné aux investisseurs évoque le projet de SpaceX de déployer jusqu'à un million de centres de données dans l'espace, sans calendrier précis.",
+    "why": "Si confirmé, ce projet redéfinirait l'usage de l'orbite basse pour le calcul et la connectivité.",
+    "tabs": [
+     "concurrents"
+    ],
+    "themes": [
+     "produits"
+    ],
+    "industries": [
+     "connectivite"
+    ],
+    "countries": [
+     "US"
+    ],
+    "impact": "faible"
+   },
+   "analysed_at": "2026-12-05T16:21:28+01:00",
    "analysed_size": 1,
    "analysis_model": "claude_cli:sonnet"
   }
