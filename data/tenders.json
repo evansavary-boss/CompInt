@@ -33,15 +33,15 @@
    "ZAR": 18.889
   }
  },
- "updated_at": "2026-12-05T16:36:53+01:00",
+ "updated_at": "2026-12-06T16:39:08+01:00",
  "sources": [
   {
    "name": "TED",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "ok": true,
    "error": "",
-   "fetched": 48,
-   "kept": 41,
+   "fetched": 37,
+   "kept": 31,
    "via": "tender"
   },
   {
@@ -49,21 +49,21 @@
    "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
    "ok": true,
    "error": "",
-   "fetched": 610,
-   "kept": 6,
+   "fetched": 130,
+   "kept": 3,
    "via": "tender"
   }
  ],
  "last_run": {
-  "new": 1,
+  "new": 0,
   "sources": [
    {
     "name": "TED",
     "url": "https://api.ted.europa.eu/v3/notices/search",
     "ok": true,
     "error": "",
-    "fetched": 48,
-    "kept": 41,
+    "fetched": 37,
+    "kept": 31,
     "via": "tender"
    },
    {
@@ -71,20 +71,20 @@
     "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
     "ok": true,
     "error": "",
-    "fetched": 610,
-    "kept": 6,
+    "fetched": 130,
+    "kept": 3,
     "via": "tender"
    }
   ],
   "analysis": {
-   "analysed": 1,
-   "relevant": 1,
+   "analysed": 0,
+   "relevant": 0,
    "error": "",
-   "cost_usd": 0.0335
+   "cost_usd": null
   },
   "pruned": 0
  },
- "fts_synced_until": "2026-12-05T15:00:00",
+ "fts_synced_until": "2026-12-06T15:00:00",
  "tenders": [
   {
    "id": "ted:846690-2026",
