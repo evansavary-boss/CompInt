@@ -1,47 +1,47 @@
 {
  "fx": {
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "rates": {
-   "USD": 1.0801,
-   "JPY": 173.95,
-   "CZK": 24.398,
-   "DKK": 7.4731,
-   "GBP": 0.83413,
-   "HUF": 369.65,
-   "PLN": 4.449,
-   "RON": 5.3496,
-   "SEK": 11.236,
-   "CHF": 0.9223,
+   "USD": 1.0865,
+   "JPY": 174.31,
+   "CZK": 24.387,
+   "DKK": 7.4734,
+   "GBP": 0.8367,
+   "HUF": 369.35,
+   "PLN": 4.43,
+   "RON": 5.3491,
+   "SEK": 11.214,
+   "CHF": 0.9259,
    "ISK": 137.0,
-   "NOK": 10.7485,
-   "TRY": 55.082,
-   "AUD": 1.6444,
-   "BRL": 6.1604,
-   "CAD": 1.5412,
-   "CNY": 7.2049,
-   "HKD": 8.4613,
-   "IDR": 19880.54,
-   "ILS": 3.5488,
-   "INR": 100.427,
-   "KRW": 1425.57,
-   "MXN": 21.3902,
-   "MYR": 4.5235,
-   "NZD": 2.0117,
-   "PHP": 69.213,
-   "SGD": 1.4002,
+   "NOK": 10.744,
+   "TRY": 55.4345,
+   "AUD": 1.6482,
+   "BRL": 6.1798,
+   "CAD": 1.5447,
+   "CNY": 7.2423,
+   "HKD": 8.5116,
+   "IDR": 19963.79,
+   "ILS": 3.582,
+   "INR": 100.751,
+   "KRW": 1425.84,
+   "MXN": 21.5174,
+   "MYR": 4.5231,
+   "NZD": 2.0119,
+   "PHP": 69.724,
+   "SGD": 1.4051,
    "THB": 36.783,
-   "ZAR": 18.889
+   "ZAR": 18.9007
   }
  },
- "updated_at": "2026-12-06T16:39:08+01:00",
+ "updated_at": "2026-12-07T19:52:28+01:00",
  "sources": [
   {
    "name": "TED",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "ok": true,
    "error": "",
-   "fetched": 37,
-   "kept": 31,
+   "fetched": 34,
+   "kept": 28,
    "via": "tender"
   },
   {
@@ -49,21 +49,21 @@
    "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
    "ok": true,
    "error": "",
-   "fetched": 130,
-   "kept": 3,
+   "fetched": 459,
+   "kept": 0,
    "via": "tender"
   }
  ],
  "last_run": {
-  "new": 0,
+  "new": 9,
   "sources": [
    {
     "name": "TED",
     "url": "https://api.ted.europa.eu/v3/notices/search",
     "ok": true,
     "error": "",
-    "fetched": 37,
-    "kept": 31,
+    "fetched": 34,
+    "kept": 28,
     "via": "tender"
    },
    {
@@ -71,21 +71,423 @@
     "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
     "ok": true,
     "error": "",
-    "fetched": 130,
-    "kept": 3,
+    "fetched": 459,
+    "kept": 0,
     "via": "tender"
    }
   ],
   "analysis": {
-   "analysed": 0,
-   "relevant": 0,
+   "analysed": 9,
+   "relevant": 2,
    "error": "",
-   "cost_usd": null
+   "cost_usd": 0.1049
   },
   "pruned": 0
  },
- "fts_synced_until": "2026-12-06T15:00:00",
+ "fts_synced_until": "2026-12-07T18:00:00",
  "tenders": [
+  {
+   "id": "ted:850208-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "850208-2026",
+   "notice_type": "can-standard",
+   "title": "Trabajos de actualización y mantenimiento de bases de datos catastrales",
+   "buyer": "Junta de Gobierno Local del Ayuntamiento de Pontevedra",
+   "buyer_country": "ES",
+   "published": "2026-12-07",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/850208-2026",
+   "cpv_label": "Services cadastraux",
+   "countries": [
+    "ES"
+   ],
+   "cpv": [
+    "71354300"
+   ],
+   "deadline": "",
+   "value": 150000.0,
+   "currency": "EUR",
+   "winners": [
+    "EIBISA NORTE S.L."
+   ],
+   "description": "Prestación de servicios de colaboración en la tramitación de declaraciones catastrales respeto de los bienes inmuebles del término municipal de Pontevedra, de forma que pueda cumplirse con lo dispuesto en el Convenio de colaboración en materia de gestión catastral firmado por este Ayuntamiento y la Dirección general del Catastro (antiguos modelos 902, 903 y 904), así como la actualización y mantenimiento de las bases de datos catastrales.",
+   "status": "",
+   "first_seen": "2026-12-07T19:52:28+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Actualisation et maintenance des bases de données cadastrales de Pontevedra",
+    "summary": "Prestation de services de collaboration pour la tramitation des déclarations cadastrales et la mise à jour des bases de données cadastrales de la commune de Pontevedra (Espagne).",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-07T19:52:28+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:850027-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "850027-2026",
+   "notice_type": "cn-standard",
+   "title": "Wykonanie dokumentacji projektowej dla zadania pn.: „Odbudowa ubezpieczeń koryta rzeki Odry. Usuwanie szkód powodziowych na rzece Odrze w km 82+150 - 82+700 wraz z odcinkowym remontem prawego brzegu rzeki w km 81+020 - 81+600 – prace przygotowawcze\".",
+   "buyer": "Państwowe Gospodarstwo Wodne Wody Polskie",
+   "buyer_country": "PL",
+   "published": "2026-12-07",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/850027-2026",
+   "cpv_label": "Services de conception technique pour la construction d'ouvrages de génie civil",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71322000",
+    "71352000",
+    "71354000",
+    "71355000",
+    "71351900",
+    "71313000",
+    "71320000",
+    "72242000",
+    "71242000",
+    "71248000"
+   ],
+   "deadline": "2027-01-12",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Przedmiotem zamówienia jest usługa polegająca na opracowaniu dokumentacji projektowej dla zadania pn.: „Odbudowa ubezpieczeń koryta rzeki Odry. Usuwanie szkód powodziowych na rzece Odrze w km 82+150 - 82+700 wraz z odcinkowym remontem prawego brzegu rzeki w km 81+020 - 81+600 – prace przygotowawcze” (dalej jako „Zadanie”) wraz z uzyskaniem wszystkich niezbędnych opinii/ uzgodnień/ pozwoleń/ decyzji oraz pełnieniem nadzoru autorskiego, umożliwiających wykonanie na jej podstawie robót budowlanych. Celem realizacji projektu jest odbudowa zniszczonych elementów ubezpieczenia brzegowego…",
+   "status": "",
+   "first_seen": "2026-12-07T19:52:28+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Étude technique pour la restauration des berges de l'Oder après dégâts d'inondation",
+    "summary": "Élaboration de la documentation de conception et suivi d'autorisation pour la restauration des protections de berges de l'Oder (Pologne), suite à des dégâts d'inondation.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-07T19:52:28+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:849751-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "849751-2026",
+   "notice_type": "can-standard",
+   "title": "Accord-cadre mono-attributaire à bons de commande pour des études et prestations annexes dans le cadre de projets d'eau et d'assainissement",
+   "buyer": "Communauté de communes du Grand Pic St-Loup",
+   "buyer_country": "FR",
+   "published": "2026-12-07",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/849751-2026",
+   "cpv_label": "Services topographiques",
+   "countries": [
+    "FR"
+   ],
+   "cpv": [
+    "71351810",
+    "71311100",
+    "71351500",
+    "71354100",
+    "71317210",
+    "71332000"
+   ],
+   "deadline": "",
+   "value": 295000.0,
+   "currency": "EUR",
+   "winners": [
+    "CABINET PAGES TIP",
+    "ALTEREO",
+    "VRD'TECT",
+    "CB DETECTIONS",
+    "AASCO - AS COURTHEZON",
+    "EGSA BTP"
+   ],
+   "description": "Accord-cadre mono-attributaire à bons de commande pour des études et prestations annexes dans le cadre de projets d'eau et d'assainissement",
+   "status": "",
+   "first_seen": "2026-12-07T19:52:28+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Accord-cadre d'études topographiques pour des projets d'eau et d'assainissement",
+    "summary": "Accord-cadre à bons de commande pour des études topographiques et prestations annexes liées à des projets d'eau et d'assainissement de la communauté de communes du Grand Pic St-Loup (France).",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-07T19:52:28+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:848849-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "848849-2026",
+   "notice_type": "cn-standard",
+   "title": "CONTRATO DE SERVICIOS DE DESARROLLO DE UNA PLATAFORMA INNOVADORA DE ANÁLISIS INTEGRADO DE DATOS ESPACIALES DE ANDALUCÍA",
+   "buyer": "JUNTA DE ANDALUCIA",
+   "buyer_country": "ES",
+   "published": "2026-12-07",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/848849-2026",
+   "cpv_label": "Services de commutation de données",
+   "countries": [
+    "ES"
+   ],
+   "cpv": [
+    "72300000",
+    "72310000",
+    "72320000",
+    "72330000",
+    "72200000",
+    "72210000",
+    "72220000",
+    "72230000",
+    "72240000",
+    "38221000",
+    "90714100"
+   ],
+   "deadline": "2026-12-11",
+   "value": 7693884.23,
+   "currency": "EUR",
+   "winners": [],
+   "description": "CONTRATO DE SERVICIOS DE DESARROLLO DE UNA PLATAFORMA INNOVADORA DE ANÁLISIS INTEGRADO DE DATOS ESPACIALES DE ANDALUCÍA",
+   "status": "",
+   "first_seen": "2026-12-07T19:52:28+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "cartographie",
+    "title_fr": "Plateforme d'analyse intégrée de données spatiales pour l'Andalousie",
+    "summary": "Développement d'un service pour une plateforme innovante d'analyse intégrée de données spatiales couvrant la région d'Andalousie (Espagne).",
+    "why": "Signal de besoin en plateforme régionale de données géospatiales, domaine où Airbus propose des services de données et d'analyse.",
+    "industries": [
+     "infrastructures",
+     "foncier"
+    ],
+    "fit": "moyenne"
+   },
+   "analysed_at": "2026-12-07T19:52:28+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:848831-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "848831-2026",
+   "notice_type": "cn-standard",
+   "title": "Réalisation de relevés à grand rendement du patrimoine routier sur l’ensemble du réseau routier national non concédé géré par la Direction des Routes d’Île-de-France (DIRIF)",
+   "buyer": "Direction régionale et interdépartementale de l'Environnement, de l’Aménagement et des Transports d’Île-de-France",
+   "buyer_country": "FR",
+   "published": "2026-12-07",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/848831-2026",
+   "cpv_label": "Services de développement de logiciels de traitement de l'image",
+   "countries": [
+    "FR"
+   ],
+   "cpv": [
+    "72212328",
+    "71354000",
+    "71355000",
+    "71354100"
+   ],
+   "deadline": "2027-01-25",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Réalisation de relevés à grand rendement du patrimoine routier sur l’ensemble du réseau routier national non concédé géré par la Direction des Routes d’Île-de-France (DIRIF)",
+   "status": "",
+   "first_seen": "2026-12-07T19:52:28+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "aerien_lidar",
+    "title_fr": "Relevés à grand rendement du patrimoine routier du réseau national non concédé en Île-de-France",
+    "summary": "Prestations de relevés à grand rendement (imagerie et traitement d'image) du patrimoine routier sur l'ensemble du réseau national non concédé géré par la DIRIF.",
+    "why": "Besoin de relevés et traitement d'image à grande échelle d'infrastructures routières, segment où des capacités aériennes/mobiles peuvent intervenir.",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-07T19:52:28+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:848392-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "848392-2026",
+   "notice_type": "can-standard",
+   "title": "Acord-cadru Servicii de cadastru si inscriere in cartea funciara / actualizare/ alipiri/ dezmembrari/ repozitionari/ relevee, etc. pentru imobilele (constructii si terenuri) ce apartin domeniului public si privat/ administrarea judetului Constanta",
+   "buyer": "U.A.T JUDETUL CONSTANTA - CONSILIUL JUDETEAN CONSTANTA",
+   "buyer_country": "RO",
+   "published": "2026-12-07",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/848392-2026",
+   "cpv_label": "Services cadastraux",
+   "countries": [
+    "RO"
+   ],
+   "cpv": [
+    "71354300"
+   ],
+   "deadline": "",
+   "value": 631262.81,
+   "currency": "RON",
+   "winners": [
+    "SC THEOTOP SRL"
+   ],
+   "description": "Acord cadru de “Servicii de cadastru și înscriere în cartea funciară/actualizare/alipiri/dezmembrări/repoziționări/relevee, etc. pentru imobilele (construcții și terenuri) ce aparțin domeniului public și privat/administrarea Județului Constanța”. Obiectivele din anexa atașată caietului de sarcini nu sunt limitative, patrimoniul Județului suferind modificări constante prin transfer de proprietate de la alte unități administrativ teritoriale precum și administrația publică centrală, necesitând servicii cadastrale în mod permanent. Orice operator economic interesat are dreptul de a solicita…",
+   "status": "",
+   "first_seen": "2026-12-07T19:52:28+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Services cadastraux pour les biens publics et privés du département de Constanța",
+    "summary": "Accord-cadre de services de cadastre, inscription et actualisation au livre foncier pour les immeubles du domaine public et privé du département de Constanța (Roumanie).",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-07T19:52:28+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:848258-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "848258-2026",
+   "notice_type": "can-standard",
+   "title": "Acord cadru - Servicii cadastrale si inscriere in cartea funciara a proprietatii publice a statului roman, al dreptului de administrare al Ministerului Transporturilor si al dreptului de concesiune al CNAIR SA, pentru reteaua de de drumuri nationale de pe raza DRDP Brasov",
+   "buyer": "COMPANIA NATIONALA DE ADMINISTRARE A INFRASTRUCTURII RUTIERE S.A. prin DRDP BRASOV",
+   "buyer_country": "RO",
+   "published": "2026-12-07",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/848258-2026",
+   "cpv_label": "Services cadastraux",
+   "countries": [
+    "RO"
+   ],
+   "cpv": [
+    "71354300"
+   ],
+   "deadline": "",
+   "value": 3401786.98,
+   "currency": "RON",
+   "winners": [
+    "ACADASTRU ONLINE CONSULT",
+    "CAR TOP",
+    "CORNEL & CORNEL TOPOEXIM S.R.L",
+    "SC THEOTOP SRL"
+   ],
+   "description": "Acord cadru - Servicii cadastrale si inscriere in cartea funciara a proprietatii publice a statului roman, al dreptului de administrare al Ministerului Transporturilor si al dreptului de concesiune al CNAIR SA, pentru reteaua de de drumuri nationale de pe raza DRDP Brasov. Termene pentru depunerea/raspunsul la solicitarile de clarificari/informatii suplimentare: A. In conformitate cu prevederile art. 160 alin. (1) din Legea nr. 98/2016, termenul limita pana la care orice operator economic interesat are dreptul de a solicita clarificari sau informatii suplimentare in legatura cu documentatia…",
+   "status": "",
+   "first_seen": "2026-12-07T19:52:28+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Services cadastraux pour le réseau routier national géré par la DRDP Brasov",
+    "summary": "Accord-cadre de services cadastraux et d'inscription au livre foncier pour le réseau de routes nationales relevant de la DRDP Brasov (Roumanie).",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-07T19:52:28+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:847989-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "847989-2026",
+   "notice_type": "cn-standard",
+   "title": "Προμήθεια λογισμικών, πολυμηχανήματος, Η/Υ, 3D εκτυπωτών, μη επανδρωμένων αεροσκαφών, πρέσας παραγωγής πυκνοποιημένων υλικών και θερμοζυγού πολλαπλών θέσεων",
+   "buyer": "Εθνικό Κέντρο Έρευνας και Τεχνολογικής Ανάπτυξης (Ε.Κ.Ε.Τ.Α.)",
+   "buyer_country": "GR",
+   "published": "2026-12-07",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/847989-2026",
+   "cpv_label": "Simulateurs",
+   "countries": [
+    "GR"
+   ],
+   "cpv": [
+    "34150000",
+    "42991200",
+    "48326000",
+    "48326100",
+    "30220000",
+    "90711500",
+    "30236000",
+    "30120000",
+    "42636100",
+    "38432000"
+   ],
+   "deadline": "2026-12-07",
+   "value": 473806.23,
+   "currency": "EUR",
+   "winners": [],
+   "description": "Αντικείμενο της σύμβασης είναι η “Προμήθεια λογισμικών, πολυμηχανήματος, Η/Υ, 3D εκτυπωτών, μη επανδρωμένων αεροσκαφών, πρέσας παραγωγής πυκνοποιημένων υλικών και θερμοζυγού πολλαπλών θέσεων”, η οποία χρηματοδοτείται από το Υποέργα 4, 5 και 6 της Πράξης «Έξυπνο εργαστήριο Πτολεμαΐδας 2.0» με φορέα χρηματοδότησης την Περιφέρεια Δυτικής Μακεδονίας και Κωδικό Πράξης MIS 6012154, η οποία έχει ενταχθεί στη Δράση «Ενίσχυση του παραγωγικού και οικονομικού Μετασχηματισμού της Περιφέρειας» του Επιχειρησιακού Προγράμματος «Δυτική Μακεδονία» 2021-2027, που χρηματοδοτείται από Πρόγραμμα Δημοσίων…",
+   "status": "",
+   "first_seen": "2026-12-07T19:52:28+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "aerien_lidar",
+    "title_fr": "Achat de logiciels, imprimantes 3D, drones et équipements pour un laboratoire intelligent",
+    "summary": "Achat de logiciels, PC, imprimantes 3D, drones et autres équipements de laboratoire pour le projet « Laboratoire intelligent de Ptolemaïda 2.0 », financé par la région de Macédoine occidentale (Grèce).",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-07T19:52:28+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:847619-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "847619-2026",
+   "notice_type": "can-standard",
+   "title": "Dynamický nákupní systém pro tvorbu BIM modelů skutečného stavu administrativních budov ČEPS formou pasportizace",
+   "buyer": "ČEPS, a.s.",
+   "buyer_country": "CZ",
+   "published": "2026-12-07",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/847619-2026",
+   "cpv_label": "Services d'architecture, services de construction, services d'ingénierie et services d'inspection",
+   "countries": [
+    "CZ"
+   ],
+   "cpv": [
+    "71000000",
+    "71242000",
+    "71300000",
+    "71354100"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [
+    "HRDLIČKA spol.s r.o.",
+    "cadconsulting, spol. s r.o.",
+    "INDESS, s.r.o.",
+    "di5.Tech s.r.o.",
+    "Controlis Solutions, s.r.o.",
+    "Ateliér Ostrava s.r.o.",
+    "Visual Systems s.r.o.",
+    "Ateliér Velehradský, s. r. o."
+   ],
+   "description": "Předmětem plnění veřejných zakázek zadávaných v DNS bude tvorba BIM modelů skutečného stavu jednotlivých staveb (administrativních budov) Zadavatele formou pasportizace, a to zpravidla na základě zpracování dostupné stávající dokumentace (včetně dokumentace v analogové podobě) a zaměření skutečného stavu konkrétní budovy metodou 3D laserového skenování. DNS není rozdělen na kategorie.",
+   "status": "",
+   "first_seen": "2026-12-07T19:52:28+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Modélisation BIM de bâtiments administratifs par scan laser 3D",
+    "summary": "Système d'achat dynamique pour la création de maquettes BIM de l'état réel de bâtiments administratifs de CEPS (Tchéquie) par relevé 3D au laser et exploitation de documentation existante.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-07T19:52:28+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
   {
    "id": "ted:846690-2026",
    "source": "ted",
