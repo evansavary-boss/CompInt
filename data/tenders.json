@@ -1,47 +1,47 @@
 {
  "fx": {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "rates": {
-   "USD": 1.0865,
-   "JPY": 174.31,
-   "CZK": 24.387,
-   "DKK": 7.4734,
-   "GBP": 0.8367,
-   "HUF": 369.35,
-   "PLN": 4.43,
-   "RON": 5.3491,
-   "SEK": 11.214,
-   "CHF": 0.9259,
+   "USD": 1.0846,
+   "JPY": 174.25,
+   "CZK": 24.485,
+   "DKK": 7.4739,
+   "GBP": 0.8349,
+   "HUF": 368.8,
+   "PLN": 4.4483,
+   "RON": 5.3502,
+   "SEK": 11.2315,
+   "CHF": 0.9278,
    "ISK": 137.0,
-   "NOK": 10.744,
-   "TRY": 55.4345,
-   "AUD": 1.6482,
-   "BRL": 6.1798,
-   "CAD": 1.5447,
-   "CNY": 7.2423,
-   "HKD": 8.5116,
-   "IDR": 19963.79,
-   "ILS": 3.582,
-   "INR": 100.751,
-   "KRW": 1425.84,
-   "MXN": 21.5174,
-   "MYR": 4.5231,
-   "NZD": 2.0119,
-   "PHP": 69.724,
-   "SGD": 1.4051,
-   "THB": 36.783,
-   "ZAR": 18.9007
+   "NOK": 10.6955,
+   "TRY": 55.3539,
+   "AUD": 1.6488,
+   "BRL": 6.2513,
+   "CAD": 1.5469,
+   "CNY": 7.2381,
+   "HKD": 8.4939,
+   "IDR": 19955.01,
+   "ILS": 3.5457,
+   "INR": 100.369,
+   "KRW": 1430.54,
+   "MXN": 21.5791,
+   "MYR": 4.493,
+   "NZD": 2.0072,
+   "PHP": 69.62,
+   "SGD": 1.4028,
+   "THB": 36.725,
+   "ZAR": 18.8969
   }
  },
- "updated_at": "2026-12-07T19:52:28+01:00",
+ "updated_at": "2026-12-08T19:04:02+01:00",
  "sources": [
   {
    "name": "TED",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "ok": true,
    "error": "",
-   "fetched": 34,
-   "kept": 28,
+   "fetched": 44,
+   "kept": 36,
    "via": "tender"
   },
   {
@@ -49,21 +49,21 @@
    "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
    "ok": true,
    "error": "",
-   "fetched": 459,
-   "kept": 0,
+   "fetched": 946,
+   "kept": 10,
    "via": "tender"
   }
  ],
  "last_run": {
-  "new": 9,
+  "new": 20,
   "sources": [
    {
     "name": "TED",
     "url": "https://api.ted.europa.eu/v3/notices/search",
     "ok": true,
     "error": "",
-    "fetched": 34,
-    "kept": 28,
+    "fetched": 44,
+    "kept": 36,
     "via": "tender"
    },
    {
@@ -71,21 +71,1030 @@
     "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
     "ok": true,
     "error": "",
-    "fetched": 459,
-    "kept": 0,
+    "fetched": 946,
+    "kept": 10,
     "via": "tender"
    }
   ],
   "analysis": {
-   "analysed": 9,
-   "relevant": 2,
+   "analysed": 20,
+   "relevant": 3,
    "error": "",
-   "cost_usd": 0.1049
+   "cost_usd": 0.3953
   },
   "pruned": 0
  },
- "fts_synced_until": "2026-12-07T18:00:00",
+ "fts_synced_until": "2026-12-08T18:00:00",
  "tenders": [
+  {
+   "id": "ted:853766-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "853766-2026",
+   "notice_type": "can-standard",
+   "title": "Wykonanie robót budowlano-montażowych dla zadania: Budowa stacji elektroenergetycznej 110/15 kV GPZ Świercze",
+   "buyer": "ENERGA-OPERATOR S.A.",
+   "buyer_country": "PL",
+   "published": "2026-12-08",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/853766-2026",
+   "cpv_label": "Travaux de construction",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "45000000",
+    "45100000",
+    "45300000",
+    "51000000",
+    "71000000",
+    "45110000",
+    "45220000",
+    "45310000",
+    "45440000",
+    "45450000",
+    "45510000",
+    "45520000",
+    "51100000",
+    "51900000",
+    "71300000",
+    "71340000",
+    "71500000",
+    "71350000",
+    "45112000",
+    "45113000",
+    "45222000",
+    "45236000",
+    "45311000",
+    "45314000",
+    "45317000",
+    "45442000",
+    "51110000",
+    "71330000",
+    "71354000",
+    "71355000",
+    "71356000",
+    "71520000",
+    "71510000",
+    "71540000",
+    "71352000"
+   ],
+   "deadline": "",
+   "value": 29518155.0,
+   "currency": "PLN",
+   "winners": [
+    "Elektrobudowa Sp. z o.o."
+   ],
+   "description": "1. Przedmiotem zamówienia jest wykonanie robót budowlano-montażowych, zakup i dostawa dwóch transformatorów WN/SN o mocy 31,5 MVA każdy oraz rozdzielnicy rozdziału pierwotnego SN dla zadania: „Budowa stacji elektroenergetycznej 110/15 kV GPZ Świercze” celem wspierania integracji OZE z siecią elektroenergetyczną poprzez rozwój inteligentnych systemów elektroenergetycznych na obszarze oddziaływania zadania. 1.1. Zakres robót obejmuje: a) makroniwelację terenu pod budowę, b) budowę ogrodzenia terenu stacji, c) budowę instalacji uziemiającej i odgromowej na terenie rozdzielni 110 kV, d) budowę…",
+   "status": "",
+   "first_seen": "2026-12-08T19:04:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Construction d'un poste électrique 110/15 kV à Świercze",
+    "summary": "Travaux de construction et fourniture de transformateurs pour un nouveau poste électrique 110/15 kV à Świercze, Pologne.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-08T19:04:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:853537-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "853537-2026",
+   "notice_type": "can-standard",
+   "title": "Erweiterung der Infrastruktur für Hochdurchsatzscanner in der digitalen Pathologie des Universitätsklinikums Halle (Saale)",
+   "buyer": "Universitätsklinikum Halle (Saale) AöR",
+   "buyer_country": "DE",
+   "published": "2026-12-08",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/853537-2026",
+   "cpv_label": "Scanners",
+   "countries": [
+    "DE"
+   ],
+   "cpv": [
+    "38520000",
+    "48326000",
+    "30233100",
+    "30231300",
+    "30237400"
+   ],
+   "deadline": "",
+   "value": 704092.37,
+   "currency": "EUR",
+   "winners": [
+    "Leica Mikrosysteme Vertrieb GmbH - Leica Biosystems",
+    "ACP IT Solutions GmbH"
+   ],
+   "description": "Gegenstand der Ausschreibung ist die Beschaffung von Hard- und Softwarekomponenten zur Erweiterung der Infrastruktur der digitalen Pathologie am Universitätsklinikum Halle (Saale). Die Beschaffung dient dem Ausbau der bestehenden digitalen Pathologieumgebung zur Unterstützung des hochdurchsatzfähigen Scan-, Speicher- und Befundungsprozesses histopathologischer Präparate. Hierzu werden unter anderem digitale Hochdurchsatzscanner (Slidesanner), Softwareerweiterungen für die bestehende Bildmanagementplattform, Speicherlösungen, Befundungsmonitore sowie Eingabegeräte in mehreren Losen beschafft…",
+   "status": "",
+   "first_seen": "2026-12-08T19:04:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Scanners de pathologie numérique pour le CHU de Halle",
+    "summary": "Acquisition de scanners haut débit et de logiciels pour l'infrastructure de pathologie numérique du Centre hospitalier universitaire de Halle, Allemagne.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-08T19:04:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:853135-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "853135-2026",
+   "notice_type": "can-standard",
+   "title": "Kelio (statinio) ir kelio žemės sklypų kadastrinių matavimų ir teisinės registracijos paslaugos (10 dalis)",
+   "buyer": "AB Via Lietuva (PV)",
+   "buyer_country": "LT",
+   "published": "2026-12-08",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/853135-2026",
+   "cpv_label": "Services cadastraux",
+   "countries": [
+    "LT"
+   ],
+   "cpv": [
+    "71354300"
+   ],
+   "deadline": "",
+   "value": 28940.0,
+   "currency": "EUR",
+   "winners": [
+    "Valstybės įmonė Registrų centras"
+   ],
+   "description": "Kelio (statinio) ir kelio žemės sklypų kadastrinių matavimų ir teisinės registracijos paslaugos (10 dalis)",
+   "status": "",
+   "first_seen": "2026-12-08T19:04:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Levés cadastraux de parcelles routières (lot 10)",
+    "summary": "Levés cadastraux et enregistrement juridique de parcelles de terrain liées à une route, lot 10, pour AB Via Lietuva, Lituanie.",
+    "why": "",
+    "industries": [
+     "infrastructures",
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-08T19:04:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:852942-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "852942-2026",
+   "notice_type": "can-standard",
+   "title": "Opracowanie dokumentacji projektowej i innej, uzyskanie uzgodnień, opinii i decyzji, w tym decyzji o zezwoleniu na realizację inwestycji drogowej z rygorem natychmiastowej wykonalności dla zadania pn.: „Budowa nowego odcinka drogi wojewódzkiej nr 835 Lublin – Przeworsk – Grabownica Starzeńska w m. Gorliczyna, Gniewczyna Łańcucka i Gniewczyna Tryniecka (...)",
+   "buyer": "PODKARPACKI ZARZĄD DRÓG WOJEWÓDZKICH",
+   "buyer_country": "PL",
+   "published": "2026-12-08",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/852942-2026",
+   "cpv_label": "Préparation du projet et de la conception, estimation des coûts",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71242000",
+    "71245000",
+    "71320000",
+    "71332000",
+    "71354000",
+    "71313400",
+    "71248000",
+    "71241000"
+   ],
+   "deadline": "",
+   "value": 1261956.6,
+   "currency": "PLN",
+   "winners": [
+    "ZDI sp. z o.o."
+   ],
+   "description": "Pełna nazwa zamówienia: Opracowanie dokumentacji projektowej i innej, uzyskanie uzgodnień, opinii i decyzji, w tym decyzji o zezwoleniu na realizację inwestycji drogowej z rygorem natychmiastowej wykonalności dla zadania pn.: „Budowa nowego odcinka drogi wojewódzkiej nr 835 Lublin – Przeworsk – Grabownica Starzeńska w m. Gorliczyna, Gniewczyna Łańcucka i Gniewczyna Tryniecka wraz z rozbiórką, budową i przebudową niezbędnej infrastruktury technicznej, budowli i urządzeń budowlanych”. Z uwagi na możliwość wpisania ograniczonej liczby znaków na Platformie e-Zamówienia i DUUE może się ona różnić…",
+   "status": "",
+   "first_seen": "2026-12-08T19:04:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Étude routière pour la voie 835 Lublin-Przeworsk à Gorliczyna",
+    "summary": "Élaboration de la documentation de conception et obtention des autorisations pour un nouveau tronçon de la route régionale 835, Pologne.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-08T19:04:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:852578-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "852578-2026",
+   "notice_type": "cn-standard",
+   "title": "Servicio para la implantación de un sistema de información geográfica (SIG), recogida de datos de la red de abastecimiento y saneamiento y modelo hidráulico de abastecimiento, para el Ayuntamiento de Antequera en el marco del Desarrollo Urbano Sostenible, con cargo al Fondo Europeo de Desarrollo Regional (FEDER) durante el periodo de programación 2021-2027.",
+   "buyer": "Teniente de Alcalde de Contratación del Ayuntamiento de Antequera",
+   "buyer_country": "ES",
+   "published": "2026-12-08",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/852578-2026",
+   "cpv_label": "Services de levés souterrains",
+   "countries": [
+    "ES"
+   ],
+   "cpv": [
+    "71352000",
+    "38221000",
+    "48612000",
+    "71351810",
+    "71353200",
+    "71355200",
+    "71356200"
+   ],
+   "deadline": "2027-01-05",
+   "value": 496817.5,
+   "currency": "EUR",
+   "winners": [],
+   "description": "El contrato contempla, por un lado, el suministro e implantación de una plataforma de sistema de información geográfica (SIG), incluyendo las licencias necesarias y los entornos de trabajo asociados, y por otro, la prestación de servicios especializados consistentes en el levantamiento topográfico de las redes de abastecimiento en alta y en baja, la captura y tratamiento de datos de campo, la digitalización e integración de la información obtenida en el sistema SIG, la configuración de funcionalidades específicas, la migración de datos, la formación al personal municipal y la asistencia…",
+   "status": "",
+   "first_seen": "2026-12-08T19:04:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "SIG et relevé des réseaux d'eau pour la ville d'Antequera",
+    "summary": "Mise en place d'un SIG et levé topographique des réseaux d'eau potable et d'assainissement pour la ville d'Antequera, Espagne, financé par le FEDER.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-08T19:04:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:852491-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "852491-2026",
+   "notice_type": "cn-standard",
+   "title": "Servicii de înregistrare sistematică a imobilelor în Sistemul Integrat de Cadastru și Carte Funciară pe raza unității administrativ-teritoriale Dridu, județul Ialomița și implementarea unei platforme informatice GIS",
+   "buyer": "Comuna Dridu (Primaria Dridu)",
+   "buyer_country": "RO",
+   "published": "2026-12-08",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/852491-2026",
+   "cpv_label": "Services cadastraux",
+   "countries": [
+    "RO"
+   ],
+   "cpv": [
+    "71354300",
+    "38221000",
+    "48820000",
+    "71351810",
+    "71355100",
+    "72212000",
+    "72311100"
+   ],
+   "deadline": "2027-01-11",
+   "value": 1963500.0,
+   "currency": "RON",
+   "winners": [],
+   "description": "Datorită restricției de 4.000 de caractere, detaliile se regăsesc în Caietul de sarcini. Prezenta documentație de atribuire conține cerințele, criteriile, regulile și informațiile necesare pentru a asigura potențialilor ofertanți o informare completă, corectă și explicită cu privire la modul de aplicare a procedurii de atribuire a contractului având ca obiect Servicii de înregistrare sistematică a imobilelor în Sistemul Integrat de Cadastru și Carte Funciară pe raza unității administrativ-teritoriale Dridu, județul Ialomița, și implementarea unei platforme informatice GIS – contract…",
+   "status": "",
+   "first_seen": "2026-12-08T19:04:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Enregistrement cadastral et plateforme SIG pour la commune de Dridu",
+    "summary": "Enregistrement systématique des biens dans le cadastre et mise en place d'une plateforme SIG pour la commune de Dridu, département d'Ialomița, Roumanie.",
+    "why": "",
+    "industries": [
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-08T19:04:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:852398-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "852398-2026",
+   "notice_type": "cn-standard",
+   "title": "Wykonanie dokumentacji projektowej dla zadania pn.: „Odbudowa koryta rzeki Olzy poprzez likwidację lokalnych wyrw i odcinkową odbudowę umocnień prawego brzegu rzeki Olzy na terenie gm. Gorzyce pomiędzy znakami granicznymi II/1b i I/173a w km 0+000 - 5+850 – prace przygotowawcze”.",
+   "buyer": "Państwowe Gospodarstwo Wodne Wody Polskie",
+   "buyer_country": "PL",
+   "published": "2026-12-08",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/852398-2026",
+   "cpv_label": "Services de conception technique pour la construction d'ouvrages de génie civil",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71322000",
+    "71352000",
+    "71354000",
+    "71355000",
+    "71351900",
+    "71313000",
+    "71320000",
+    "72242000",
+    "71242000",
+    "71248000"
+   ],
+   "deadline": "2027-01-15",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Przedmiotem zamówienia jest usługa polegająca na wykonaniu dokumentacji projektowej dla zadania pn.: „Odbudowa koryta rzeki Olzy poprzez likwidację lokalnych wyrw i odcinkową odbudowę umocnień prawego brzegu rzeki Olzy na terenie gm. Gorzyce pomiędzy znakami granicznymi II/1b i I/173a w km 0+000 - 5+850 – prace przygotowawcze” (dalej jako „Zadanie”) wraz z uzyskaniem wszystkich niezbędnych opinii/uzgodnień/pozwoleń/decyzji oraz pełnieniem nadzoru autorskiego, umożliwiających wykonanie na jej podstawie robót budowlanych. Celem realizacji projektu jest przywrócenie właściwych parametrów…",
+   "status": "",
+   "first_seen": "2026-12-08T19:04:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Étude de reconstruction des berges de la rivière Olza à Gorzyce",
+    "summary": "Élaboration de la documentation de conception pour la reconstruction des berges de la rivière Olza sur la commune de Gorzyce, Pologne.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-08T19:04:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:851976-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "851976-2026",
+   "notice_type": "cn-standard",
+   "title": "Wykonanie dokumentacji projektowej dla Zadania pn.: „Zabezpieczenie przeciwpowodziowe zlewni cieku Starowiejskiego, m. Pszczyna – prace przygotowawcze\"",
+   "buyer": "Państwowe Gospodarstwo Wodne Wody Polskie",
+   "buyer_country": "PL",
+   "published": "2026-12-08",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/851976-2026",
+   "cpv_label": "Services de conception technique pour la construction d'ouvrages de génie civil",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71322000",
+    "71352000",
+    "71354000",
+    "71355000",
+    "71351900",
+    "71313000",
+    "71320000",
+    "72242000",
+    "71242000",
+    "71248000"
+   ],
+   "deadline": "2027-01-11",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Przedmiotem zamówienia jest usługa polegająca na wykonaniu dokumentacji projektowej dla Zadania pn.: „Zabezpieczenie przeciwpowodziowe zlewni cieku Starowiejskiego, m. Pszczyna – prace przygotowawcze (dalej jako „Zadanie”) wraz z uzyskaniem wszystkich niezbędnych opinii/uzgodnień/pozwoleń/decyzji oraz pełnieniem nadzoru autorskiego, umożliwiających wykonanie na jej podstawie robót budowlanych. Głównym celem opracowania powyższej dokumentacji jest umożliwienie wykonania działań inwestycyjnych w obrębie cieku Starowiejskiego mających za zadanie zabezpieczenie przeciwpowodziowe terenu zlewni…",
+   "status": "",
+   "first_seen": "2026-12-08T19:04:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Étude de protection contre les inondations du ruisseau Starowiejski à Pszczyna",
+    "summary": "Élaboration de la documentation de conception pour des travaux de protection contre les inondations du bassin du ruisseau Starowiejski, Pologne.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-08T19:04:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:851937-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "851937-2026",
+   "notice_type": "cn-standard",
+   "title": "PROCEDURA APERTA TELEMATICA",
+   "buyer": "COMUNE DI FOLIGNO",
+   "buyer_country": "IT",
+   "published": "2026-12-08",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/851937-2026",
+   "cpv_label": "Services de cartographie numérique",
+   "countries": [
+    "IT"
+   ],
+   "cpv": [
+    "71354100",
+    "72263000"
+   ],
+   "deadline": "2027-01-20",
+   "value": 744000.0,
+   "currency": "EUR",
+   "winners": [],
+   "description": "APPALTO DEI SERVIZI INFORMATICI PER ATTUAZIONE DELL’INTERVENTO DI AGENDA URBANA",
+   "status": "",
+   "first_seen": "2026-12-08T19:04:02+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "cartographie",
+    "title_fr": "Services informatiques de cartographie pour l'Agenda urbain de Foligno",
+    "summary": "Marché de services informatiques, incluant de la cartographie numérique, pour la mise en œuvre d'un programme d'Agenda urbain de la commune de Foligno, Italie.",
+    "why": "Signal d'un besoin municipal de cartographie numérique, mais portée et volume limités.",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-08T19:04:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:851606-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "851606-2026",
+   "notice_type": "can-standard",
+   "title": "Geodataplattform",
+   "buyer": "Huddinge kommun",
+   "buyer_country": "SE",
+   "published": "2026-12-08",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/851606-2026",
+   "cpv_label": "Logiciels et systèmes d'information",
+   "countries": [
+    "SE"
+   ],
+   "cpv": [
+    "48000000",
+    "48326000"
+   ],
+   "deadline": "",
+   "value": 15000000.0,
+   "currency": "SEK",
+   "winners": [],
+   "description": "Huddinge kommun inbjuder till upphandling av en Geodataplattform. Upphandlingen omfattar även Huge Bostäder AB och Huddinge Samhällsfastigheter AB",
+   "status": "",
+   "first_seen": "2026-12-08T19:04:02+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "cartographie",
+    "title_fr": "Plateforme géodonnées pour la commune de Huddinge",
+    "summary": "Mise en place d'une plateforme de géodonnées pour la commune de Huddinge et ses sociétés immobilières Huge Bostäder et Huddinge Samhällsfastigheter, Suède.",
+    "why": "Marché de plateforme SIG municipale, segment adjacent où Airbus pourrait intervenir via un partenaire.",
+    "industries": [
+     "infrastructures",
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-08T19:04:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:851122-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "851122-2026",
+   "notice_type": "cn-standard",
+   "title": "Turvallisuustekniikka 2026–2030",
+   "buyer": "Liikenteenohjausyhtiö Fintraffic Oy",
+   "buyer_country": "FI",
+   "published": "2026-12-08",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/851122-2026",
+   "cpv_label": "Systèmes et appareils de surveillance et de sécurité",
+   "countries": [
+    "FI"
+   ],
+   "cpv": [
+    "35120000",
+    "98395000",
+    "71354200",
+    "31682500",
+    "34928200",
+    "79417000",
+    "63100000",
+    "31351000",
+    "31625000",
+    "31625300",
+    "35125000",
+    "35125300",
+    "42961100",
+    "45312200",
+    "50800000",
+    "51611100",
+    "51900000",
+    "63120000",
+    "63121000",
+    "71356000",
+    "72253000",
+    "44521100",
+    "44521120",
+    "44521130",
+    "44522000",
+    "50000000",
+    "35121000",
+    "35123500",
+    "42961000",
+    "44421720",
+    "44520000",
+    "44521110",
+    "45310000",
+    "45312000",
+    "72253100",
+    "72253200",
+    "44421000",
+    "44421300",
+    "44421790",
+    "45259000",
+    "50610000",
+    "63121100",
+    "34711200",
+    "34711400",
+    "34741000",
+    "35613000",
+    "50211100",
+    "50211200",
+    "60444000",
+    "60445000",
+    "79961200",
+    "31100000",
+    "31127000",
+    "31130000",
+    "31160000",
+    "31400000",
+    "31440000",
+    "31682510",
+    "31682530",
+    "50532100",
+    "50532200",
+    "50532300",
+    "51111000",
+    "34928220",
+    "34928230",
+    "34928310",
+    "44212383",
+    "44221300",
+    "44221310",
+    "44310000",
+    "44312000",
+    "45000000",
+    "45233280",
+    "45421148",
+    "71318000",
+    "71321000",
+    "71325000",
+    "71327000",
+    "71356400",
+    "71621000",
+    "72130000",
+    "72224100",
+    "72224200",
+    "72241000",
+    "79700000",
+    "42965100",
+    "42965110",
+    "44619300",
+    "60161000",
+    "63520000"
+   ],
+   "deadline": "2026-12-18",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Hankinnan kohteena on turvatekniikka palveluineen koko Fintrafficin konsernille, kattaen kaikki yhtiöt ja liiketoiminnot. Hankinnan kohde muodostuu seuraavista osa-alueista: 1. Järjestelmät ja laitteet palveluineen, johon sisältyy mm. kameravalvonta, kulunvalvonta, rikosilmoitin ja varaosavarastointi 2. Lukitusratkaisut palveluineen, johon sisältyy mm. sähköinen lukitusjärjestelmä, mekaaninen lukitusjärjestelmä, hybridijärjestelmä ja varaosavarastointi 3. Kokonaispalvelu, johon sisältyy mm. järjestelmät ja laitteet palveluineen, lukitusratkaisut palveluineen ja varaosavarastointi 4…",
+   "status": "",
+   "first_seen": "2026-12-08T19:04:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "defense_securite",
+    "title_fr": "Technologie de sécurité pour le groupe Fintraffic 2026-2030",
+    "summary": "Marché-cadre de systèmes de sécurité (vidéosurveillance, contrôle d'accès, serrures) pour l'ensemble du groupe Fintraffic, Finlande, 2026-2030.",
+    "why": "",
+    "industries": [
+     "securite"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-08T19:04:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:850663-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "850663-2026",
+   "notice_type": "can-standard",
+   "title": "Katastrimõõdistamise tellimine Rail Baltica projekti raames: pakkumuse esitamise kutse nr 125 (Harju maakond, Rae vald)",
+   "buyer": "Maa- ja Ruumiamet",
+   "buyer_country": "EE",
+   "published": "2026-12-08",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/850663-2026",
+   "cpv_label": "Services cadastraux",
+   "countries": [
+    "EE"
+   ],
+   "cpv": [
+    "71354300",
+    "71355200",
+    "71400000"
+   ],
+   "deadline": "",
+   "value": 4750.0,
+   "currency": "EUR",
+   "winners": [
+    "Piirimärk OÜ"
+   ],
+   "description": "Hankelepingu esemeks on Harju maakonnas Rae vallas paikneva kuue (6) kinnisasja jagamisel uute katastriüksuste moodustamine. Tööde täpsem kirjeldus on esitatud Exceli tabelis. / Kõrvaldamise alused ja kvalifitseerimistingimused: Vaata hanke alusdokumentidest",
+   "status": "",
+   "first_seen": "2026-12-08T19:04:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Levés cadastraux pour le projet Rail Baltica à Rae",
+    "summary": "Levés cadastraux pour la division de six biens immobiliers dans la commune de Rae, comté de Harju, en lien avec le projet Rail Baltica, Estonie.",
+    "why": "",
+    "industries": [
+     "infrastructures",
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-08T19:04:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07cdd0:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "116301-2026",
+   "notice_type": "",
+   "title": "MFF165-04 12 Bobus Planting",
+   "buyer": "Peak District National Park Authority",
+   "buyer_country": "GB",
+   "published": "2026-12-08",
+   "url": "",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "77300000",
+    "90720000"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [
+    "AITCH CONSERVATION LTD"
+   ],
+   "description": "Preliminaries\nUnit\tQuantity\nPreparation of HSSE Documentation including risk assessments and Method statements and carrying out all responsibilities as a duty holder (contractor) under CDM 2015\tItem\t1\nProvision of GIS data on Completed Works\tItem\t1\nAttendance at on-site pre-start meeting/site walkover with MFFP.\titem\t1\nAny other items required to meet contract objectives:\t \t \nSphagnum Planting \nUnit\tQuantity\nPlanting of sphagnum pool mix  plants (10 plugs per dam) into new dams\tPlug\t280\nPlanting of sphganum cuspidatum plug plants (10 plugs per dam) into new dams\tPlug\t280\nPlanting of sphagnum…",
+   "status": "",
+   "first_seen": "2026-12-08T19:04:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Plantation de sphagnum - lot Bobus, Peak District",
+    "summary": "Travaux de plantation de sphagnum et fourniture de données SIG sur les ouvrages réalisés, pour le parc national de Peak District, Royaume-Uni.",
+    "why": "",
+    "industries": [
+     "foret_environnement"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-08T19:04:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07cdc8:planned",
+   "source": "fts",
+   "kind": "planned",
+   "notice": "116283-2026",
+   "notice_type": "UK2",
+   "title": "Internet Connectivity and Associated Firewalls",
+   "buyer": "Braintree District Council",
+   "buyer_country": "GB",
+   "published": "2026-12-08",
+   "url": "https://www.find-tender.service.gov.uk/Notice/116283-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "48730000",
+    "72400000",
+    "72700000"
+   ],
+   "deadline": "",
+   "value": 150000.0,
+   "currency": "GBP",
+   "winners": [],
+   "description": "Braintree District Council is undertaking a market engagement exercise in relation to the planned procurement of secure, managed 1 Gb internet connectivity and MPLS network services for Causeway House. The Town Hall and Lakes Road as satellite sites have separate connections to the MPLS.\nThe feedback received through this exercise will help inform the final procurement strategy, specification, programme and evaluation model prior to the commencement of any formal procurement process.",
+   "status": "",
+   "first_seen": "2026-12-08T19:04:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "defense_securite",
+    "title_fr": "Connectivité internet et pare-feux pour le conseil de Braintree",
+    "summary": "Étude de marché pour une connectivité internet sécurisée 1 Gb et un réseau MPLS reliant les bâtiments du Braintree District Council, Royaume-Uni.",
+    "why": "",
+    "industries": [
+     "connectivite"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-08T19:04:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07cda7:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "116223-2026",
+   "notice_type": "",
+   "title": "MFF165-04 Packages 8",
+   "buyer": "Peak District National Park Authority",
+   "buyer_country": "GB",
+   "published": "2026-12-08",
+   "url": "",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "77300000",
+    "90720000"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [
+    "RIVER STEWARDSHIP COMPANY LIMITED"
+   ],
+   "description": "1 Preliminaries Unit Quantity \n1.1 \nPreparation of HSSE \nDocumentation including risk \nassessments and Method \nstatements and carrying out all \nresponsibilities as a duty holder \n(contractor) under CDM 2015 \nItem 1 1200\n1.2 Provision of GIS data on Completed \nWorks Item 1 450\n1.3 Attendance at on-site pre-start \nmeeting/site walkover with MFFP. item 1 450\n2 Sphagnum Planting  Unit Quantity \nRate Per \n2.1 \nReceiving deliveries and \ntransporting Sphagnum to works \nsite \nSum 1 412\n2.2 \nPlanting of POOLMIX sphagnum \nplug plants (10 plugs per bund) into \nexisting bunds \nPlug 6,481 0.2\n2.3…",
+   "status": "",
+   "first_seen": "2026-12-08T19:04:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Plantation de sphagnum - lot 8, Peak District",
+    "summary": "Travaux de plantation de sphagnum dans des digues existantes et fourniture de données SIG, pour le parc national de Peak District, Royaume-Uni.",
+    "why": "",
+    "industries": [
+     "foret_environnement"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-08T19:04:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07cd6c:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "116124-2026",
+   "notice_type": "",
+   "title": "CSP27123 - High Resolution Satellite imagery",
+   "buyer": "UK Research and Innovation",
+   "buyer_country": "GB",
+   "published": "2026-12-08",
+   "url": "",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "71354100"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [
+    "Vantor Inc"
+   ],
+   "description": "***** THIS IS A CONTRACT DETAILS NOTICE, NOT A CALL FOR COMPETITION ***** \nThis procurement is being concluded without competition due to an absence of competition for technical reasons, only a particular supplier can supply the goods, services or works required. Details notice for high resolution satellite imagery.",
+   "status": "",
+   "first_seen": "2026-12-08T19:04:02+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "imagerie_satellite",
+    "title_fr": "Imagerie satellite haute résolution pour UK Research and Innovation",
+    "summary": "Fourniture d'imagerie satellite à haute résolution, attribuée sans mise en concurrence faute d'alternative technique, à UK Research and Innovation.",
+    "why": "Marché d'imagerie satellite remporté par Vantor (ex-Maxar), concurrent direct d'Airbus sur ce segment.",
+    "industries": [],
+    "fit": "forte"
+   },
+   "analysed_at": "2026-12-08T19:04:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07cd64:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "116110-2026",
+   "notice_type": "",
+   "title": "Customer Onboarding & Tenancy Offboarding Services Portal",
+   "buyer": "Orwell Housing Association Ltd",
+   "buyer_country": "GB",
+   "published": "2026-12-08",
+   "url": "",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "71354100"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [
+    "UNITY MEDIA EASTERN LIMITED"
+   ],
+   "description": "Orwell Housing Association Ltd have awarded a service agreement with Unity Media Eastern Ltd for a new customer onboarding and tenancy offboarding portal. Designed for new applicants with a simple digital journey from application to sign up and for existing customers the portal will provide an offboarding solution which notifies the Authority when a customer would like to vacate a property.  The service will be supplied digitally through the portal.\nThe contract is a below threshold regulated contract with a value over £30,000.",
+   "status": "",
+   "first_seen": "2026-12-08T19:04:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Portail d'accueil et de départ des locataires pour Orwell Housing",
+    "summary": "Mise en place d'un portail numérique d'accueil des nouveaux locataires et de sortie des logements pour Orwell Housing Association, Royaume-Uni.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-08T19:04:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07cd4f:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "116070-2026",
+   "notice_type": "UK5",
+   "title": "CEFAS26-144 Contract for Pop-up Satellite Archival Tags (PSATs) for bluefin tuna",
+   "buyer": "Centre for Environment, Fisheries and Aquaculture Science",
+   "buyer_country": "GB",
+   "published": "2026-12-08",
+   "url": "https://www.find-tender.service.gov.uk/Notice/116070-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "38291000"
+   ],
+   "deadline": "",
+   "value": 150000.0,
+   "currency": "GBP",
+   "winners": [
+    "Wildlife Computers, Inc."
+   ],
+   "description": "Cefas require provision of specialist Pop-up Satellite Archival Tags (PSATs) for a Research and Development project regarding the catch and release, and general information on the movements and behaviour of bluefin tuna in the UK.\nThe tags are required to have accelerometry data which is downloadable when the tags are recovered from the sea once they have released from the tuna. Data must also be recoverable directly through a user account and in real-time to ensure they can be used in time-sensitive studies. \nThey must also be compatible with existing and previous tags in use for this study…",
+   "status": "",
+   "first_seen": "2026-12-08T19:04:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "spatial",
+    "title_fr": "Balises satellites archivables pour le suivi du thon rouge",
+    "summary": "Acquisition de balises satellites PSAT pour un projet de recherche du Cefas sur les mouvements et le comportement du thon rouge au Royaume-Uni.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-08T19:04:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07cd40:planned",
+   "source": "fts",
+   "kind": "planned",
+   "notice": "116050-2026",
+   "notice_type": "UK2",
+   "title": "Consultancy Support for Heat Network Zoning and Project Development in Worthing",
+   "buyer": "Worthing Borough Council",
+   "buyer_country": "GB",
+   "published": "2026-12-08",
+   "url": "https://www.find-tender.service.gov.uk/Notice/116050-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "71314300"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Briefing Note for Market Testing (not for procurement)\nConsultancy Support for Heat Network Zoning and Project Development in Worthing\nClient: Worthing Borough Council (WBC)\nProgramme: Department for Energy Security and Net Zero (DESNZ) Heat Network Zoning Delivery Team (ZDT) Pipeline Grant Programme\nBudget: Up to £80,000 across the work packages (grant funded)\nProgramme Period: December 2026 to March 2027, with all funded activities completed by 31 March 2027.\n1. Background\nWorthing Borough Council has secured £80,000 from the DESNZ Heat Network Zoning Delivery Team (ZDT) Pipeline Programme…",
+   "status": "",
+   "first_seen": "2026-12-08T19:04:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Conseil sur le zonage des réseaux de chaleur à Worthing",
+    "summary": "Prestation de conseil pour le zonage et le développement de projets de réseaux de chaleur à Worthing, financée par le programme britannique DESNZ.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-08T19:04:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07ccf3:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "115912-2026",
+   "notice_type": "",
+   "title": "Flushing and Mains Conditioning Services",
+   "buyer": "Scottish Water",
+   "buyer_country": "GB",
+   "published": "2026-12-08",
+   "url": "",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "65100000"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [
+    "Tetra Tech Environmental Management Limited"
+   ],
+   "description": "Scottish Water intends to enter into a short-term agreement for the provision of flushing and mains conditioning services across its water distribution network in Scotland.<br/>The services are required to support the management of network water quality and discolouration risks and will include:<br/>•\tUni Directional Flushing (UDF)<br/>•\tEnhanced Cleanliness Index (ECI) sampling and flushing<br/>•\tTrunk Main Conditioning (TMC)<br/>•\tFlushing and commissioning plans<br/>•\tPost flushing reporting and recommendations<br/>•\tReactive flushing activities<br/>•\tNetwork risk assessments and…",
+   "status": "",
+   "first_seen": "2026-12-08T19:04:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Services de rinçage et conditionnement des réseaux d'eau en Écosse",
+    "summary": "Accord de courte durée pour des services de rinçage et de conditionnement du réseau de distribution d'eau de Scottish Water, Écosse.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-08T19:04:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-0794df:planned",
+   "source": "fts",
+   "kind": "planned",
+   "notice": "116298-2026",
+   "notice_type": "UK2",
+   "title": "Provision of Baseline Measurements of Stratospheric Ozone and Ultraviolet Radiation",
+   "buyer": "DEPARTMENT FOR ENVIRONMENT, FOOD AND RURAL AFFAIRS",
+   "buyer_country": "GB",
+   "published": "2026-12-08",
+   "url": "https://www.find-tender.service.gov.uk/Notice/116298-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "90711500"
+   ],
+   "deadline": "",
+   "value": 1700000.0,
+   "currency": "GBP",
+   "winners": [],
+   "description": "Defra is seeking to contract with supplier(s) possessing the scientific, technical and analytical expertise required to provide baseline measurements of stratospheric ozone and ultraviolet radiation. The successful supplier(s) will undertake daily column ozone observations and collect spectral UV-B measurements across the United Kingdom’s three ozone monitoring sites in Manchester, Reading and Lerwick. The service will include quality assurance and quality control, calibration checks, comparison of ozone and ultraviolet observations with satellite data and nearby ground-based observations…",
+   "status": "",
+   "first_seen": "2026-10-31T07:58:20+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Mesures de référence de l'ozone stratosphérique et des UV",
+    "summary": "Service de mesures quotidiennes d'ozone et de rayonnement UV-B sur trois sites britanniques, avec comparaison aux données satellitaires et aux observations au sol.",
+    "why": "",
+    "industries": [
+     "foret_environnement"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-10-31T07:58:20+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
   {
    "id": "ted:850208-2026",
    "source": "ted",
@@ -486,6 +1495,54 @@
     "fit": "faible"
    },
    "analysed_at": "2026-12-07T19:52:28+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-05d0e4:open",
+   "source": "fts",
+   "kind": "open",
+   "notice": "115838-2026",
+   "notice_type": "UK4",
+   "title": "Hard and Soft Landscaping Contract",
+   "buyer": "London Borough of Enfield",
+   "buyer_country": "GB",
+   "published": "2026-12-07",
+   "url": "https://www.find-tender.service.gov.uk/Notice/115838-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "45112700",
+    "44110000",
+    "37535200",
+    "43325000",
+    "45340000",
+    "50870000",
+    "45232452",
+    "45233222",
+    "77310000",
+    "45233300"
+   ],
+   "deadline": "2027-01-11",
+   "value": 20000000.0,
+   "currency": "GBP",
+   "winners": [],
+   "description": "London Borough of Enfield (''The Authority'') is seeking to appoint a suitably qualified and experienced supplier for the provision of Hard and Soft Landscaping Contract, which is to include Minor Civil Engineering Works and Parks and Open Spaces Infrastructure Maintenance Works across the London Borough of Enfield including satellite sites outside the boundaries of London Borough of Enfield.\nThe scope of the Contract will include, but not be limited to: park and open space carriageway, car park and footpath reconstruction, drainage improvement works, play equipment inspection, repair…",
+   "status": "",
+   "first_seen": "2026-11-10T08:14:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Marché de paysagisme et petits travaux de génie civil",
+    "summary": "Contrat de paysagisme dur et doux et d'entretien des infrastructures des parcs et espaces ouverts à Enfield, Royaume-Uni.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-11-10T08:14:02+01:00",
    "analysis_model": "claude_cli:sonnet"
   },
   {
@@ -11046,54 +12103,6 @@
    "analysis_model": "claude_cli:sonnet"
   },
   {
-   "id": "fts:ocds-h6vhtk-05d0e4:open",
-   "source": "fts",
-   "kind": "open",
-   "notice": "106441-2026",
-   "notice_type": "UK4",
-   "title": "Hard and Soft Landscaping Contract",
-   "buyer": "London Borough of Enfield",
-   "buyer_country": "GB",
-   "published": "2026-11-09",
-   "url": "https://www.find-tender.service.gov.uk/Notice/106441-2026",
-   "cpv_label": "",
-   "countries": [
-    "GB"
-   ],
-   "cpv": [
-    "45112700",
-    "44110000",
-    "37535200",
-    "43325000",
-    "45340000",
-    "50870000",
-    "45232452",
-    "45233222",
-    "77310000",
-    "45233300"
-   ],
-   "deadline": "2027-01-06",
-   "value": 20000000.0,
-   "currency": "GBP",
-   "winners": [],
-   "description": "London Borough of Enfield (''The Authority'') is seeking to appoint a suitably qualified and experienced supplier for the provision of Hard and Soft Landscaping Contract, which is to include Minor Civil Engineering Works and Parks and Open Spaces Infrastructure Maintenance Works across the London Borough of Enfield including satellite sites outside the boundaries of London Borough of Enfield.\nThe scope of the Contract will include, but not be limited to: park and open space carriageway, car park and footpath reconstruction, drainage improvement works, play equipment inspection, repair…",
-   "status": "",
-   "first_seen": "2026-11-10T08:14:02+01:00",
-   "analysis": {
-    "relevant": false,
-    "segment": "cartographie",
-    "title_fr": "Marché de paysagisme et petits travaux de génie civil",
-    "summary": "Contrat de paysagisme dur et doux et d'entretien des infrastructures des parcs et espaces ouverts à Enfield, Royaume-Uni.",
-    "why": "",
-    "industries": [
-     "infrastructures"
-    ],
-    "fit": "faible"
-   },
-   "analysed_at": "2026-11-10T08:14:02+01:00",
-   "analysis_model": "claude_cli:sonnet"
-  },
-  {
    "id": "ted:773980-2026",
    "source": "ted",
    "kind": "open",
@@ -14148,45 +15157,6 @@
     "fit": "faible"
    },
    "analysed_at": "2026-10-30T08:02:09+01:00",
-   "analysis_model": "claude_cli:sonnet"
-  },
-  {
-   "id": "fts:ocds-h6vhtk-0794df:planned",
-   "source": "fts",
-   "kind": "planned",
-   "notice": "103343-2026",
-   "notice_type": "UK2",
-   "title": "Provision of Baseline Measurements of Stratospheric Ozone and Ultraviolet Radiation",
-   "buyer": "DEPARTMENT FOR ENVIRONMENT, FOOD AND RURAL AFFAIRS",
-   "buyer_country": "GB",
-   "published": "2026-10-30",
-   "url": "https://www.find-tender.service.gov.uk/Notice/103343-2026",
-   "cpv_label": "",
-   "countries": [
-    "GB"
-   ],
-   "cpv": [
-    "90711500"
-   ],
-   "deadline": "",
-   "value": 1700000.0,
-   "currency": "GBP",
-   "winners": [],
-   "description": "Defra is seeking to contract with supplier(s) possessing the scientific, technical and analytical expertise required to provide baseline measurements of stratospheric ozone and ultraviolet radiation. The successful supplier(s) will undertake daily column ozone observations and collect spectral UV-B measurements across the United Kingdom’s three ozone monitoring sites in Manchester, Reading and Lerwick. The service will include quality assurance and quality control, calibration checks, comparison of ozone and ultraviolet observations with satellite data and nearby ground-based observations…",
-   "status": "",
-   "first_seen": "2026-10-31T07:58:20+01:00",
-   "analysis": {
-    "relevant": false,
-    "segment": "environnement_climat",
-    "title_fr": "Mesures de référence de l'ozone stratosphérique et des UV",
-    "summary": "Service de mesures quotidiennes d'ozone et de rayonnement UV-B sur trois sites britanniques, avec comparaison aux données satellitaires et aux observations au sol.",
-    "why": "",
-    "industries": [
-     "foret_environnement"
-    ],
-    "fit": "faible"
-   },
-   "analysed_at": "2026-10-31T07:58:20+01:00",
    "analysis_model": "claude_cli:sonnet"
   },
   {
