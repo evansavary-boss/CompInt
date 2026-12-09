@@ -1,47 +1,47 @@
 {
  "fx": {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "rates": {
-   "USD": 1.0846,
-   "JPY": 174.25,
-   "CZK": 24.485,
-   "DKK": 7.4739,
-   "GBP": 0.8349,
-   "HUF": 368.8,
-   "PLN": 4.4483,
-   "RON": 5.3502,
-   "SEK": 11.2315,
-   "CHF": 0.9278,
-   "ISK": 137.0,
-   "NOK": 10.6955,
-   "TRY": 55.3539,
-   "AUD": 1.6488,
-   "BRL": 6.2513,
-   "CAD": 1.5469,
-   "CNY": 7.2381,
-   "HKD": 8.4939,
-   "IDR": 19955.01,
-   "ILS": 3.5457,
-   "INR": 100.369,
-   "KRW": 1430.54,
-   "MXN": 21.5791,
-   "MYR": 4.493,
-   "NZD": 2.0072,
-   "PHP": 69.62,
-   "SGD": 1.4028,
-   "THB": 36.725,
-   "ZAR": 18.8969
+   "USD": 1.088,
+   "JPY": 175.38,
+   "CZK": 24.453,
+   "DKK": 7.4742,
+   "GBP": 0.8339,
+   "HUF": 368.08,
+   "PLN": 4.4498,
+   "RON": 5.349,
+   "SEK": 11.243,
+   "CHF": 0.9303,
+   "ISK": 136.8,
+   "NOK": 10.703,
+   "TRY": 55.5669,
+   "AUD": 1.6507,
+   "BRL": 6.1893,
+   "CAD": 1.5491,
+   "CNY": 7.2617,
+   "HKD": 8.5164,
+   "IDR": 19992.38,
+   "ILS": 3.565,
+   "INR": 100.6385,
+   "KRW": 1435.52,
+   "MXN": 21.5384,
+   "MYR": 4.4972,
+   "NZD": 2.0037,
+   "PHP": 69.807,
+   "SGD": 1.4064,
+   "THB": 36.861,
+   "ZAR": 18.9299
   }
  },
- "updated_at": "2026-12-08T19:04:02+01:00",
+ "updated_at": "2026-12-09T21:23:50+01:00",
  "sources": [
   {
    "name": "TED",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "ok": true,
    "error": "",
-   "fetched": 44,
-   "kept": 36,
+   "fetched": 33,
+   "kept": 29,
    "via": "tender"
   },
   {
@@ -49,21 +49,21 @@
    "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
    "ok": true,
    "error": "",
-   "fetched": 946,
-   "kept": 10,
+   "fetched": 996,
+   "kept": 11,
    "via": "tender"
   }
  ],
  "last_run": {
-  "new": 20,
+  "new": 10,
   "sources": [
    {
     "name": "TED",
     "url": "https://api.ted.europa.eu/v3/notices/search",
     "ok": true,
     "error": "",
-    "fetched": 44,
-    "kept": 36,
+    "fetched": 33,
+    "kept": 29,
     "via": "tender"
    },
    {
@@ -71,21 +71,442 @@
     "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
     "ok": true,
     "error": "",
-    "fetched": 946,
-    "kept": 10,
+    "fetched": 996,
+    "kept": 11,
     "via": "tender"
    }
   ],
   "analysis": {
-   "analysed": 20,
-   "relevant": 3,
+   "analysed": 10,
+   "relevant": 1,
    "error": "",
-   "cost_usd": 0.3953
+   "cost_usd": 0.1493
   },
   "pruned": 0
  },
- "fts_synced_until": "2026-12-08T18:00:00",
+ "fts_synced_until": "2026-12-09T20:00:00",
  "tenders": [
+  {
+   "id": "ted:857048-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "857048-2026",
+   "notice_type": "cn-standard",
+   "title": "Zakup licencji, wdrożenie i uruchomienie e-usług wraz z zakupem szkoleń i sprzętu w ramach projektu „Cyfryzacja administracji publicznej w Gminie Janów”",
+   "buyer": "Miasto i Gmina Janów",
+   "buyer_country": "PL",
+   "published": "2026-12-09",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/857048-2026",
+   "cpv_label": "Logiciels et systèmes d'information",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "48000000",
+    "72263000",
+    "48613000",
+    "38221000",
+    "80533100",
+    "48820000",
+    "32420000",
+    "30213000",
+    "30232000",
+    "48730000",
+    "31154000",
+    "48190000",
+    "72265000"
+   ],
+   "deadline": "2026-12-21",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "1. Przedmiotem zamówienia jest zakup licencji, wdrożenie i uruchomienie e-usług wraz z zakupem szkoleń i sprzętu w ramach projektu „Cyfryzacja administracji publicznej w Gminie Janów”. 2. Zamawiający zgodnie z art. 91 ust. 1 ustawy Pzp dopuszcza składanie ofert częściowych z podziałem na 2 (dwie) części, jak poniżej: 2.1. część 1 zamówienia – „Cyfryzacja procesów back-office oraz wdrożenie e-usług publicznych”, 2.2. część 2 zamówienia – „Oświata – system do obsługi placówek oświatowych”.",
+   "status": "",
+   "first_seen": "2026-12-09T21:23:50+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Numérisation des services administratifs de la commune de Janów",
+    "summary": "Achat de licences, déploiement d'e-services, formations et équipements pour numériser l'administration et le secteur éducatif de la commune de Janów (Pologne).",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-09T21:23:50+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:856911-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "856911-2026",
+   "notice_type": "cn-standard",
+   "title": "Wykonanie dokumentacji projektowej dla zadania pn.: „Odbudowa ubezpieczeń koryta rzeki Odry. Usuwanie szkód powodziowych na rzece Odrze w km 82+150 - 82+700 wraz z odcinkowym remontem prawego brzegu rzeki w km 81+020 - 81+600 – prace przygotowawcze\".",
+   "buyer": "Państwowe Gospodarstwo Wodne Wody Polskie",
+   "buyer_country": "PL",
+   "published": "2026-12-09",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/856911-2026",
+   "cpv_label": "Services de conception technique pour la construction d'ouvrages de génie civil",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71322000",
+    "71352000",
+    "71354000",
+    "71355000",
+    "71351900",
+    "71313000",
+    "71320000",
+    "72242000",
+    "71242000",
+    "71248000"
+   ],
+   "deadline": "2027-01-12",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Przedmiotem zamówienia jest usługa polegająca na opracowaniu dokumentacji projektowej dla zadania pn.: „Odbudowa ubezpieczeń koryta rzeki Odry. Usuwanie szkód powodziowych na rzece Odrze w km 82+150 - 82+700 wraz z odcinkowym remontem prawego brzegu rzeki w km 81+020 - 81+600 – prace przygotowawcze” (dalej jako „Zadanie”) wraz z uzyskaniem wszystkich niezbędnych opinii/ uzgodnień/ pozwoleń/ decyzji oraz pełnieniem nadzoru autorskiego, umożliwiających wykonanie na jej podstawie robót budowlanych. Celem realizacji projektu jest odbudowa zniszczonych elementów ubezpieczenia brzegowego…",
+   "status": "",
+   "first_seen": "2026-12-09T21:23:50+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Étude de réparation des berges de l'Odra après inondations (Pologne)",
+    "summary": "Élaboration de la documentation de projet pour la réparation des berges et du lit de la rivière Odra sur deux tronçons, suite à des dégâts d'inondation.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-09T21:23:50+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:856383-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "856383-2026",
+   "notice_type": "can-standard",
+   "title": "„Cyfryzacja powiatu bieruńsko-lędzińskiego oraz podległych jednostek\" - w zakresie systemów geodezyjnych [vol.2]",
+   "buyer": "Powiat Bieruńsko-Lędziński",
+   "buyer_country": "PL",
+   "published": "2026-12-09",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/856383-2026",
+   "cpv_label": "Logiciels et systèmes d'information",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "48000000",
+    "48320000",
+    "48600000",
+    "48610000",
+    "48730000",
+    "71354100",
+    "71354300",
+    "72212000",
+    "72212211",
+    "72227000",
+    "72250000",
+    "72262000",
+    "72263000",
+    "72265000",
+    "72268000",
+    "72310000",
+    "72312100",
+    "72314000",
+    "72416000",
+    "72810000",
+    "79632000",
+    "79999100",
+    "80510000",
+    "80533100",
+    "48326100"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "1. Przedmiotem zamówienia jest wykonanie dostaw wchodzących w zakres zamówienia pn.: „Cyfryzacja powiatu bieruńsko-lędzińskiego oraz podległych jednostek” – w zakresie systemów geodezyjnych. Celem przedmiotu zamówienia jest udostępnienie nowych oraz podniesienie poziomu dojrzałości istniejących e-usług publicznych do piątego poziomu dojrzałości tak, aby usprawnić i ułatwić realizacje zadań geodezyjnych, budowlanych oraz związanych z ochronom środowiska obywatelom, przedsiębiorcom oraz innej administracji. 2. E-usługa na piątym poziomie dojrzałości umożliwi Wnioskodawcy autoryzacje węzłem…",
+   "status": "",
+   "first_seen": "2026-12-09T21:23:50+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Numérisation des systèmes géodésiques du district de Bieruń-Lędziny",
+    "summary": "Mise en œuvre et modernisation des e-services liés aux tâches géodésiques, de construction et d'environnement pour l'administration du district polonais.",
+    "why": "",
+    "industries": [
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-09T21:23:50+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:856063-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "856063-2026",
+   "notice_type": "cn-standard",
+   "title": "Mission d'études topographique et de détection des réseaux entérrés en vue de la création du réseau de chaleur sur la commune de Millau",
+   "buyer": "DALKIA (31)",
+   "buyer_country": "FR",
+   "published": "2026-12-09",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/856063-2026",
+   "cpv_label": "Services d'études",
+   "countries": [
+    "FR"
+   ],
+   "cpv": [
+    "79311000",
+    "71351810",
+    "71354100"
+   ],
+   "deadline": "2026-12-24",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Dans le cadre de la concession de service public attribuée par la Ville de Millau au Groupement concessionnaire composé de l'ACHETEUR et de la SEM CAUSSES ENERGIA, L'ACHETEUR va notamment assurer, en qualité d'entreprise générale, la conception et la réalisation des travaux de premier établissement du réseau de chaleur urbain sur le territoire de la commune de Millau. La maîtrise d'ouvrage de l'opération est assurée par la SEM CAUSSES ENERGIA, à laquelle se substituera prochainement une société dédiée La présente consultation a pour objet l'accord-cadre mono-attributaire concernant la…",
+   "status": "",
+   "first_seen": "2026-12-09T21:23:50+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Étude topographique et détection de réseaux enterrés à Millau",
+    "summary": "Mission de relevés topographiques et de détection des réseaux enterrés en vue de la création d'un réseau de chaleur urbain sur la commune de Millau.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-09T21:23:50+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:854624-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "854624-2026",
+   "notice_type": "cn-standard",
+   "title": "SERVICII AMENAJARE A FONDULUI FORESTIER - DS MH 2026",
+   "buyer": "REGIA NATIONALA A PADURILOR - ROMSILVA RA prin DIRECTIA SILVICA MEHEDINTI",
+   "buyer_country": "RO",
+   "published": "2026-12-09",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/854624-2026",
+   "cpv_label": "Services de conception d'études",
+   "countries": [
+    "RO"
+   ],
+   "cpv": [
+    "79311100",
+    "71354100",
+    "77230000",
+    "77231400",
+    "90711000"
+   ],
+   "deadline": "2026-12-31",
+   "value": 3387182.0,
+   "currency": "RON",
+   "winners": [],
+   "description": "Serviciile de amenajare a pădurilor se vor atribui în anul 2026 sau 2027 prin incheierea unui contract pe fiecare lot. Suprafața cumulată a loturilor este 17.848,32 ha. Suprafața fiecărui lot este precizată în descrierea loturilor. Serviciile presupun elaborarea amenajamentului silvic, un produs al activităţii de amenajare cu conţinut tehnico-organizatoric, fundamentat ecologic, prin care se stabilesc, pentru o perioadă de timp, lucrările necesare a fi executate într-o unitate de producţie, în scopul aducerii şi, ulterior, al menţinerii caracteristicilor structurale ale arboretelor şi ale…",
+   "status": "",
+   "first_seen": "2026-12-09T21:23:50+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Services d'aménagement forestier - direction sylvicole de Mehedinți",
+    "summary": "Élaboration des plans de gestion forestière pour environ 17 848 ha de forêts publiques dans le département de Mehedinți, répartis en plusieurs lots, en 2026-2027.",
+    "why": "",
+    "industries": [
+     "foret_environnement"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-09T21:23:50+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:854494-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "854494-2026",
+   "notice_type": "cn-standard",
+   "title": "Servicii de realizare a amenajamentelor silvice - OS Murfatlar - DS Constanta",
+   "buyer": "REGIA NATIONALA A PADURILOR - ROMSILVA RA",
+   "buyer_country": "RO",
+   "published": "2026-12-09",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/854494-2026",
+   "cpv_label": "Services de conception d'études",
+   "countries": [
+    "RO"
+   ],
+   "cpv": [
+    "79311100",
+    "71354100",
+    "77230000",
+    "77231400",
+    "90711000"
+   ],
+   "deadline": "2027-01-14",
+   "value": 1356620.0,
+   "currency": "RON",
+   "winners": [],
+   "description": "Potrivit prevederilor Art. 63 alin. (11) din Legea nr. 331/2024 privind Codul Silvic, cu modificările și completările ulterioare, este necesar ca elaborarea amenajamentelor silvice să se facă prin proceduri de achiziție publică. Amenajarea fondului forestier proprietate publică a statului constituie obligație prioritară a administratorilor fondului forestier. Modul de gestionare a fondului forestier proprietate publică a statului se reglementează prin amenajamente silvice. Amenajamentele silvice și modificările acestora se aprobă prin ordin al conducătorului Autorității. În cazul terenurilor…",
+   "status": "",
+   "first_seen": "2026-12-09T21:23:50+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Élaboration des aménagements sylvicoles - OS Murfatlar (Roumanie)",
+    "summary": "Services de conception des plans de gestion forestière pour le fonds forestier public de l'État dans le secteur de Murfatlar, département de Constanța.",
+    "why": "",
+    "industries": [
+     "foret_environnement"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-09T21:23:50+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:854244-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "854244-2026",
+   "notice_type": "cn-standard",
+   "title": "Wykonanie dokumentacji projektowej dla zadania pn.: „Odbudowa koryta rzeki Olzy poprzez likwidację lokalnych wyrw i odcinkową odbudowę umocnień prawego brzegu rzeki Olzy na terenie gm. Gorzyce pomiędzy znakami granicznymi II/1b i I/173a w km 0+000 - 5+850 – prace przygotowawcze”.",
+   "buyer": "Państwowe Gospodarstwo Wodne Wody Polskie",
+   "buyer_country": "PL",
+   "published": "2026-12-09",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/854244-2026",
+   "cpv_label": "Services de conception technique pour la construction d'ouvrages de génie civil",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71322000",
+    "71352000",
+    "71354000",
+    "71355000",
+    "71351900",
+    "71313000",
+    "71320000",
+    "72242000",
+    "71242000",
+    "71248000"
+   ],
+   "deadline": "2027-01-15",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Przedmiotem zamówienia jest usługa polegająca na wykonaniu dokumentacji projektowej dla zadania pn.: „Odbudowa koryta rzeki Olzy poprzez likwidację lokalnych wyrw i odcinkową odbudowę umocnień prawego brzegu rzeki Olzy na terenie gm. Gorzyce pomiędzy znakami granicznymi II/1b i I/173a w km 0+000 - 5+850 – prace przygotowawcze” (dalej jako „Zadanie”) wraz z uzyskaniem wszystkich niezbędnych opinii/uzgodnień/pozwoleń/decyzji oraz pełnieniem nadzoru autorskiego, umożliwiających wykonanie na jej podstawie robót budowlanych. Celem realizacji projektu jest przywrócenie właściwych parametrów…",
+   "status": "",
+   "first_seen": "2026-12-09T21:23:50+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Étude de reconstruction du lit de la rivière Olza (Pologne)",
+    "summary": "Élaboration de la documentation de projet pour la reconstruction des berges et du lit de la rivière Olza sur 5,85 km dans la commune de Gorzyce, avec suivi des travaux.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-09T21:23:50+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:853961-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "853961-2026",
+   "notice_type": "can-standard",
+   "title": "Inventarizace zeleně v Hradci Králové a poskytování navazujících služeb",
+   "buyer": "Statutární město Hradec Králové",
+   "buyer_country": "CZ",
+   "published": "2026-12-09",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/853961-2026",
+   "cpv_label": "Services d'architecture des jardins",
+   "countries": [
+    "CZ"
+   ],
+   "cpv": [
+    "71421000",
+    "71354100",
+    "77200000",
+    "77300000"
+   ],
+   "deadline": "",
+   "value": 12411175.0,
+   "currency": "CZK",
+   "winners": [
+    "Atregia s.r.o."
+   ],
+   "description": "Předmětem plnění veřejné zakázky je poskytování komplexních služeb, jejichž účelem bude obnovení průběžného inventarizačního systému kontinuální péče o dřeviny u zadavatele a jeho udržování po dobu trvání smlouvy. Součástí služeb v úvodní tříleté fázi bude zejména provedení aktualizace předešlé inventarizace v již fungujícím zavedeném Datovém modelu T-WIST na pozemcích ve vlastnictví města Hradce Králové na území katastru obce Hradec Králové a dále i na pozemcích hřbitovů, na nichž město vykonává správu na základě obecně závazného právního předpisu č. 256/2001 Sb., o pohřebnictví v rozsahu…",
+   "status": "",
+   "first_seen": "2026-12-09T21:23:50+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Inventaire des espaces verts de Hradec Králové (Tchéquie)",
+    "summary": "Mise à jour et maintenance continue de l'inventaire des arbres et espaces verts de la ville de Hradec Králové dans le modèle de données T-WIST, sur plusieurs années.",
+    "why": "",
+    "industries": [
+     "foret_environnement"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-09T21:23:50+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07ce22:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "116459-2026",
+   "notice_type": "",
+   "title": "EX2701 Visitor Surveys at Ashdown Forest and SANGs 2026",
+   "buyer": "Wealden District Council",
+   "buyer_country": "GB",
+   "published": "2026-12-09",
+   "url": "",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "71355000",
+    "90700000"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [
+    "FOOTPRINT ECOLOGY LIMITED"
+   ],
+   "description": "To enable accurate data comparison across the years, the Council has appointed a supplier to prepare surveys to determine how access has changed and to measure the use of the SANGs around Ashdown Forest. The contract of works will include visitor surveys (including tally counts and interviews) on both Ashdown Forest and the SANGs, driving transects counting parked cars, all GIS data and raw survey data, a presentation to the SAMMs partnership and the final report (following comments to the draft report). The results of the surveys provide the evidence to inform future planning policy.",
+   "status": "",
+   "first_seen": "2026-12-09T21:23:50+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Enquêtes de fréquentation d'Ashdown Forest et des SANGs",
+    "summary": "Prestations d'enquêtes de fréquentation (comptages, entretiens, transects) et de données SIG pour mesurer l'usage d'Ashdown Forest et des espaces verts associés, Royaume-Uni.",
+    "why": "",
+    "industries": [
+     "foret_environnement"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-09T21:23:50+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
   {
    "id": "ted:853766-2026",
    "source": "ted",
@@ -732,6 +1153,47 @@
     "fit": "faible"
    },
    "analysed_at": "2026-12-08T19:04:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07cddf:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "116353-2026",
+   "notice_type": "",
+   "title": "Mapinfo Licences (2026-2029)",
+   "buyer": "The Mayor's Office for Policing and Crime",
+   "buyer_country": "GB",
+   "published": "2026-12-08",
+   "url": "",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "72000000"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [
+    "Softcat plc"
+   ],
+   "description": "Desktop mapping GIS software solution.",
+   "status": "",
+   "first_seen": "2026-12-09T21:23:50+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "cartographie",
+    "title_fr": "Licences du logiciel SIG de bureau MapInfo (2026-2029)",
+    "summary": "Achat de licences du logiciel de cartographie SIG de bureau MapInfo pour trois ans, pour le bureau du maire chargé de la police de Londres.",
+    "why": "Logiciel SIG concurrent acheté par un acteur sécurité, signal d'usage SIG sans achat direct de données Airbus.",
+    "industries": [
+     "securite"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-09T21:23:50+01:00",
    "analysis_model": "claude_cli:sonnet"
   },
   {
