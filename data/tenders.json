@@ -1,47 +1,47 @@
 {
  "fx": {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "rates": {
-   "USD": 1.0855,
-   "JPY": 174.98,
-   "CZK": 24.474,
-   "DKK": 7.474,
-   "GBP": 0.83418,
-   "HUF": 367.63,
-   "PLN": 4.4595,
-   "RON": 5.3495,
-   "SEK": 11.2745,
-   "CHF": 0.9324,
+   "USD": 1.082,
+   "JPY": 174.42,
+   "CZK": 24.495,
+   "DKK": 7.4751,
+   "GBP": 0.83505,
+   "HUF": 368.43,
+   "PLN": 4.4675,
+   "RON": 5.3491,
+   "SEK": 11.2785,
+   "CHF": 0.9297,
    "ISK": 136.8,
-   "NOK": 10.648,
-   "TRY": 55.4666,
-   "AUD": 1.6486,
-   "BRL": 6.2003,
-   "CAD": 1.553,
-   "CNY": 7.2427,
-   "HKD": 8.5007,
-   "IDR": 19954.1,
-   "ILS": 3.5635,
-   "INR": 100.7088,
-   "KRW": 1435.29,
-   "MXN": 21.5146,
-   "MYR": 4.5016,
-   "NZD": 2.0067,
-   "PHP": 69.532,
-   "SGD": 1.4035,
-   "THB": 36.766,
-   "ZAR": 18.9099
+   "NOK": 10.726,
+   "TRY": 55.4064,
+   "AUD": 1.6561,
+   "BRL": 6.2078,
+   "CAD": 1.5524,
+   "CNY": 7.2284,
+   "HKD": 8.4751,
+   "IDR": 19898.95,
+   "ILS": 3.5935,
+   "INR": 100.004,
+   "KRW": 1434.19,
+   "MXN": 21.5423,
+   "MYR": 4.5152,
+   "NZD": 2.0065,
+   "PHP": 69.292,
+   "SGD": 1.4024,
+   "THB": 36.745,
+   "ZAR": 18.9058
   }
  },
- "updated_at": "2026-12-10T23:08:43+01:00",
+ "updated_at": "2026-12-12T00:04:43+01:00",
  "sources": [
   {
    "name": "TED",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "ok": true,
    "error": "",
-   "fetched": 49,
-   "kept": 40,
+   "fetched": 51,
+   "kept": 37,
    "via": "tender"
   },
   {
@@ -49,21 +49,21 @@
    "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
    "ok": true,
    "error": "",
-   "fetched": 1004,
-   "kept": 6,
+   "fetched": 1027,
+   "kept": 10,
    "via": "tender"
   }
  ],
  "last_run": {
-  "new": 16,
+  "new": 10,
   "sources": [
    {
     "name": "TED",
     "url": "https://api.ted.europa.eu/v3/notices/search",
     "ok": true,
     "error": "",
-    "fetched": 49,
-    "kept": 40,
+    "fetched": 51,
+    "kept": 37,
     "via": "tender"
    },
    {
@@ -71,21 +71,509 @@
     "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
     "ok": true,
     "error": "",
-    "fetched": 1004,
-    "kept": 6,
+    "fetched": 1027,
+    "kept": 10,
     "via": "tender"
    }
   ],
   "analysis": {
-   "analysed": 16,
-   "relevant": 4,
+   "analysed": 10,
+   "relevant": 1,
    "error": "",
-   "cost_usd": 0.0668
+   "cost_usd": 0.0464
   },
   "pruned": 0
  },
- "fts_synced_until": "2026-12-10T22:00:00",
+ "fts_synced_until": "2026-12-11T23:00:00",
  "tenders": [
+  {
+   "id": "ted:864226-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "864226-2026",
+   "notice_type": "can-standard",
+   "title": "AKTUALIZACJA DOKUMENTACJI DLA ETAPU 1 BUDOWY REGIONALNEJ DROGI RACIBÓRZ-PSZCZYNA NA ODCINKU OD UL. RYBNICKIEJ W RACIBORZU DO UL. PSTRĄZKIEJ W RZUCHOWIE (DW 923)",
+   "buyer": "Miasto Racibórz",
+   "buyer_country": "PL",
+   "published": "2026-12-11",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/864226-2026",
+   "cpv_label": "Services de conception technique pour la construction d'ouvrages de génie civil",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71322000",
+    "71354000",
+    "71000000"
+   ],
+   "deadline": "",
+   "value": 3080000.0,
+   "currency": "PLN",
+   "winners": [
+    "TRAKT Sp. z o.o. Sp. k."
+   ],
+   "description": "1. Opis przedmiotu zamówienia: Przedmiotem zamówienia jest aktualizacja dokumentacji projektowej budowlanej, geodezyjnej oraz środowiskowej dla etapu 1 Regionalnej Drogi Racibórz – Pszczyna czyli na odcinku od ul. Rybnickiej w Raciborzu do ul. Pstrązkiej w Rzuchowie. Dotychczas opracowana dokumentacja obejmuje etap 1, tj. rozpoczynający się przed skrzyżowaniem z ul. Rybnicką i Piaskową (droga wojewódzka nr 935 i droga powiatowa) do ul. Pstrązkiej w Rzuchowie (droga wojewódzka nr 923), węzeł poza zakresem opracowania etapu 1. Klasa drogi: GP Przekrój: 2/2 Długość odcinka objętego aktualizacją…",
+   "status": "",
+   "first_seen": "2026-12-12T00:04:43+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Mise à jour de la documentation de la route régionale Racibórz–Pszczyna, étape 1",
+    "summary": "Mise à jour de la documentation de projet, géodésique et environnementale pour l'étape 1 de la route régionale Racibórz–Pszczyna (DW 923). Attribué à TRAKT.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-12T00:04:43+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:863905-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "863905-2026",
+   "notice_type": "cn-standard",
+   "title": "Technical Advisory Services to the Road Management Office Energy Infrastructure Support Unit",
+   "buyer": "Donegal County Council_1193",
+   "buyer_country": "IE",
+   "published": "2026-12-11",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/863905-2026",
+   "cpv_label": "Services d'architecture, services de construction, services d'ingénierie et services d'inspection",
+   "countries": [
+    "IE"
+   ],
+   "cpv": [
+    "71000000",
+    "71300000",
+    "71600000",
+    "71700000",
+    "71900000",
+    "71310000",
+    "71320000",
+    "71311000",
+    "71311100",
+    "71311200",
+    "71311210",
+    "71311220",
+    "71311230",
+    "71311300",
+    "71312000",
+    "71313000",
+    "71313410",
+    "71314000",
+    "71316000",
+    "71317200",
+    "71318000",
+    "71322300",
+    "71322500",
+    "71325000",
+    "71327000",
+    "71328000",
+    "71351100",
+    "71351200",
+    "71351500",
+    "71351810",
+    "71351924",
+    "71352000",
+    "71352300",
+    "71353000",
+    "71353200",
+    "71354300",
+    "71354400",
+    "71354500",
+    "71356000",
+    "71356300"
+   ],
+   "deadline": "2027-01-15",
+   "value": 2000000.0,
+   "currency": "EUR",
+   "winners": [],
+   "description": "The RMO established the Energy Infrastructure Support Unit (EISU) as a shared service within the office in April 2026 in response to emerging road authority needs regarding centralised supports and services resulting from energy infrastructure development and upgrade projects. The EISU acts in a coordinating capacity between the energy and roads sectors to provide consistent, coherent, and competent asset management solutions for road and energy asset interactions. The Technical Advisory Services procured under this Call for tender (CFT) will directly support the EISU across three primary…",
+   "status": "",
+   "first_seen": "2026-12-12T00:04:43+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Conseil technique pour l'unité de soutien aux infrastructures énergétiques du bureau routier",
+    "summary": "Services de conseil technique à l'unité de soutien aux infrastructures énergétiques du Road Management Office, pour la gestion des actifs routiers et énergétiques en interaction.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-12T00:04:43+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:863785-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "863785-2026",
+   "notice_type": "cn-standard",
+   "title": "Wykonanie Studium Techniczno-Ekonomiczno-Środowiskowego (STEŚ) oraz Materiałów do wniosku o wydanie Decyzji o Środowiskowych Uwarunkowaniach (DŚU) wraz z jej uzyskaniem dla inwestycji pn. „Budowa północno-wschodniej obwodnicy Rzeszowa w ciągu DK97”",
+   "buyer": "Skarb Państwa Generalny Dyrektor Dróg Krajowych i Autostrad, ul. Wronia 53, 00-874 Warszawa i Gmina Miasto Rzeszów Miejski Zarząd Dróg w Rzeszowie ul. Targowa 1, 35-064 Rzeszów, Prowadzący postępowanie: Generalna Dyrekcja Dróg Krajowych i Autostrad Oddział w Rzeszowie",
+   "buyer_country": "PL",
+   "published": "2026-12-11",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/863785-2026",
+   "cpv_label": "Services de conception technique",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71320000",
+    "71322000",
+    "71332000",
+    "71354000",
+    "71351000",
+    "71352000"
+   ],
+   "deadline": "2027-01-15",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Przedmiotem zamówienia jest: Wykonanie Studium Techniczno-Ekonomiczno-Środowiskowego, Wykonanie materiałów do wniosku o wydanie Decyzji o środowiskowych uwarunkowaniach wraz z jej uzyskaniem. Zamawiający zastrzega obowiązek osobistego wykonywania przez Wykonawcę kluczowych zadań tj. czynności wykonywanych przez Głównego Projektanta Drogowego, którymi są obowiązki wynikające z ustawy prawo budowlane i zapisów zawartych w pkt. 1.7 OPZ Obowiązki Wykonawcy. Wartość zamówienia między 140 000 EUR a 10 000 000 EUR.",
+   "status": "",
+   "first_seen": "2026-12-12T00:04:43+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Étude technico-économique et environnementale pour la rocade nord-est de Rzeszów (DK97)",
+    "summary": "Étude technico-économique et environnementale et dossier de décision environnementale pour la construction de la rocade nord-est de Rzeszów, sur la route nationale DK97.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-12T00:04:43+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:863649-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "863649-2026",
+   "notice_type": "veat",
+   "title": "Programinės įrangos ,,GeoMedia\" rinkinys (Desktop Essentials, Desktop Professional, WebMap Advantage, WebMap Professional)",
+   "buyer": "Vilniaus rajono savivaldybės administracija",
+   "buyer_country": "LT",
+   "published": "2026-12-11",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/863649-2026",
+   "cpv_label": "Logiciel de cartographie",
+   "countries": [
+    "LT"
+   ],
+   "cpv": [
+    "48326000"
+   ],
+   "deadline": "",
+   "value": 191798.0,
+   "currency": "EUR",
+   "winners": [],
+   "description": "Vilniaus rajono savivaldybės administracija numato pirkti Programinės įrangos ,,GeoMedia\" rinkinį (Desktop Essentials, Desktop Professional, WebMap Advantage, WebMap Professional). Pirkimas finansuojamas savivaldybės biudžeto lėšomis.",
+   "status": "",
+   "first_seen": "2026-12-12T00:04:43+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Licences du logiciel SIG GeoMedia pour l'administration du district de Vilnius",
+    "summary": "Achat d'un ensemble de logiciels SIG GeoMedia (poste de travail et web) par l'administration du district de Vilnius.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-12T00:04:43+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:863101-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "863101-2026",
+   "notice_type": "can-standard",
+   "title": "DPS pirkimo Nr. 55705, Žemės sklypų paženklinimo vietovėje ir kadastro duomenų bylų parengimo paslaugos (seno CVP IS Nr. 699405), Žemės sklypų ribų paženklinimo vietovėje ir kadastro duomenų bylų parengimo paslaugos, pirkimo Nr. 10139369",
+   "buyer": "Valstybės įmonė Valstybinių miškų urėdija (PV)",
+   "buyer_country": "LT",
+   "published": "2026-12-11",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/863101-2026",
+   "cpv_label": "Services cadastraux",
+   "countries": [
+    "LT"
+   ],
+   "cpv": [
+    "71354300"
+   ],
+   "deadline": "",
+   "value": 51500.0,
+   "currency": "EUR",
+   "winners": [
+    "VĮ Žemės ūkio duomenų centras"
+   ],
+   "description": "Šiuo pirkimu įsigyjama regioninių padalinių žemės sklypų paženklinimo vietovių ir kadastro duomenų bylų parengimo paslaugos",
+   "status": "",
+   "first_seen": "2026-12-12T00:04:43+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Bornage de parcelles et constitution de dossiers cadastraux pour les forêts d'État",
+    "summary": "Services de bornage sur le terrain de parcelles et de préparation des dossiers de données cadastrales pour les divisions régionales de l'entreprise forestière d'État. Attribué au centre de données agricoles.",
+    "why": "",
+    "industries": [
+     "foncier",
+     "foret_environnement"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-12T00:04:43+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:862774-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "862774-2026",
+   "notice_type": "cn-standard",
+   "title": "Servicii de înregistrare sistematică a imobilelor în Sistemul Integrat de Cadastru și Carte Funciară pe raza unității administrativ-teritoriale Dridu, județul Ialomița și implementarea unei platforme informatice GIS",
+   "buyer": "Comuna Dridu (Primaria Dridu)",
+   "buyer_country": "RO",
+   "published": "2026-12-11",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/862774-2026",
+   "cpv_label": "Services cadastraux",
+   "countries": [
+    "RO"
+   ],
+   "cpv": [
+    "71354300",
+    "38221000",
+    "48820000",
+    "71351810",
+    "71355100",
+    "72212000",
+    "72311100"
+   ],
+   "deadline": "2027-01-11",
+   "value": 1963500.0,
+   "currency": "RON",
+   "winners": [],
+   "description": "Datorită restricției de 4.000 de caractere, detaliile se regăsesc în Caietul de sarcini. Prezenta documentație de atribuire conține cerințele, criteriile, regulile și informațiile necesare pentru a asigura potențialilor ofertanți o informare completă, corectă și explicită cu privire la modul de aplicare a procedurii de atribuire a contractului având ca obiect Servicii de înregistrare sistematică a imobilelor în Sistemul Integrat de Cadastru și Carte Funciară pe raza unității administrativ-teritoriale Dridu, județul Ialomița, și implementarea unei platforme informatice GIS – contract…",
+   "status": "",
+   "first_seen": "2026-12-12T00:04:43+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Enregistrement systématique des immeubles au cadastre et plateforme SIG, commune de Dridu",
+    "summary": "Enregistrement systématique des biens immobiliers au cadastre et à la carte foncière sur le territoire de la commune de Dridu, avec mise en place d'une plateforme SIG.",
+    "why": "Cadastre parcellaire communal, hors cœur d'offre.",
+    "industries": [
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-12T00:04:43+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07d0d0:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "117719-2026",
+   "notice_type": "",
+   "title": "ArcGIS Maintenance Renewal",
+   "buyer": "Royal Borough of Kingston Upon Thames",
+   "buyer_country": "GB",
+   "published": "2026-12-11",
+   "url": "",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "72267100"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [
+    "ESRI (UK) LIMITED"
+   ],
+   "description": "This contract is for the renewal of Corporate Geographic Information System (GIS), a system designed to capture, store, manipulate,analyse, manage, and present all types of spatial or\ngeographical data. The system is key to both RBK and LBS's various services require some form of mapping data and the GIS system.",
+   "status": "",
+   "first_seen": "2026-12-12T00:04:43+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Renouvellement de la maintenance ArcGIS pour l'arrondissement de Kingston upon Thames",
+    "summary": "Renouvellement de la maintenance du SIG d'entreprise (ArcGIS) utilisé par l'arrondissement royal de Kingston et son partenaire. Attribué à ESRI UK.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-12T00:04:43+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07d0ad:open",
+   "source": "fts",
+   "kind": "open",
+   "notice": "117657-2026",
+   "notice_type": "UK4",
+   "title": "CEFAS26-168 – BEEMS Subtidal Sabellaria Reef Monitoring Surveys HPC",
+   "buyer": "CENTRE FOR ENVIRONMENT, FISHERIES AND AQUACULTURE SCIENCE",
+   "buyer_country": "GB",
+   "published": "2026-12-11",
+   "url": "https://www.find-tender.service.gov.uk/Notice/117657-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "71354500"
+   ],
+   "deadline": "2027-01-05",
+   "value": 300000.0,
+   "currency": "GBP",
+   "winners": [],
+   "description": "The Hinkley BEEMS (British EDF Estuarine and Marine Studies) programme is funded by New Nuclear Build Generation Company (HPC) Ltd. Through this programme, Cefas provide authoritative scientific information on the marine and transitional waters in the vicinity of potential new build nuclear power stations and require a suitably qualified and experienced Supplier to undertake the subtidal Sabellaria spp. monitoring surveys described in this specification.\n1. Aims and Objectives\nCefas require a Supplier to conduct subtidal monitoring surveys for the Hinkley Point C (HPC) Nuclear New Build…",
+   "status": "",
+   "first_seen": "2026-12-12T00:04:43+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Campagnes de suivi des récifs subtidaux à Sabellaria, Hinkley Point C",
+    "summary": "Campagnes de relevés en mer pour suivre les récifs subtidaux de Sabellaria près de la centrale nucléaire de Hinkley Point C, dans le programme BEEMS.",
+    "why": "Relevés marins in situ, pas de besoin d'imagerie indiqué.",
+    "industries": [
+     "maritime",
+     "ogme"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-12T00:04:43+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07d03f:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "117477-2026",
+   "notice_type": "",
+   "title": "LTC Landmark Geodata",
+   "buyer": "National Highways Limited",
+   "buyer_country": "GB",
+   "published": "2026-12-11",
+   "url": "",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "48326000"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [
+    "Landmark Information Group"
+   ],
+   "description": "The Lower Thames Crossing Programme uses the ESRI GIS geospatial platform, for this to provide the required insight and functionality it requires several sources of mapping, historical and environmental data. Without this mapping data source the GIS application will not provide the required insight / functionality which will have a direct impact on the design phase of the Programme.\nThis data mapping source enables LTC to view, customise and download maps from Ordnance Survey alongside other datasets and reports: planning and constraint data, 3D models, aerial photography and utility…",
+   "status": "",
+   "first_seen": "2026-12-12T00:04:43+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "cartographie",
+    "title_fr": "Données cartographiques Ordnance Survey et données associées pour plateforme SIG ESRI",
+    "summary": "Fourniture de données cartographiques (Ordnance Survey), de contraintes, modèles 3D et photographies aériennes pour le SIG du programme Lower Thames Crossing. Attribué à Landmark Information Group.",
+    "why": "Signal de marché : le programme achète des données géographiques de référence ; attributaire Landmark, offre surtout cartographique.",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-12T00:04:43+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-04ffe4:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "117405-2026",
+   "notice_type": "",
+   "title": "BLC0172 - NPAS Fuel Farms Maintenance and Inspection",
+   "buyer": "West Yorkshire Combined Authority (or such other successor body, company, organisation who shall have the responsibility of being the contracting authority of the National Police Air Service or any part or parts thereof)",
+   "buyer_country": "GB",
+   "published": "2026-12-11",
+   "url": "",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "50000000",
+    "50200000"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [
+    "FloFuel Support Ltd"
+   ],
+   "description": "NPAS Fuel Farms Maintenance and Inspection:\nNPAS has 15 bases across England and Wales and operates without borders providing air support to police forces using a centralised operations centre which directs activity. The aircraft are fitted with a variety of equipment and sensors to enable a robust service delivery thereby managing public safety and risk. NPAS operates 24 hours a day and 365 days a year and does so in both day and night environments under single-pilot Visual and Instrument Flight Rules.\nWithin these bases are Fuel Bowsers that require to be serviced and maintained in…",
+   "status": "",
+   "first_seen": "2026-10-27T09:45:22+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "defense_securite",
+    "title_fr": "Maintenance et inspection des stations carburant du service aérien de police",
+    "summary": "Entretien et inspection des camions-citernes de carburant sur les 15 bases du service aérien national de la police en Angleterre et au pays de Galles.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-10-27T12:08:11+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-04fc49:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "117589-2026",
+   "notice_type": "",
+   "title": "Homeless Singles Supported Housing Service",
+   "buyer": "Westminster City Council",
+   "buyer_country": "GB",
+   "published": "2026-12-11",
+   "url": "",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "85000000"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [
+    "The Cyrenians t/a Changing Lives"
+   ],
+   "description": "Westminster City Council (WCC) are recommissioning their Homeless Singles Supported Housing Service (previously titled Transitional Housing Approach).  \nThe service  is a pivotal and strategically aligned provision at the heart of the WCC’s Homelessness and Rough Sleeping Strategy 2024. This service is a cornerstone of our ambition to prevent homelessness, enhance recovery, and transform lives through a dynamic, tailored, and outcomes-driven approach.  \nThe Contract will deliver accommodation-based support to a portfolio of 58 bedspaces across six properties (three 24/7 staffed sites and…",
+   "status": "",
+   "first_seen": "2026-12-12T00:04:43+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Service d'hébergement accompagné pour personnes sans domicile seules",
+    "summary": "Service d'hébergement avec accompagnement de 58 places réparties sur six sites pour personnes isolées sans domicile, à Westminster.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-12T00:04:43+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
   {
    "id": "ted:860601-2026",
    "source": "ted",
@@ -22350,46 +22838,6 @@
     "segment": "cartographie",
     "title_fr": "Conception et aménagement d'une exposition à Acorn Farm, Derry",
     "summary": "Conception, production et installation d'une exposition et de panneaux d'interprétation sur le site d'Acorn Farm, dans le parc St Columb's de Derry.",
-    "why": "",
-    "industries": [],
-    "fit": "faible"
-   },
-   "analysed_at": "2026-10-27T12:08:11+01:00",
-   "analysis_model": "claude_cli:sonnet"
-  },
-  {
-   "id": "fts:ocds-h6vhtk-04ffe4:award",
-   "source": "fts",
-   "kind": "award",
-   "notice": "098138-2026",
-   "notice_type": "UK6",
-   "title": "BLC0172 - NPAS Fuel Farms Maintenance and Inspection",
-   "buyer": "West Yorkshire Combined Authority (or such other successor body, company, organisation who shall have the responsibility of being the contracting authority of the National Police Air Service or any part or parts thereof)",
-   "buyer_country": "GB",
-   "published": "2026-10-16",
-   "url": "https://www.find-tender.service.gov.uk/Notice/098138-2026",
-   "cpv_label": "",
-   "countries": [
-    "GB"
-   ],
-   "cpv": [
-    "50000000",
-    "50200000"
-   ],
-   "deadline": "",
-   "value": 1760000.0,
-   "currency": "GBP",
-   "winners": [
-    "FloFuel Support Ltd"
-   ],
-   "description": "NPAS Fuel Farms Maintenance and Inspection:\nNPAS has 15 bases across England and Wales and operates without borders providing air support to police forces using a centralised operations centre which directs activity. The aircraft are fitted with a variety of equipment and sensors to enable a robust service delivery thereby managing public safety and risk. NPAS operates 24 hours a day and 365 days a year and does so in both day and night environments under single-pilot Visual and Instrument Flight Rules.\nWithin these bases are Fuel Bowsers that require to be serviced and maintained in…",
-   "status": "",
-   "first_seen": "2026-10-27T09:45:22+01:00",
-   "analysis": {
-    "relevant": false,
-    "segment": "defense_securite",
-    "title_fr": "Maintenance et inspection des stations carburant du service aérien de police",
-    "summary": "Entretien et inspection des camions-citernes de carburant sur les 15 bases du service aérien national de la police en Angleterre et au pays de Galles.",
     "why": "",
     "industries": [],
     "fit": "faible"
