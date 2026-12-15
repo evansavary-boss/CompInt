@@ -1,47 +1,47 @@
 {
  "fx": {
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "rates": {
-   "USD": 1.082,
-   "JPY": 174.42,
-   "CZK": 24.495,
-   "DKK": 7.4751,
-   "GBP": 0.83505,
-   "HUF": 368.43,
-   "PLN": 4.4675,
-   "RON": 5.3491,
-   "SEK": 11.2785,
-   "CHF": 0.9297,
+   "USD": 1.0754,
+   "JPY": 174.07,
+   "CZK": 24.515,
+   "DKK": 7.4754,
+   "GBP": 0.83538,
+   "HUF": 368.15,
+   "PLN": 4.4663,
+   "RON": 5.3487,
+   "SEK": 11.2915,
+   "CHF": 0.9306,
    "ISK": 136.8,
-   "NOK": 10.726,
-   "TRY": 55.4064,
-   "AUD": 1.6561,
-   "BRL": 6.2078,
-   "CAD": 1.5524,
-   "CNY": 7.2284,
-   "HKD": 8.4751,
-   "IDR": 19898.95,
-   "ILS": 3.5935,
-   "INR": 100.004,
-   "KRW": 1434.19,
-   "MXN": 21.5423,
-   "MYR": 4.5152,
-   "NZD": 2.0065,
-   "PHP": 69.292,
-   "SGD": 1.4024,
-   "THB": 36.745,
-   "ZAR": 18.9058
+   "NOK": 10.7695,
+   "TRY": 55.0944,
+   "AUD": 1.6583,
+   "BRL": 6.2002,
+   "CAD": 1.5507,
+   "CNY": 7.1966,
+   "HKD": 8.4236,
+   "IDR": 19806.18,
+   "ILS": 3.5726,
+   "INR": 99.145,
+   "KRW": 1425.31,
+   "MXN": 21.4352,
+   "MYR": 4.4887,
+   "NZD": 2.0043,
+   "PHP": 68.947,
+   "SGD": 1.3968,
+   "THB": 36.628,
+   "ZAR": 18.8983
   }
  },
- "updated_at": "2026-12-13T22:06:29+01:00",
+ "updated_at": "2026-12-15T01:45:56+01:00",
  "sources": [
   {
    "name": "TED",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "ok": true,
    "error": "",
-   "fetched": 36,
-   "kept": 25,
+   "fetched": 26,
+   "kept": 20,
    "via": "tender"
   },
   {
@@ -49,21 +49,21 @@
    "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
    "ok": true,
    "error": "",
-   "fetched": 16,
-   "kept": 0,
+   "fetched": 501,
+   "kept": 6,
    "via": "tender"
   }
  ],
  "last_run": {
-  "new": 0,
+  "new": 17,
   "sources": [
    {
     "name": "TED",
     "url": "https://api.ted.europa.eu/v3/notices/search",
     "ok": true,
     "error": "",
-    "fetched": 36,
-    "kept": 25,
+    "fetched": 26,
+    "kept": 20,
     "via": "tender"
    },
    {
@@ -71,21 +71,886 @@
     "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
     "ok": true,
     "error": "",
-    "fetched": 16,
-    "kept": 0,
+    "fetched": 501,
+    "kept": 6,
     "via": "tender"
    }
   ],
   "analysis": {
-   "analysed": 0,
-   "relevant": 0,
+   "analysed": 17,
+   "relevant": 5,
    "error": "",
-   "cost_usd": null
+   "cost_usd": 0.0682
   },
   "pruned": 0
  },
- "fts_synced_until": "2026-12-13T21:00:00",
+ "fts_synced_until": "2026-12-15T00:00:00",
  "tenders": [
+  {
+   "id": "ted:870208-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "870208-2026",
+   "notice_type": "can-standard",
+   "title": "GIS-Betriebsführung sowie Service- u. Vermessungsleistungen für den Zweckverband für Wasserversorgung und Abwasserentsorgung Eberswalde (ZWA)",
+   "buyer": "Zweckverband für Wasserversorgung und Abwasserentsorgung Eberswalde",
+   "buyer_country": "DE",
+   "published": "2026-12-15",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/870208-2026",
+   "cpv_label": "Services de cartographie numérique",
+   "countries": [
+    "DE"
+   ],
+   "cpv": [
+    "71354100"
+   ],
+   "deadline": "",
+   "value": 2040706.0,
+   "currency": "EUR",
+   "winners": [
+    "Vermessungsbüro Kühne"
+   ],
+   "description": "siehe Vergabeunterlagen",
+   "status": "",
+   "first_seen": "2026-12-15T01:45:56+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Exploitation SIG et relevés pour le syndicat des eaux d'Eberswalde",
+    "summary": "Attribution à Vermessungsbüro Kühne de l'exploitation du SIG, de services et de relevés pour un syndicat d'eau et d'assainissement.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-15T01:45:56+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:868623-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "868623-2026",
+   "notice_type": "cn-standard",
+   "title": "Prestations de reconnaissance et de géolocalisation en classe A des réseaux d'eau potable",
+   "buyer": "CA Val d'Yerres Val de Seine",
+   "buyer_country": "FR",
+   "published": "2026-12-15",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/868623-2026",
+   "cpv_label": "Services de cartographie numérique",
+   "countries": [
+    "FR"
+   ],
+   "cpv": [
+    "71354100",
+    "79714100"
+   ],
+   "deadline": "2027-01-28",
+   "value": 700000.0,
+   "currency": "EUR",
+   "winners": [],
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Les prestations sont réglées par des prix unitaires. Réalisation de prestations de reconnaissances et géolocalisation en classe de précision A (x y et z) de réseaux d'eau potable enterrés et ouvrages associés existants par techniques non intrusives (détection et géoréférencement), dans le but d'améliorer la connaissance et la gestion du patrimoine des réseaux d'eau potable et ouvrages associés de la Communauté d'agglomération du Val d'Yerres Val de Seine (CAVYVS)",
+   "status": "",
+   "first_seen": "2026-12-15T01:45:56+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Détection et géolocalisation en classe A des réseaux d'eau potable enterrés",
+    "summary": "Accord-cadre à bons de commande pour détecter et géoréférencer en précision classe A les réseaux d'eau potable enterrés d'une communauté d'agglomération.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-15T01:45:56+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:868182-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "868182-2026",
+   "notice_type": "cn-standard",
+   "title": "Opracowanie dokumentacji wraz z nadzorem autorskim - Podniesienie korony wału i bulwaru żelbetowego w m. Prudnik",
+   "buyer": "Państwowe Gospodarstwo Wodne Wody Polskie",
+   "buyer_country": "PL",
+   "published": "2026-12-14",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/868182-2026",
+   "cpv_label": "Services de conception technique pour la construction d'ouvrages de génie civil",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71322000",
+    "71352000",
+    "71354000",
+    "71355000",
+    "71351900",
+    "71313000"
+   ],
+   "deadline": "2027-01-13",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Przedmiotem zamówienia jest usługa polegająca na wykonaniu dokumentacji projektowej dla Zadań pn.: Zadanie 1 - Podniesienie korony wału i bulwaru żelbetowego w miejscowości Prudnik (wał prawostronny) na odcinku od ul. Nyskiej do ul Batorego (km 19+800 do 18+500) – prace przygotowawcze, Zadanie 2 - Podniesienie korony wału lewego w miejscowości Prudnik (w km 19+500 do 18+500) w okolicy mostu przy ul. Batorego – prace przygotowawcze, (dalej jako „Zadanie”) wraz z uzyskaniem wszystkich niezbędnych opinii/uzgodnień/pozwoleń/decyzji oraz pełnieniem nadzoru autorskiego, umożliwiających wykonanie…",
+   "status": "",
+   "first_seen": "2026-12-15T01:45:56+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Études de conception pour le rehaussement de digues à Prudnik",
+    "summary": "Documentation de projet, autorisations et suivi d'auteur pour rehausser la crête des digues et le quai en béton armé à Prudnik.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-15T01:45:56+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:868178-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "868178-2026",
+   "notice_type": "cn-standard",
+   "title": "Wykonanie dokumentacji projektowej dla zadania pn.: „Przebudowa i odbudowa obustronnych wałów przeciwpowodziowych rzeki Gostynki w km 3+000 – 4+200 – prace przygotowawcze",
+   "buyer": "Państwowe Gospodarstwo Wodne Wody Polskie",
+   "buyer_country": "PL",
+   "published": "2026-12-14",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/868178-2026",
+   "cpv_label": "Services de conception technique pour la construction d'ouvrages de génie civil",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71322000",
+    "71352000",
+    "71354000",
+    "71355000",
+    "71351900",
+    "71313000",
+    "71320000",
+    "72242000",
+    "71242000",
+    "71248000"
+   ],
+   "deadline": "2027-01-18",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Przedmiotem zamówienia jest usługa polegająca na wykonaniu dokumentacji projektowej dla zadania pn.: „Przebudowa i odbudowa obustronnych wałów przeciwpowodziowych rzeki Gostynki w km 3+000 – 4+200 – prace przygotowawcze” (dalej jako „Zadanie”) wraz z uzyskaniem wszystkich niezbędnych opinii/uzgodnień/pozwoleń/decyzji oraz pełnieniem nadzoru autorskiego, umożliwiających wykonanie na jej podstawie robót budowlanych. Celem przebudowy jest dostosowanie istniejących wałów przeciwpowodziowych do aktualnie obowiązujących przepisów i warunków technicznych oraz zabezpieczenie terenów położonych po…",
+   "status": "",
+   "first_seen": "2026-12-15T01:45:56+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Études de conception pour la reconstruction des digues de la Gostynka",
+    "summary": "Documentation de projet, autorisations et suivi d'auteur pour la reconstruction de digues sur la Gostynka (km 3+000 à 4+200).",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-15T01:45:56+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:866758-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "866758-2026",
+   "notice_type": "cn-standard",
+   "title": "Opracowanie mapy zagrożenia erozją potencjalną na obszarze województwa łódzkiego",
+   "buyer": "Województwo Łódzkie",
+   "buyer_country": "PL",
+   "published": "2026-12-14",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/866758-2026",
+   "cpv_label": "Services d'établissement de cartes",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71354000",
+    "71351810",
+    "92312213"
+   ],
+   "deadline": "2026-12-23",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "1. Przedmiotem zamówienia jest Opracowanie mapy zagrożenia erozją potencjalną na obszarze województwa łódzkiego 2. Przedmiot zamówienia został opisany szczegółowo w Opisie Przedmiotu Zamówienia (zwanym dalej „OPZ”), stanowiącym Załącznik Nr 1 do SWZ, będącym jednocześnie Załącznikiem Nr 1 do projektu umowy (Załącznik Nr 4 do SWZ).",
+   "status": "",
+   "first_seen": "2026-12-15T01:45:56+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "environnement_climat",
+    "title_fr": "Carte du risque d'érosion potentielle de la voïvodie de Łódź",
+    "summary": "Élaboration d'une carte du risque d'érosion potentielle sur l'ensemble de la voïvodie de Łódź.",
+    "why": "Cartographie environnementale régionale ; l'imagerie et les modèles d'élévation d'Airbus peuvent alimenter un titulaire.",
+    "industries": [
+     "agriculture",
+     "foret_environnement"
+    ],
+    "fit": "moyenne"
+   },
+   "analysed_at": "2026-12-15T01:45:56+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:866545-2026",
+   "source": "ted",
+   "kind": "planned",
+   "notice": "866545-2026",
+   "notice_type": "pin-only",
+   "title": "TenneT TSO Grid Field Operations Offshore Netherlands (GON) - Report of Market Consultation on Jacket Inspection",
+   "buyer": "TenneT TSO B.V.",
+   "buyer_country": "NL",
+   "published": "2026-12-14",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/866545-2026",
+   "cpv_label": "Services de cartographie maritime",
+   "countries": [
+    "NL"
+   ],
+   "cpv": [
+    "71354500",
+    "63726620",
+    "71350000",
+    "71351000",
+    "71351100",
+    "71351700",
+    "71351710",
+    "71351920",
+    "71351923",
+    "71351924",
+    "71352000",
+    "71352100",
+    "71352110",
+    "71353000",
+    "71631000"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "TenneT TSO Grid Field Operations Offshore Netherlands has conducted a market consultation on Jacket Inspection and hereby publishes the market consultation report. The report provides a summary of the findings.",
+   "status": "",
+   "first_seen": "2026-12-15T01:45:56+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Rapport de consultation sur l'inspection de jackets offshore, TenneT",
+    "summary": "Publication du rapport de la consultation de marché de TenneT sur l'inspection de structures jacket en mer, Pays-Bas.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-15T01:45:56+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:866215-2026",
+   "source": "ted",
+   "kind": "planned",
+   "notice": "866215-2026",
+   "notice_type": "pin-rtl",
+   "title": "AIW/2026/10_RFI_Geautomatiseerde inventarisatie van infrastructuurassets langs gewest- en autosnelwegen in Vlaanderen_MARKTONDERZOEK",
+   "buyer": "Vlaamse Overheid",
+   "buyer_country": "BE",
+   "published": "2026-12-14",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/866215-2026",
+   "cpv_label": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui",
+   "countries": [
+    "BE"
+   ],
+   "cpv": [
+    "72000000",
+    "71354000",
+    "71355000",
+    "79400000"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Deze Request for Information (RFI), hierna marktbevraging genoemd, focust voornamelijk op deelstrategie 1: een snelle en omvangrijke inhaalbeweging om de gap in onze asset inventaris voor de meest prioritaire assets zo snel mogelijk aan te vullen, en te onderzoeken hoe innovatieve technologieën en automatisatie (bv. straat- en /of luchtbeelden, puntenwolken, automatische objectherkenning...) ons kunnen helpen bij het aanvullen of aanpassen van die inventaris waar nodig. We willen daarom op basis van de input van de dienstverleners en oplossingen beschikbaar op de markt een betere inschatting…",
+   "status": "",
+   "first_seen": "2026-12-15T01:45:56+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "aerien_lidar",
+    "title_fr": "Consultation : inventaire automatisé des équipements routiers en Flandre",
+    "summary": "Consultation du marché sur l'inventaire automatisé des équipements des routes et autoroutes flamandes à partir d'images de rue ou aériennes, de nuages de points et de reconnaissance d'objets.",
+    "why": "Signal précoce de besoin d'inventaire par imagerie ; Airbus peut apporter de l'imagerie aérienne ou satellite en partenariat.",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "moyenne"
+   },
+   "analysed_at": "2026-12-15T01:45:56+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:866104-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "866104-2026",
+   "notice_type": "cn-standard",
+   "title": "Zakup licencji, wdrożenie i uruchomienie e-usług wraz z zakupem szkoleń i sprzętu w ramach projektu „Cyfryzacja administracji publicznej w Gminie Janów”",
+   "buyer": "Miasto i Gmina Janów",
+   "buyer_country": "PL",
+   "published": "2026-12-14",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/866104-2026",
+   "cpv_label": "Logiciels et systèmes d'information",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "48000000",
+    "72263000",
+    "48613000",
+    "38221000",
+    "80533100",
+    "48820000",
+    "32420000",
+    "30213000",
+    "30232000",
+    "48730000",
+    "31154000",
+    "48190000",
+    "72265000"
+   ],
+   "deadline": "2026-12-30",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "1. Przedmiotem zamówienia jest zakup licencji, wdrożenie i uruchomienie e-usług wraz z zakupem szkoleń i sprzętu w ramach projektu „Cyfryzacja administracji publicznej w Gminie Janów”. 2. Zamawiający zgodnie z art. 91 ust. 1 ustawy Pzp dopuszcza składanie ofert częściowych z podziałem na 2 (dwie) części, jak poniżej: 2.1. część 1 zamówienia – „Cyfryzacja procesów back-office oraz wdrożenie e-usług publicznych”, 2.2. część 2 zamówienia – „Oświata – system do obsługi placówek oświatowych”.",
+   "status": "",
+   "first_seen": "2026-12-15T01:45:56+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Licences et e-services pour la numérisation de l'administration de Janów",
+    "summary": "Achat de licences, déploiement d'e-services, formations et matériel pour la commune de Janów, en deux lots.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-15T01:45:56+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:865954-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "865954-2026",
+   "notice_type": "cn-standard",
+   "title": "Wykonanie dokumentacji projektowej dla zadania pn.: „Zabezpieczenie przeciwpowodziowe m. Cieszyn – prace przygotowawcze”",
+   "buyer": "Państwowe Gospodarstwo Wodne Wody Polskie",
+   "buyer_country": "PL",
+   "published": "2026-12-14",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/865954-2026",
+   "cpv_label": "Services de conception technique pour la construction d'ouvrages de génie civil",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71322000",
+    "71352000",
+    "71354000",
+    "71355000",
+    "71351900",
+    "71313000",
+    "71320000",
+    "72242000",
+    "71242000",
+    "71248000"
+   ],
+   "deadline": "2026-12-30",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Przedmiotem zamówienia jest usługa polegająca na wykonaniu dokumentacji projektowej dla zadania pn.: „Zabezpieczenie przeciwpowodziowe m. Cieszyn – prace przygotowawcze” (dalej jako „Zadanie”) wraz z uzyskaniem wszystkich niezbędnych opinii/ uzgodnień/ pozwoleń/ decyzji oraz pełnieniem nadzoru autorskiego, umożliwiających wykonanie na jej podstawie robót budowlanych. Celem zamówienia jest stworzenie spójnego systemu ochrony przeciwpowodziowej, umożliwiającego bezpieczne i kontrolowane prowadzenie wód wezbraniowych oraz poprawa przeciwpowodziowa miasta Cieszyn. Projekt realizowany jest w…",
+   "status": "",
+   "first_seen": "2026-12-15T01:45:56+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Études de conception pour la protection contre les crues de Cieszyn",
+    "summary": "Documentation de projet, autorisations et suivi d'auteur pour des travaux de protection contre les inondations à Cieszyn.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-15T01:45:56+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:865913-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "865913-2026",
+   "notice_type": "cn-standard",
+   "title": "Dostawa baz danych EGIB, BDOT500 oraz GESUT i zasilenie tymi bazami systemu infrastruktury informacji przestrzennej wraz z Weryfikacją w ramach projektu pn.: „Cyfryzacja zasobów geodezyjnych”",
+   "buyer": "ZWIĄZEK POWIATÓW WOJEWÓDZTWA ŁÓDZKIEGO",
+   "buyer_country": "PL",
+   "published": "2026-12-14",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/865913-2026",
+   "cpv_label": "Services de bases de données",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "72320000",
+    "72310000",
+    "71354300",
+    "72322000",
+    "72314000",
+    "72312000"
+   ],
+   "deadline": "2027-01-18",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Dostawa baz danych Ewidencji Gruntów i Budynków (EGIB), Danych Obiektów Topograficznych (BDOT500) oraz Geodezyjnej Ewidencji Sieci Uzbrojenia Terenu (GESUT) i zasilenie tymi bazami systemu infrastruktury informacji przestrzennej wraz z Weryfikacją w ramach projektu pn.: „Cyfryzacja zasobów geodezyjnych” w podziale na 59 części, zamówienie finansowane jest z projektu projektu pn. „Cyfryzacja zasobów geodezyjnych” realizowanego przez Związek Powiatów Województwa Łódzkiego w ramach Programu Fundusze Europejskie dla Łódzkiego 2021-2027",
+   "status": "",
+   "first_seen": "2026-12-15T01:45:56+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "cartographie",
+    "title_fr": "Fourniture de bases de données EGIB, BDOT500 et GESUT pour la voïvodie de Łódź",
+    "summary": "Fourniture de bases de données cadastrales, topographiques et de réseaux, et alimentation d'un système d'information spatiale, en 59 lots, projet de numérisation.",
+    "why": "Base de données géographiques régionale ; accessible surtout en sous-traitance, essentiellement cadastral.",
+    "industries": [
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-15T01:45:56+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:865260-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "865260-2026",
+   "notice_type": "can-standard",
+   "title": "Mantenimiento y soporte de licencias de información geográfica con destino a la administración del Principado de Asturias",
+   "buyer": "Consejería de Presidencia, Reto Demográfico, Igualdad y Turismo del Principado de Asturias",
+   "buyer_country": "ES",
+   "published": "2026-12-14",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/865260-2026",
+   "cpv_label": "Logiciel de cartographie",
+   "countries": [
+    "ES"
+   ],
+   "cpv": [
+    "48326000"
+   ],
+   "deadline": "",
+   "value": 639443.9,
+   "currency": "EUR",
+   "winners": [
+    "ESRI ESPAÑA SOLUCIONES GEOESPACIALES SL"
+   ],
+   "description": "El objeto del presente contrato es la contratación de un acuerdo de licenciamiento Corporativo \"Enterprise Licence Agreement\" (ELA) para el suministro de la renovación del mantenimiento (derechos de actualización y soporte técnico standard) de productos ESRI de la Administración del Principado de Asturias, así como la prestación de servicios de soporte asociados a los productos instalados en la Administración del Principado de Asturias para garantizar la operatividad, evolución y futuras demandas del Sistema Información Geográfica (GIS).",
+   "status": "",
+   "first_seen": "2026-12-15T01:45:56+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Maintenance de licences SIG Esri pour les Asturies",
+    "summary": "Attribution à Esri España du renouvellement de maintenance et du support des licences Esri de l'administration des Asturies.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-15T01:45:56+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:865196-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "865196-2026",
+   "notice_type": "can-standard",
+   "title": "Nadzór Inwestorski Inżyniera Projektu nad realizacją Projektu pn.: „Poprawa bezpieczeństwa powodziowego poprzez modernizację obwałowań rzeki Wisły, Gostynki i Mlecznej na terenie powiatu bieruńsko-lędzińskiego oraz miasta Tychy”",
+   "buyer": "Państwowe Gospodarstwo Wodne Wody Polskie",
+   "buyer_country": "PL",
+   "published": "2026-12-14",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/865196-2026",
+   "cpv_label": "Supervision des travaux de construction",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71247000",
+    "71310000",
+    "71313450",
+    "71324000",
+    "71332000",
+    "71354000",
+    "71355000",
+    "71356100",
+    "71520000",
+    "71540000"
+   ],
+   "deadline": "",
+   "value": 5612852.74,
+   "currency": "PLN",
+   "winners": [
+    "EKOCENTRUM – Wrocławski Ośrodek Usług Ekologicznych Sp. z o.o."
+   ],
+   "description": "Przedmiot zamówienia obejmuje Nadzór Inwestorski Inżyniera Projektu nad realizacją Projektu pn. „Poprawa bezpieczeństwa powodziowego poprzez modernizację obwałowań rzeki Wisły, Gostynki i Mlecznej na terenie powiatu bieruńsko-lędzińskiego oraz miasta Tychy” w okresie prowadzenia robót budowlanych, dostaw i usług wraz z rozliczeniem rzeczowo-finansowym wykonanych robót, dostaw i usług, usługami geologiczno-geodezyjnymi i raportowaniem usług. Nadzór Inwestorski ma być prowadzony przy uwzględnieniu umowy(ów) z wykonawcą(ami) robót budowlanych, jego(ich) oferty cenowej oraz Dokumentacji…",
+   "status": "",
+   "first_seen": "2026-12-15T01:45:56+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Supervision de travaux de digues de la Vistule, Gostynka et Mlecznа",
+    "summary": "Attribution à EKOCENTRUM de la supervision des travaux de modernisation de digues contre les crues dans le powiat de Bieruń-Lędziny et à Tychy.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-15T01:45:56+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:864670-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "864670-2026",
+   "notice_type": "cn-standard",
+   "title": "Copernicus Land Monitoring Service - Operation of global bio-geophysical terrestrial variables",
+   "buyer": "European Commission, DG JRC - Joint Research Centre",
+   "buyer_country": "IT",
+   "published": "2026-12-14",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/864670-2026",
+   "cpv_label": "Services de fourniture de données",
+   "countries": [
+    "IT"
+   ],
+   "cpv": [
+    "72319000",
+    "71354100",
+    "72310000",
+    "72316000"
+   ],
+   "deadline": "2027-01-11",
+   "value": 7000000.0,
+   "currency": "EUR",
+   "winners": [],
+   "description": "Procurement under the Copernicus Programme Reg. (EU)2021/696 and the Delegation Agreement DEFIS-JRC on the implementation of the Copernicus Land Service Global component for the routine generation of Sentinel and EO (earth observation) based biophysical variables in the field of vegetation and soil.",
+   "status": "",
+   "first_seen": "2026-12-15T01:45:56+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "environnement_climat",
+    "title_fr": "Copernicus Land : variables biophysiques terrestres globales issues de Sentinel",
+    "summary": "Exploitation du volet global du service Copernicus Land pour produire en routine des variables biophysiques (végétation, sol) à partir de données Sentinel et d'observation de la Terre.",
+    "why": "Marché Copernicus au cœur de l'observation de la Terre ; Airbus peut se positionner en données ou en partenariat de traitement.",
+    "industries": [
+     "agriculture",
+     "foret_environnement"
+    ],
+    "fit": "moyenne"
+   },
+   "analysed_at": "2026-12-15T01:45:56+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:864587-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "864587-2026",
+   "notice_type": "cn-standard",
+   "title": "Uzavření rámcové dohody na poskytování služeb v souvislosti s pořízením leteckých měřických snímků ČR v letech 2027 a 2028",
+   "buyer": "ČR – Český úřad zeměměřický a katastrální",
+   "buyer_country": "CZ",
+   "published": "2026-12-14",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/864587-2026",
+   "cpv_label": "Services de cartographie aérienne",
+   "countries": [
+    "CZ"
+   ],
+   "cpv": [
+    "71354200"
+   ],
+   "deadline": "2027-01-12",
+   "value": 19834000.0,
+   "currency": "CZK",
+   "winners": [],
+   "description": "Předmětem veřejné zakázky je uzavření rámcové dohody na poskytování služeb při pořízení digitálních barevných leteckých měřických snímků a digitálních leteckých měřických snímků v blízkém infračerveném pásmu pro celé území České republiky v letech 2027 a 2028.",
+   "status": "",
+   "first_seen": "2026-12-15T01:45:56+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "aerien_lidar",
+    "title_fr": "Accord-cadre de prises de vues aériennes de mesure couvrant la Tchéquie, 2027-2028",
+    "summary": "Accord-cadre pour acquérir des images aériennes numériques couleur et proche infrarouge sur tout le territoire tchèque en 2027 et 2028.",
+    "why": "Signal de marché pour l'imagerie nationale ; prises de vues aériennes, hors offre satellite directe d'Airbus.",
+    "industries": [
+     "foncier",
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-15T01:45:56+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07d1e7:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "118222-2026",
+   "notice_type": "",
+   "title": "CEFAS26-113 Collaboration Agreement for trialling and use of a micro-AUV on Cefas vessel surveys",
+   "buyer": "Centre for Environment, Fisheries and Aquaculture Science",
+   "buyer_country": "GB",
+   "published": "2026-12-14",
+   "url": "",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "73110000"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [
+    "University of Southampton"
+   ],
+   "description": "Acquisition of key marine environmental and ecological data is constrained by the cost and limited spatial/temporal coverage of traditional towed seabed imaging equipment deployed from large research vessels. Recent advances in low cost, small form-factor Autonomous Underwater Vehicles (AUVs) and their sensor payloads (imaging, bathymetric, geophysical, oceanographic and eDNA) have opened the door to their incorporation into \"business as usual\" operations, integrated with Cefas' core biodiversity and fisheries monitoring programmes. The Defra R&D funded \"Large Collaborative Project 006\" case…",
+   "status": "",
+   "first_seen": "2026-12-15T01:45:56+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Collaboration pour tester un micro-AUV lors des campagnes marines du Cefas",
+    "summary": "Attribution à l'Université de Southampton d'un accord pour tester et utiliser un micro-véhicule sous-marin autonome dans les campagnes du Cefas.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-15T01:45:56+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07d19f:open",
+   "source": "fts",
+   "kind": "open",
+   "notice": "118104-2026",
+   "notice_type": "",
+   "title": "Provision of Naval Architecture Services for Shetland Islands Council",
+   "buyer": "Shetland Islands Council",
+   "buyer_country": "GB",
+   "published": "2026-12-14",
+   "url": "",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "98360000",
+    "50200000",
+    "50240000",
+    "51145000",
+    "71354500",
+    "98362100",
+    "71320000",
+    "71220000",
+    "71300000",
+    "71356000"
+   ],
+   "deadline": "2027-01-25",
+   "value": 1000000.0,
+   "currency": "GBP",
+   "winners": [],
+   "description": "Shetland Islands Council invites tenders from suitably qualified and experienced organisations for appointment to a multi-supplier Framework Agreement for the provision of naval architecture and vessel construction support services. The Framework Agreement is intended to provide the Council with access to specialist marine consultancy services to support a range of maritime projects, including vessel design, regulatory compliance, feasibility studies, vessel procurement, refits, modifications and associated technical advisory services.",
+   "status": "",
+   "first_seen": "2026-12-15T01:45:56+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Services d'architecture navale pour le Shetland Islands Council",
+    "summary": "Accord-cadre multi-fournisseurs de conseil maritime : conception, conformité, faisabilité, achat et refonte de navires.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-15T01:45:56+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07ca10:planned",
+   "source": "fts",
+   "kind": "planned",
+   "notice": "117890-2026",
+   "notice_type": "UK2",
+   "title": "UKSAC26_0004 NSpOC MSH UK2 Notice",
+   "buyer": "Department for Business, Innovation, Science & Trade",
+   "buyer_country": "GB",
+   "published": "2026-12-14",
+   "url": "https://www.find-tender.service.gov.uk/Notice/117890-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "72212100"
+   ],
+   "deadline": "",
+   "value": 2284300.0,
+   "currency": "GBP",
+   "winners": [],
+   "description": "**UPDATE 14th DECEMBER 2026: This requirement will NOT be procured via the Technology Services Framework. Owing to a change in the requirement, it will now be procured via RM6235: Space-Enabled and Geospatial Services Dynamic Purchasing System**\nSpace Commercial will shortly be opening a planned competition for software development and maintenance support for the National Space Operations Centre's (NSpOC) Monitor Space Hazards service: https://www.monitor-space-hazards.service.gov.uk/\nNSpOC requires a provider to take on, operate, support and continuously improve the live Monitor Space…",
+   "status": "",
+   "first_seen": "2026-12-04T15:42:58+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "spatial",
+    "title_fr": "Soutien logiciel pour la surveillance des risques spatiaux (NSpOC, Royaume-Uni)",
+    "summary": "Développement et maintenance de la plateforme Monitor Space Hazards du centre national des opérations spatiales britannique pour les conjonctions, rentrées et objets licenciés, à partir d'avril 2027.",
+    "why": "Service de surveillance spatiale (SSA), domaine où Airbus Defence and Space dispose de capacités et pourrait candidater.",
+    "industries": [
+     "defense",
+     "securite"
+    ],
+    "fit": "moyenne"
+   },
+   "analysed_at": "2026-12-04T15:42:58+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07c2c5:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "118243-2026",
+   "notice_type": "UK6",
+   "title": "Kratos Celesguard System ePFD Upgrade",
+   "buyer": "Ofcom",
+   "buyer_country": "GB",
+   "published": "2026-12-14",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118243-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "32000000"
+   ],
+   "deadline": "",
+   "value": 602698.0,
+   "currency": "GBP",
+   "winners": [
+    "KRATOS COMMUNICATIONS SAS"
+   ],
+   "description": "Adding capability to the Kratos equipment Ofcom already has as part of their estate.  The hardware and software will add to our capabilities to enable Ofcom to carry out key measurements for ePFD.\nIt is important that Ofcom, as a Spectrum Regulator, can independently measure ePFD. ePFD is one of the principal regulatory mechanisms used to protect GSO satellite networks from interference caused by NGSO constellations to ensure compliance with Article 22 of the Radio Regulations.",
+   "status": "",
+   "first_seen": "2026-11-24T18:06:29+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "spatial",
+    "title_fr": "Mise à niveau du système Kratos Celesguard pour mesure ePFD",
+    "summary": "Ajout de capacités matérielles et logicielles au système Kratos existant d'Ofcom pour mesurer la densité de flux de puissance équivalente (ePFD) et protéger les réseaux satellitaires GSO.",
+    "why": "",
+    "industries": [
+     "defense"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-11-27T17:33:27+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-078603:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "118173-2026",
+   "notice_type": "",
+   "title": "ITT - Archaeological Services in Relation to Marine Protection 2027-2029 - UID 365",
+   "buyer": "Historic England",
+   "buyer_country": "GB",
+   "published": "2026-12-14",
+   "url": "",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "71351914",
+    "71354500",
+    "73110000",
+    "73112000"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [
+    "MSDS Marine"
+   ],
+   "description": "The UK is a signatory to the European Convention on the Protection of the Archaeological Heritage (revised) 1992. The aim of the Convention is to protect the archaeological heritage as a source of the European collective memory and as an instrument for historical and scientific study, whether on land or underwater.\nIn order to meet this commitment and to provide for the conservation and enhancement of significant marine heritage assets, Historic England is seeking to procure, within a single contract, assessment functions to support marine protection and management for the two-year period…",
+   "status": "",
+   "first_seen": "2026-11-30T19:47:24+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Services archéologiques pour la protection du milieu marin 2027-2029",
+    "summary": "Historic England attribue un contrat de deux ans d'évaluation archéologique pour soutenir la protection et la gestion du patrimoine marin, à MSDS Marine.",
+    "why": "",
+    "industries": [
+     "maritime"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-11-30T19:47:24+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-0678d6:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "117933-2026",
+   "notice_type": "",
+   "title": "Soil Surveys",
+   "buyer": "Forestry and Land Scotland",
+   "buyer_country": "GB",
+   "published": "2026-12-14",
+   "url": "",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "77300000",
+    "71355000",
+    "77000000",
+    "77200000",
+    "79311000",
+    "79311200",
+    "90700000"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [
+    "Andy Kennedy",
+    "James Hutton Ltd"
+   ],
+   "description": "Forestry and Land Scotland (the Authority) have an ongoing requirement to place a Framework Agreement with external Contractors for the provision of soil surveys across all of Scotland.\nThe successful tenderer(s) will be required to:\n* Undertake standard surveys, including:\n- Carry out site/soil/peat depth surveys of afforested, clear felled, open hill and ex-agricultural land (please note that a very large proportion will be either afforested or clear-fell).\n* Undertake non-standard surveys, including but not limited to:\n- Bespoke type of soil survey e.g. peat depth probing;  or\n…",
+   "status": "",
+   "first_seen": "2026-12-15T01:45:56+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Relevés de sols sur le terrain pour Forestry and Land Scotland",
+    "summary": "Attribution à Andy Kennedy et James Hutton Ltd d'un accord-cadre de relevés de sols et de profondeur de tourbe sur le terrain en Écosse.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-15T01:45:56+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
   {
    "id": "ted:864226-2026",
    "source": "ted",
@@ -4256,46 +5121,6 @@
    "analysis_model": "claude_cli:sonnet"
   },
   {
-   "id": "fts:ocds-h6vhtk-07ca10:planned",
-   "source": "fts",
-   "kind": "planned",
-   "notice": "114591-2026",
-   "notice_type": "UK2",
-   "title": "UKSAC26_0004 NSpOC MSH UK2 Notice",
-   "buyer": "Department for Business, Innovation, Science & Trade",
-   "buyer_country": "GB",
-   "published": "2026-12-03",
-   "url": "https://www.find-tender.service.gov.uk/Notice/114591-2026",
-   "cpv_label": "",
-   "countries": [
-    "GB"
-   ],
-   "cpv": [
-    "72212100"
-   ],
-   "deadline": "",
-   "value": 2284300.0,
-   "currency": "GBP",
-   "winners": [],
-   "description": "Space Commercial will shortly be opening a planned competition for software development and maintenance support for the National Space Operations Centre's (NSpOC) Monitor Space Hazards service: https://www.monitor-space-hazards.service.gov.uk/\nNSpOC requires a provider to take on, operate, support and continuously improve the live Monitor Space Hazards platfrom from 1st April 2027. The provider shall sustain existing services without avoidable disruption, complete an orderly transition from the incumbent and deliver prioritised capability across conjunction, re-entry, UK licensed object…",
-   "status": "",
-   "first_seen": "2026-12-04T15:42:58+01:00",
-   "analysis": {
-    "relevant": true,
-    "segment": "spatial",
-    "title_fr": "Soutien logiciel pour la surveillance des risques spatiaux (NSpOC, Royaume-Uni)",
-    "summary": "Développement et maintenance de la plateforme Monitor Space Hazards du centre national des opérations spatiales britannique pour les conjonctions, rentrées et objets licenciés, à partir d'avril 2027.",
-    "why": "Service de surveillance spatiale (SSA), domaine où Airbus Defence and Space dispose de capacités et pourrait candidater.",
-    "industries": [
-     "defense",
-     "securite"
-    ],
-    "fit": "moyenne"
-   },
-   "analysed_at": "2026-12-04T15:42:58+01:00",
-   "analysis_model": "claude_cli:sonnet"
-  },
-  {
    "id": "fts:ocds-h6vhtk-07966a:open",
    "source": "fts",
    "kind": "open",
@@ -6186,50 +7011,6 @@
    "analysis_model": "claude_cli:sonnet"
   },
   {
-   "id": "fts:ocds-h6vhtk-078603:award",
-   "source": "fts",
-   "kind": "award",
-   "notice": "113207-2026",
-   "notice_type": "UK6",
-   "title": "ITT - Archaeological Services in Relation to Marine Protection 2027-2029 - UID 365",
-   "buyer": "Historic England",
-   "buyer_country": "GB",
-   "published": "2026-11-30",
-   "url": "https://www.find-tender.service.gov.uk/Notice/113207-2026",
-   "cpv_label": "",
-   "countries": [
-    "GB"
-   ],
-   "cpv": [
-    "71351914",
-    "71354500",
-    "73110000",
-    "73112000"
-   ],
-   "deadline": "",
-   "value": 312000.0,
-   "currency": "GBP",
-   "winners": [
-    "MSDS Marine"
-   ],
-   "description": "The UK is a signatory to the European Convention on the Protection of the Archaeological Heritage (revised) 1992. The aim of the Convention is to protect the archaeological heritage as a source of the European collective memory and as an instrument for historical and scientific study, whether on land or underwater.\nIn order to meet this commitment and to provide for the conservation and enhancement of significant marine heritage assets, Historic England is seeking to procure, within a single contract, assessment functions to support marine protection and management for the two-year period…",
-   "status": "",
-   "first_seen": "2026-11-30T19:47:24+01:00",
-   "analysis": {
-    "relevant": false,
-    "segment": "environnement_climat",
-    "title_fr": "Services archéologiques pour la protection du milieu marin 2027-2029",
-    "summary": "Historic England attribue un contrat de deux ans d'évaluation archéologique pour soutenir la protection et la gestion du patrimoine marin, à MSDS Marine.",
-    "why": "",
-    "industries": [
-     "maritime"
-    ],
-    "fit": "faible"
-   },
-   "analysed_at": "2026-11-30T19:47:24+01:00",
-   "analysis_model": "claude_cli:sonnet"
-  },
-  {
    "id": "ted:828092-2026",
    "source": "ted",
    "kind": "award",
@@ -7931,47 +8712,6 @@
      "agriculture"
     ],
     "fit": "moyenne"
-   },
-   "analysed_at": "2026-11-27T17:33:27+01:00",
-   "analysis_model": "claude_cli:sonnet"
-  },
-  {
-   "id": "fts:ocds-h6vhtk-07c2c5:award",
-   "source": "fts",
-   "kind": "award",
-   "notice": "111300-2026",
-   "notice_type": "UK5",
-   "title": "Kratos Celesguard System ePFD Upgrade",
-   "buyer": "Ofcom",
-   "buyer_country": "GB",
-   "published": "2026-11-24",
-   "url": "https://www.find-tender.service.gov.uk/Notice/111300-2026",
-   "cpv_label": "",
-   "countries": [
-    "GB"
-   ],
-   "cpv": [
-    "32000000"
-   ],
-   "deadline": "",
-   "value": 602698.0,
-   "currency": "GBP",
-   "winners": [
-    "KRATOS COMMUNICATIONS SAS"
-   ],
-   "description": "Adding capability to the Kratos equipment Ofcom already has as part of their estate.  The hardware and software will add to our capabilities to enable Ofcom to carry out key measurements for ePFD.\nIt is important that Ofcom, as a Spectrum Regulator, can independently measure ePFD. ePFD is one of the principal regulatory mechanisms used to protect GSO satellite networks from interference caused by NGSO constellations to ensure compliance with Article 22 of the Radio Regulations.",
-   "status": "",
-   "first_seen": "2026-11-24T18:06:29+01:00",
-   "analysis": {
-    "relevant": false,
-    "segment": "spatial",
-    "title_fr": "Mise à niveau du système Kratos Celesguard pour mesure ePFD",
-    "summary": "Ajout de capacités matérielles et logicielles au système Kratos existant d'Ofcom pour mesurer la densité de flux de puissance équivalente (ePFD) et protéger les réseaux satellitaires GSO.",
-    "why": "",
-    "industries": [
-     "defense"
-    ],
-    "fit": "faible"
    },
    "analysed_at": "2026-11-27T17:33:27+01:00",
    "analysis_model": "claude_cli:sonnet"
