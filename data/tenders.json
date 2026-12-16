@@ -1,39 +1,39 @@
 {
  "fx": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "rates": {
-   "USD": 1.0733,
-   "JPY": 173.92,
-   "CZK": 24.494,
+   "USD": 1.0704,
+   "JPY": 173.42,
+   "CZK": 24.519,
    "DKK": 7.4758,
-   "GBP": 0.83685,
-   "HUF": 368.45,
-   "PLN": 4.4655,
-   "RON": 5.3463,
-   "SEK": 11.3465,
-   "CHF": 0.9321,
+   "GBP": 0.83885,
+   "HUF": 367.48,
+   "PLN": 4.4683,
+   "RON": 5.3471,
+   "SEK": 11.3685,
+   "CHF": 0.9326,
    "ISK": 136.6,
-   "NOK": 10.845,
-   "TRY": 55.0071,
-   "AUD": 1.6661,
-   "BRL": 6.2064,
-   "CAD": 1.549,
-   "CNY": 7.1896,
-   "HKD": 8.408,
-   "IDR": 19765.89,
-   "ILS": 3.6025,
-   "INR": 98.7385,
-   "KRW": 1439.89,
-   "MXN": 21.2325,
-   "MYR": 4.4864,
-   "NZD": 2.0054,
-   "PHP": 68.759,
-   "SGD": 1.3963,
-   "THB": 36.46,
-   "ZAR": 18.8728
+   "NOK": 10.8365,
+   "TRY": 54.8929,
+   "AUD": 1.6723,
+   "BRL": 6.1585,
+   "CAD": 1.5461,
+   "CNY": 7.1843,
+   "HKD": 8.3858,
+   "IDR": 19708.26,
+   "ILS": 3.6166,
+   "INR": 98.5785,
+   "KRW": 1446.65,
+   "MXN": 21.263,
+   "MYR": 4.4753,
+   "NZD": 2.0058,
+   "PHP": 68.544,
+   "SGD": 1.3944,
+   "THB": 36.383,
+   "ZAR": 18.9176
   }
  },
- "updated_at": "2026-12-16T03:06:03+01:00",
+ "updated_at": "2026-12-16T17:53:44+01:00",
  "sources": [
   {
    "name": "TED",
@@ -49,13 +49,13 @@
    "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
    "ok": true,
    "error": "",
-   "fetched": 1026,
-   "kept": 13,
+   "fetched": 1096,
+   "kept": 8,
    "via": "tender"
   }
  ],
  "last_run": {
-  "new": 15,
+  "new": 1,
   "sources": [
    {
     "name": "TED",
@@ -71,20 +71,20 @@
     "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
     "ok": true,
     "error": "",
-    "fetched": 1026,
-    "kept": 13,
+    "fetched": 1096,
+    "kept": 8,
     "via": "tender"
    }
   ],
   "analysis": {
-   "analysed": 15,
-   "relevant": 5,
+   "analysed": 1,
+   "relevant": 0,
    "error": "",
-   "cost_usd": 0.0635
+   "cost_usd": 0.0147
   },
   "pruned": 0
  },
- "fts_synced_until": "2026-12-16T02:00:00",
+ "fts_synced_until": "2026-12-16T16:00:00",
  "tenders": [
   {
    "id": "ted:874289-2026",
@@ -548,6 +548,43 @@
     "fit": "faible"
    },
    "analysed_at": "2026-12-16T03:06:03+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07d3f0:planned",
+   "source": "fts",
+   "kind": "planned",
+   "notice": "119127-2026",
+   "notice_type": "UK2",
+   "title": "Delivery of Early Years Funded Childcare provision within School Environments",
+   "buyer": "Caerphilly County Borough Council",
+   "buyer_country": "GB",
+   "published": "2026-12-16",
+   "url": "https://www.find-tender.service.gov.uk/Notice/119127-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "80100000"
+   ],
+   "deadline": "",
+   "value": 60000.0,
+   "currency": "GBP",
+   "winners": [],
+   "description": "Delivery of Early Years Funded Childcare provision within School Environments.\nThe potential childcare provisions are at :\n            Penllwyn Primary School\n            Hengoed CCBC demountable childcare setting (Welsh language/ bilingual provision)    \nHowever this notice to is to advise the market of potential future Early Years Funded Childcare provision with School Environments   \nThe provision will be delivered by childcare providers registered with Care Inspectorate Wales (CIW).\nThe opportunity is open to:\n•\tExisting childcare providers wishing to develop new satellite…",
+   "status": "",
+   "first_seen": "2026-12-16T17:53:44+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Garde d'enfants financée pour la petite enfance au sein d'écoles",
+    "summary": "Préinformation pour des services de garde d'enfants financés (petite enfance) dans des écoles, dont Penllwyn Primary School et Hengoed, assurés par des prestataires agréés CIW.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-16T17:53:44+01:00",
    "analysis_model": "claude_cli:sonnet"
   },
   {
