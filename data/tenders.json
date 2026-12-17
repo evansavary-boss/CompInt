@@ -33,15 +33,15 @@
    "ZAR": 18.9176
   }
  },
- "updated_at": "2026-12-16T17:53:44+01:00",
+ "updated_at": "2026-12-17T13:34:28+01:00",
  "sources": [
   {
    "name": "TED",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "ok": true,
    "error": "",
-   "fetched": 22,
-   "kept": 22,
+   "fetched": 42,
+   "kept": 39,
    "via": "tender"
   },
   {
@@ -49,21 +49,21 @@
    "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
    "ok": true,
    "error": "",
-   "fetched": 1096,
-   "kept": 8,
+   "fetched": 1118,
+   "kept": 7,
    "via": "tender"
   }
  ],
  "last_run": {
-  "new": 1,
+  "new": 18,
   "sources": [
    {
     "name": "TED",
     "url": "https://api.ted.europa.eu/v3/notices/search",
     "ok": true,
     "error": "",
-    "fetched": 22,
-    "kept": 22,
+    "fetched": 42,
+    "kept": 39,
     "via": "tender"
    },
    {
@@ -71,21 +71,927 @@
     "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
     "ok": true,
     "error": "",
-    "fetched": 1096,
-    "kept": 8,
+    "fetched": 1118,
+    "kept": 7,
     "via": "tender"
    }
   ],
   "analysis": {
-   "analysed": 1,
-   "relevant": 0,
+   "analysed": 18,
+   "relevant": 4,
    "error": "",
-   "cost_usd": 0.0147
+   "cost_usd": 0.0721
   },
   "pruned": 0
  },
- "fts_synced_until": "2026-12-16T16:00:00",
+ "fts_synced_until": "2026-12-17T12:00:00",
  "tenders": [
+  {
+   "id": "ted:879567-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "879567-2026",
+   "notice_type": "cn-standard",
+   "title": "MISSION D'ETUDES DE CARACTERISATION DE LA RESSOURCE GEOTHERMIQUE SUR NAPPE SUR LE TERRITOIRE DE LA HAUTE-SAVOIE",
+   "buyer": "Syndicat des énergies et de l'aménagement numérique de la Haute-Savoie (SYANE)",
+   "buyer_country": "FR",
+   "published": "2026-12-17",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/879567-2026",
+   "cpv_label": "Études techniques",
+   "countries": [
+    "FR"
+   ],
+   "cpv": [
+    "71335000",
+    "48326000"
+   ],
+   "deadline": "2027-01-15",
+   "value": 216666.0,
+   "currency": "EUR",
+   "winners": [],
+   "description": "Groupement de commandes constitué du SYANE, de la Communauté de Communes de la Vallée de Chamonix Mont-Blanc (CCVCMB) et d'Auvergne Rhône-Alpes Energie Environnement (AURA-EE). Marché simple constitué de 5 phases (4 phases fermes et 1 phase optionnelle)",
+   "status": "",
+   "first_seen": "2026-12-17T13:34:28+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Étude de caractérisation de la ressource géothermique sur nappe en Haute-Savoie",
+    "summary": "Étude en cinq phases (quatre fermes, une optionnelle) sur le potentiel géothermique sur nappe en Haute-Savoie, par un groupement de commandes.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-17T13:34:28+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:878828-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "878828-2026",
+   "notice_type": "cn-standard",
+   "title": "Achiziție de Servicii de înregistrare sistematică în Sistemul Integrat de Cadastru și Carte Funciară a imobilelor din cadrul UAT Crevedia.",
+   "buyer": "COMUNA CREVEDIA",
+   "buyer_country": "RO",
+   "published": "2026-12-17",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/878828-2026",
+   "cpv_label": "Services cadastraux",
+   "countries": [
+    "RO"
+   ],
+   "cpv": [
+    "71354300",
+    "38221000",
+    "48000000"
+   ],
+   "deadline": "2026-12-30",
+   "value": 9150000.0,
+   "currency": "RON",
+   "winners": [],
+   "description": "Achiziție de Servicii de înregistrare sistematică în Sistemul Integrat de Cadastru și Carte Funciară a imobilelor din cadrul UAT Crevedia, în conformitate cu Caietul de sarcini. Etapele principale de prestare a serviciilor de înregistrare sistematică constau în: organizarea lucrărilor sistematice de cadastru, recunoașterea terenului, identificarea limitelor imobilelor, stabilirea limitelor imobilelor situate în extravilan, pregătirea fișei de date a imobilului, identificarea deținătorilor și colectarea actelor, întocmirea documentelor tehnice ale cadastrului, publicarea documentelor tehnice…",
+   "status": "",
+   "first_seen": "2026-12-17T13:34:28+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Enregistrement cadastral systématique de la commune de Crevedia",
+    "summary": "Services d'enregistrement systématique des immeubles au cadastre et au livre foncier pour la commune de Crevedia, en Roumanie.",
+    "why": "",
+    "industries": [
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-17T13:34:28+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:878647-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "878647-2026",
+   "notice_type": "cn-standard",
+   "title": "262125/VRA/DCAMG-AO-Marché de relevés topographiques, levés bâtimentaires et levés spéciaux",
+   "buyer": "Valence Romans Agglo",
+   "buyer_country": "FR",
+   "published": "2026-12-17",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/878647-2026",
+   "cpv_label": "Services topographiques",
+   "countries": [
+    "FR"
+   ],
+   "cpv": [
+    "71351810",
+    "71353000",
+    "71354300",
+    "71355200",
+    "71251000"
+   ],
+   "deadline": "2027-01-26",
+   "value": 440000.0,
+   "currency": "EUR",
+   "winners": [],
+   "description": "La présente consultation a pour objet les prestations topographiques de toutes natures ainsi que de levés bâtimentaires et levés spéciaux à réaliser au fur et à mesure des besoins des services de la Ville de Valence, Valence Romans Agglo et la Communauté de Communes du Val de Drôme (CCVD)",
+   "status": "",
+   "first_seen": "2026-12-17T13:34:28+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Relevés topographiques et levés de bâtiments pour Valence Romans Agglo",
+    "summary": "Prestations topographiques, levés de bâtiments et levés spéciaux, à la demande, pour Valence, Valence Romans Agglo et la CC du Val de Drôme.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-17T13:34:28+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:878466-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "878466-2026",
+   "notice_type": "cn-standard",
+   "title": "Echipamente pentru Laboratorul cadastru/topografie – corp H privind realizarea obiectivului de investiții denumit „Îmbunătățirea infrastructurii educaționale din cadrul corpului D si a corpului H a Universității 1 Decembrie 1918 din Alba Iulia” cod SMIS 326633 - Echipamente Cadastru /Topografie si active necorporale – soft-uri cadastru/topografie cod SMIS 326633",
+   "buyer": "Universitatea 1 Decembrie 1918 Alba Iulia",
+   "buyer_country": "RO",
+   "published": "2026-12-17",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/878466-2026",
+   "cpv_label": "Instruments de géodésie",
+   "countries": [
+    "RO"
+   ],
+   "cpv": [
+    "38296000",
+    "39300000",
+    "48326000",
+    "48000000",
+    "48318000",
+    "48320000"
+   ],
+   "deadline": "2026-12-21",
+   "value": 1792246.55,
+   "currency": "RON",
+   "winners": [],
+   "description": "Achiziția echipamentelor este necesara pentru buna desfasurare a activitatilor din laboratorul de cadastru topografie - corp H . Descrierea echipamentelor se regaseste in caietul de sarcini",
+   "status": "",
+   "first_seen": "2026-12-17T13:34:28+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Équipements et logiciels de cadastre et topographie pour un laboratoire universitaire",
+    "summary": "Achat d'équipements et de logiciels de cadastre et de topographie pour le laboratoire de l'université d'Alba Iulia.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-17T13:34:28+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:877893-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "877893-2026",
+   "notice_type": "cn-standard",
+   "title": "Budowa tzw. małej obwodnicy Trzebnicy w ciągu drogi krajowej nr 15 wraz z rozbudową i przebudową drogi krajowej nr 15 na odcinku Trzebnica – Skoroszów",
+   "buyer": "Generalna Dyrekcja Dróg Krajowych i Autostrad",
+   "buyer_country": "PL",
+   "published": "2026-12-17",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/877893-2026",
+   "cpv_label": "Travaux de construction, de fondation et de revêtement d'autoroutes, de routes",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "45233000",
+    "45100000",
+    "45110000",
+    "45112000",
+    "45200000",
+    "45220000",
+    "45221000",
+    "45230000",
+    "45231000",
+    "45232000",
+    "45340000",
+    "71310000",
+    "71313000",
+    "71320000",
+    "71350000",
+    "71351910",
+    "71352000",
+    "71354000",
+    "71510000",
+    "77310000",
+    "90510000"
+   ],
+   "deadline": "2027-02-02",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Przedmiotem zamówienia jest zaprojektowanie, wybudowanie, rozbudowa i przebudowa drogi krajowej nr 15 obejmującej dwa odcinki: Odcinek 1 rozbudowa i przebudowa drogi krajowej nr 15 na odcinku Trzebnica – Skoroszów od km 4+166 do km 13+650 oraz Odcinek 2 zaprojektowanie i wybudowanie tzw. małej obwodnicy Trzebnicy w ciągu drogi krajowej nr 15. Powyższy odcinek stanowi fragment połączenia drogowego na relacji Milicz – Trzebnica zlokalizowany jest na terenie województwa dolnośląskiego, w powiecie trzebnickim, na terenie gminy Trzebnica. Należy wykonać wszystkie niezbędne opracowania projektowe…",
+   "status": "",
+   "first_seen": "2026-12-17T13:34:28+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Conception et construction de la route nationale 15 et de la petite rocade de Trzebnica",
+    "summary": "Conception-construction de l'élargissement de la route nationale 15 entre Trzebnica et Skoroszów et d'une petite rocade à Trzebnica.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-17T13:34:28+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:877892-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "877892-2026",
+   "notice_type": "cn-standard",
+   "title": "Dostawa i wdrożenie zaawansowanej platformy do kompleksowego zarządzania siecią wodociągową w Łowiczu",
+   "buyer": "ZAKŁAD USŁUG KOMUNALNYCH W ŁOWICZU",
+   "buyer_country": "PL",
+   "published": "2026-12-17",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/877892-2026",
+   "cpv_label": "Logiciels et systèmes d'information",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "48000000",
+    "72263000",
+    "72227000",
+    "38221000"
+   ],
+   "deadline": "2026-12-29",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Przedmiotem zamówienia jest dostawa i wdrożenie zintegrowanej Platformy do monitorowania, analizy i zarządzania siecią wodociągową miasta Łowicz, która zapewni bardziej wydajne gospodarowanie wodą, ograniczenie strat wody oraz usprawnienie eksploatacji, planowania rozwoju i obsługi odbiorców. zgodnie z wymaganiami opisanymi w Opisie Przedmiotu Zamówienia",
+   "status": "",
+   "first_seen": "2026-12-17T13:34:28+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Plateforme de gestion du réseau d'eau potable de Łowicz",
+    "summary": "Fourniture et déploiement d'une plateforme logicielle de suivi, d'analyse et de gestion du réseau d'eau de la ville de Łowicz.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-17T13:34:28+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:877593-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "877593-2026",
+   "notice_type": "can-standard",
+   "title": "Servicii de cadastru pentru terenurile aferente perdelelor forestiere de protecție a DN 2C, județul Buzău",
+   "buyer": "REGIA NATIONALA A PADURILOR - ROMSILVA RA",
+   "buyer_country": "RO",
+   "published": "2026-12-17",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/877593-2026",
+   "cpv_label": "Services cadastraux",
+   "countries": [
+    "RO"
+   ],
+   "cpv": [
+    "71354300"
+   ],
+   "deadline": "",
+   "value": 388999.61,
+   "currency": "RON",
+   "winners": [
+    "PROMETER M&G SRL"
+   ],
+   "description": "Achiziția se finalizează prin încheierea unui contract de prestari de servicii; Obiectul contractului îl constituie prestarea serviciilor de cadastru necesare pentru identificarea, măsurarea, delimitarea, dezmembrarea (după caz), comasarea și înscrierea în Cartea Funciară a terenurile aferente perdelelor forestiere de protecție a DN 2C, județul Buzău, conform tronsoanelor enumerate, în vederea exproprierii pentru cauză de utilitate publică și intabulării dreptului de proprietate al statului român și a dreptului de administrare al RNP – Romsilva; Valoarea contractului de servicii, la care se…",
+   "status": "",
+   "first_seen": "2026-12-17T13:34:28+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Services cadastraux pour les rideaux forestiers de la DN 2C, comté de Buzău",
+    "summary": "Identification, mesure et inscription au livre foncier des terrains des rideaux forestiers de protection de la DN 2C, en vue d'expropriation. Attribué à Prometer M&G.",
+    "why": "",
+    "industries": [
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-17T13:34:28+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:877351-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "877351-2026",
+   "notice_type": "cn-standard",
+   "title": "CT2378/2026 - Services Tender for the Mapping Activity of Equipment Located in Various Areas at Mater Dei Hospital (MDH) and Sir Anthony Mamo Oncology Centre (SAMOC) for CPSU",
+   "buyer": "Department of Contracts",
+   "buyer_country": "MT",
+   "published": "2026-12-17",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/877351-2026",
+   "cpv_label": "Services de développement de logiciels de cartographie",
+   "countries": [
+    "MT"
+   ],
+   "cpv": [
+    "72212326",
+    "44000000",
+    "45000000",
+    "71354100"
+   ],
+   "deadline": "2027-01-26",
+   "value": 536800.0,
+   "currency": "EUR",
+   "winners": [],
+   "description": "CT2378/2026 - Services Tender for the Mapping Activity of Equipment Located in Various Areas at Mater Dei Hospital and Sir Anthony Mamo Oncology Centre for CPSU",
+   "status": "",
+   "first_seen": "2026-12-17T13:34:28+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Inventaire des équipements de l'hôpital Mater Dei et du centre d'oncologie SAMOC",
+    "summary": "Recensement et cartographie des équipements situés dans divers locaux de l'hôpital Mater Dei et du centre d'oncologie, à Malte.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-17T13:34:28+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:877051-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "877051-2026",
+   "notice_type": "can-standard",
+   "title": "Réalisation de prestations de géomètre expert liées à l'établissement des documents parcellaires nécessaires aux acquisitions foncières",
+   "buyer": "Conseil départemental Loire Atlantique",
+   "buyer_country": "FR",
+   "published": "2026-12-17",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/877051-2026",
+   "cpv_label": "Services d'arpentage",
+   "countries": [
+    "FR"
+   ],
+   "cpv": [
+    "71355000",
+    "71351810",
+    "71354300",
+    "71355200"
+   ],
+   "deadline": "",
+   "value": 300000.0,
+   "currency": "EUR",
+   "winners": [
+    "GEOFIT"
+   ],
+   "description": "L'accord-cadre sera exécuté par l'émission de bons de commande. Les prestations sont réglées par des prix unitaires",
+   "status": "",
+   "first_seen": "2026-12-17T13:34:28+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Prestations de géomètre-expert pour documents parcellaires d'acquisitions foncières",
+    "summary": "Accord-cadre à bons de commande pour des documents parcellaires liés aux acquisitions foncières du département de Loire-Atlantique. Attribué à Geofit.",
+    "why": "",
+    "industries": [
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-17T13:34:28+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:877014-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "877014-2026",
+   "notice_type": "can-standard",
+   "title": "Prestations de services pour la reconnaissance et le géoréférencement en \"classe A\" des réseaux d'assainissement des eaux usées et des eaux pluviales",
+   "buyer": "SYND INTERCOM DU BASSIN D ARCACHON",
+   "buyer_country": "FR",
+   "published": "2026-12-17",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/877014-2026",
+   "cpv_label": "Services topographiques",
+   "countries": [
+    "FR"
+   ],
+   "cpv": [
+    "71351810",
+    "71354100",
+    "71355000"
+   ],
+   "deadline": "",
+   "value": 550000.0,
+   "currency": "EUR",
+   "winners": [
+    "GEOSAT"
+   ],
+   "description": "Prestations de services pour la reconnaissance et le géoréférencement en \"classe A\" des réseaux d'assainissement des eaux usées et des eaux pluviales. Accord-cadre à bons de commande mono attributaire avec un montant maximum de 550 000 € HT pour toute la durée du contrat (2ans).",
+   "status": "",
+   "first_seen": "2026-12-17T13:34:28+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Reconnaissance et géoréférencement classe A des réseaux d'assainissement du Bassin d'Arcachon",
+    "summary": "Accord-cadre de 2 ans, plafonné à 550 000 € HT, pour le géoréférencement en classe A des réseaux d'eaux usées et pluviales. Attribué à Geosat.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-17T13:34:28+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:876640-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "876640-2026",
+   "notice_type": "can-standard",
+   "title": "”SERVICII DE CADASTRU NECESARE REGLEMENTARII SITUATIEI JURIDICE A IMOBILELOR PROPRIETATEA MUNICIPIULUI SIBIU SI A EFECTUARII OPERATIUNILOR NECESARE RECONSTITUIRII DREPTULUI DE PROPRIETATE IN BAZA LEGILOR FONDULUI FUNCIAR”",
+   "buyer": "Municipiul Sibiu",
+   "buyer_country": "RO",
+   "published": "2026-12-17",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/876640-2026",
+   "cpv_label": "Services cadastraux",
+   "countries": [
+    "RO"
+   ],
+   "cpv": [
+    "71354300"
+   ],
+   "deadline": "",
+   "value": 1167666.0,
+   "currency": "RON",
+   "winners": [
+    "BLACK LIGHT S.R.L.",
+    "TOPO CADASTRALA",
+    "TOPO DRAGOMIR TIM"
+   ],
+   "description": "Acord cadru de prestari servicii avand ca obiect: “SERVICII DE CADASTRU NECESARE REGLEMENTARII SITUATIEI JURIDICE A IMOBILELOR PROPRIETATEA MUNICIPIULUI SIBIU SI A EFECTUARII OPERATIUNILOR NECESARE RECONSTITUIRII DREPTULUI DE PROPRIETATE IN BAZA LEGILOR FONDULUI FUNCIAR”, conform specificatiilor prevazute in caietul de sarcini. Numarul de zile pana la care se pot solicita clarificari inainte de data limita de depunere a ofertelor/ candidaturilor: 21 Autoritatea contractanta va transmite raspunsul la clarificari in a 11-a zi inainte de data limita de depunere a ofertelor. Durata contractului…",
+   "status": "",
+   "first_seen": "2026-12-17T13:34:28+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Services cadastraux pour les biens de la municipalité de Sibiu",
+    "summary": "Accord-cadre de services cadastraux pour régulariser la situation juridique des biens de la ville de Sibiu et reconstituer le droit de propriété.",
+    "why": "",
+    "industries": [
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-17T13:34:28+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:876080-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "876080-2026",
+   "notice_type": "can-standard",
+   "title": "Podniková licenční smlouva k užití produktů Esri",
+   "buyer": "Statutární město Ostrava",
+   "buyer_country": "CZ",
+   "published": "2026-12-17",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/876080-2026",
+   "cpv_label": "Services d'assistance relative aux systèmes",
+   "countries": [
+    "CZ"
+   ],
+   "cpv": [
+    "72253200",
+    "48326000"
+   ],
+   "deadline": "",
+   "value": 6150000.0,
+   "currency": "CZK",
+   "winners": [
+    "ARCDATA PRAHA, s.r.o."
+   ],
+   "description": "Předmětem veřejné zakázky je zajištění poskytnutí práv na užití softwarových produktů Esri a s tím souvisejících služeb systémové podpory (maintenance) k tomuto software na období tří let pro Statutární město Ostrava a Městský ateliér prostorového plánování a architektury, p.o. včetně konzultačních služeb spojených s podporou jejich provozu. Součástí zakázky je údržba předmětného software spočívající v poskytnutí všech výrobcem nabízených oprav a upgradů software a technické podpory v rozsahu nezbytném pro zprovoznění a udržení správné funkce licencovaného software. V rámci zakázky je též…",
+   "status": "",
+   "first_seen": "2026-12-17T13:34:28+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "cartographie",
+    "title_fr": "Licence d'entreprise et maintenance des produits Esri pour la ville d'Ostrava",
+    "summary": "Droits d'utilisation des logiciels SIG Esri, maintenance et conseil pour la ville d'Ostrava et son atelier d'urbanisme, sur trois ans.",
+    "why": "Logiciel SIG attribué à Arcdata Praha, revendeur Esri : signal de marché sans offre Airbus directe.",
+    "industries": [
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-17T13:34:28+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:875843-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "875843-2026",
+   "notice_type": "cn-standard",
+   "title": "GF Lindach-Lauter - Befliegung Grüner Laser",
+   "buyer": "Landesbetrieb Gewässer beim Regierungspräsidium Stuttgart",
+   "buyer_country": "DE",
+   "published": "2026-12-17",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/875843-2026",
+   "cpv_label": "Services de levés bathymétriques",
+   "countries": [
+    "DE"
+   ],
+   "cpv": [
+    "71351923",
+    "71354200"
+   ],
+   "deadline": "2027-01-19",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Das Regierungspräsidium Stuttgart (RPS) beabsichtigt hydraulisch / hydrologische Berechnungen im Einzugsgebiet im Einzugsgebiet von Lindach (GEW_ID: 1607) und Lauter (GEW_ID: 10041) - diese liegen in den Landkreisen Esslingen und Göppingen - zur Fortschreibung der Hochwassergefahrenkarten (HWGK) durchführen zu lassen. In Vorbereitung dieser Berechnungen soll, zur Erstellung eines Geländemodels mit eingearbeitetem Gewässerschlauch als Grundla-gendaten, eine bathymetrische Befliegung des Gebiets mit Aufnahme des Geländes und der Gewässer sowie von (gekachelten) Luftbildern im beflogenen…",
+   "status": "",
+   "first_seen": "2026-12-17T13:34:28+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "aerien_lidar",
+    "title_fr": "Levé aérien LiDAR bathymétrique pour cartes de risque d'inondation (Lindach, Lauter)",
+    "summary": "Levé bathymétrique aéroporté du terrain et des cours d'eau, avec orthophotos, pour créer un modèle de terrain et actualiser les cartes de danger d'inondation dans le Bade-Wurtemberg.",
+    "why": "Marché de prise de vues aériennes, hors offre satellitaire directe ; signal sur les modèles numériques de terrain.",
+    "industries": [
+     "foret_environnement",
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-17T13:34:28+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:875833-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "875833-2026",
+   "notice_type": "cn-standard",
+   "title": "Sistema dinámico de adquisición para la adjudicación de contratos administrativos de suministro de software para el Ayuntamiento de Adeje",
+   "buyer": "Concejalía Delegada de Hacienda de Adeje",
+   "buyer_country": "ES",
+   "published": "2026-12-17",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/875833-2026",
+   "cpv_label": "Logiciels de réseau d'internet et d'intranet",
+   "countries": [
+    "ES"
+   ],
+   "cpv": [
+    "48200000",
+    "38221000",
+    "48000000",
+    "48210000",
+    "48213000",
+    "48214000",
+    "48215000",
+    "48216000",
+    "48217000",
+    "48217100",
+    "48217200",
+    "48217300",
+    "48218000",
+    "48219000",
+    "48219300",
+    "48221000",
+    "48223000",
+    "48310000",
+    "48311100",
+    "48312000",
+    "48313000",
+    "48314000",
+    "48316000",
+    "48317000",
+    "48318000",
+    "48319000",
+    "48320000",
+    "48321000",
+    "48321100",
+    "48322000",
+    "48323000",
+    "48326000",
+    "48326100",
+    "48327000",
+    "48328000",
+    "48330000",
+    "48331000",
+    "48332000",
+    "48333000",
+    "48410000",
+    "48411000",
+    "48412000",
+    "48440000",
+    "48441000",
+    "48442000",
+    "48443000",
+    "48444000",
+    "48444100",
+    "48445000",
+    "48450000",
+    "48451000",
+    "48460000",
+    "48461000",
+    "48462000",
+    "48463000",
+    "48482000",
+    "48490000",
+    "48500000",
+    "48510000",
+    "48511000",
+    "48512000",
+    "48514000",
+    "48515000",
+    "48520000",
+    "48521000",
+    "48522000",
+    "48600000",
+    "48610000",
+    "48611000",
+    "48612000",
+    "48613000",
+    "48620000",
+    "48621000",
+    "48622000",
+    "48623000",
+    "48624000",
+    "48625000",
+    "48627000",
+    "48710000",
+    "48730000",
+    "48731000",
+    "48732000",
+    "48740000",
+    "48760000",
+    "48761000",
+    "48770000",
+    "48771000",
+    "48772000",
+    "48810000",
+    "48811000",
+    "48812000",
+    "48821000",
+    "48822000",
+    "48823000",
+    "48824000",
+    "48825000",
+    "48920000",
+    "48930000",
+    "48931000",
+    "48980000",
+    "48983000",
+    "48991000"
+   ],
+   "deadline": "2026-09-21",
+   "value": 1500000.0,
+   "currency": "EUR",
+   "winners": [],
+   "description": "En el marco de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014, el Ayuntamiento de Adeje implementa el presente Sistema Dinámico de Adquisición con el objetivo de racionalizar el suministro, y facilitar a cualquier empresa interesada el acceso para presentar sus ofertas mediante su adhesión al Sistema.",
+   "status": "",
+   "first_seen": "2026-12-17T13:34:28+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Système d'acquisition dynamique de logiciels pour la mairie d'Adeje",
+    "summary": "Système d'acquisition dynamique pour la fourniture de logiciels à la mairie d'Adeje.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-17T13:34:28+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:875442-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "875442-2026",
+   "notice_type": "cn-standard",
+   "title": "Sotilasilmailukarttatuotanto",
+   "buyer": "Puolustusvoimien logistiikkalaitos",
+   "buyer_country": "FI",
+   "published": "2026-12-17",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/875442-2026",
+   "cpv_label": "Services de cartographie numérique",
+   "countries": [
+    "FI"
+   ],
+   "cpv": [
+    "71354100"
+   ],
+   "deadline": "2027-01-07",
+   "value": 500000.0,
+   "currency": "EUR",
+   "winners": [],
+   "description": "Puolustusvoimien logistiikkalaitoksen esikunta kilpailuttaa sotilasilmailukarttatuotannon. Tämä tarjouspyyntö koskee ilmailukarttatuotannon kilpailutusta. Sotilasilmailukartat ovat keskeinen sotilasilmailun lentotoimintaan liittyvän materiaalin osakokonaisuus. Sotilasilmailukarttojen kokonaisuus käsittää digitaalisten aineistojen ja painotiedostojen sarjan seuraavissa mittakaavoissa: 1:1.000.000 (digitaalinen tuote ja 2 painotiedostoa), 1:500.000 (digitaalinen tuote ja 8 painotiedostoa), 1:250.000 (digitaalinen tuote ja 17 painotiedostoa) ja 1:50.000 (vain digitaalinen tuote)…",
+   "status": "",
+   "first_seen": "2026-12-17T13:34:28+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "defense_securite",
+    "title_fr": "Production de cartes aéronautiques militaires numériques et imprimées",
+    "summary": "Production de cartes de l'aviation militaire pour les forces armées finlandaises, en produits numériques et fichiers d'impression aux échelles 1:1 000 000 à 1:50 000.",
+    "why": "Cartographie militaire nationale : Airbus peut proposer données géospatiales et production cartographique, probablement avec un partenaire.",
+    "industries": [
+     "defense"
+    ],
+    "fit": "moyenne"
+   },
+   "analysed_at": "2026-12-17T13:34:28+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:875161-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "875161-2026",
+   "notice_type": "cn-standard",
+   "title": "Elaborarea Planurilor de management pentru ariile naturale protejate ROSCI0075 (incluzand rezervatiile naturale 2.721. Padurea Crujana si 2.726. Fagetul Dragomirna), ROSCI0184 (incluzand rezervatia naturala 2.727. Padurea Zamostea-Lunca), ROSCI0328 (incluzand rez. naturale B8. Padurea Rososa si B9. Codrul Secular Loben), ROSCI0371, ROSCI0379, ROSCI0380, ROSCI0392, ROSPA0157” - Cod SMIS 2021+321179",
+   "buyer": "AGENȚIA NAȚIONALĂ PENTRU MEDIU ȘI ARII PROTEJATE",
+   "buyer_country": "RO",
+   "published": "2026-12-17",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/875161-2026",
+   "cpv_label": "Services de conception d'études",
+   "countries": [
+    "RO"
+   ],
+   "cpv": [
+    "79311100",
+    "22114300",
+    "30221000",
+    "39294100",
+    "55520000",
+    "71222200",
+    "71354100",
+    "71354300",
+    "72320000",
+    "72413000",
+    "72500000",
+    "79800000",
+    "79810000",
+    "79823000",
+    "79951000",
+    "79960000",
+    "90711400",
+    "90712400",
+    "92111250"
+   ],
+   "deadline": "2027-01-08",
+   "value": 18071520.0,
+   "currency": "RON",
+   "winners": [],
+   "description": "Obiectul contractului il constituie prestarea de servicii de elaborare planuri de management si de informare si publicitate in cadrul proiectului „Elaborarea Planurilor de management pentru ariile naturale protejate ROSCI0075 (incluzand rezervatiile naturale 2.721. Padurea Crujana si 2.726. Fagetul Dragomirna), ROSCI0184 (incluzand rezervatia naturala 2.727. Padurea Zamostea-Lunca), ROSCI0328 (incluzand rezervatiile naturale B8. Padurea Rososa si B9. Codrul Secular Loben), ROSCI0371, ROSCI0379, ROSCI0380, ROSCI0392, ROSPA0157” - Cod SMIS 2021+321179. In cadrul contractului se vor implementa…",
+   "status": "",
+   "first_seen": "2026-12-17T13:34:28+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "environnement_climat",
+    "title_fr": "Plans de gestion de sites naturels protégés Natura 2000 (ROSCI, ROSPA)",
+    "summary": "Élaboration de plans de gestion pour plusieurs aires naturelles protégées en Roumanie, avec information et publicité du projet.",
+    "why": "Suivi de la biodiversité et de l'occupation du sol : usage possible d'images satellite en sous-traitance.",
+    "industries": [
+     "foret_environnement"
+    ],
+    "fit": "moyenne"
+   },
+   "analysed_at": "2026-12-17T13:34:28+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:874955-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "874955-2026",
+   "notice_type": "can-standard",
+   "title": "”SERVICII DE CADASTRU NECESARE REGLEMENTARII SITUATIEI JURIDICE A IMOBILELOR PROPRIETATEA MUNICIPIULUI SIBIU SI A EFECTUARII OPERATIUNILOR NECESARE RECONSTITUIRII DREPTULUI DE PROPRIETATE IN BAZA LEGILOR FONDULUI FUNCIAR”",
+   "buyer": "Municipiul Sibiu",
+   "buyer_country": "RO",
+   "published": "2026-12-17",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/874955-2026",
+   "cpv_label": "Services cadastraux",
+   "countries": [
+    "RO"
+   ],
+   "cpv": [
+    "71354300"
+   ],
+   "deadline": "",
+   "value": 1167666.0,
+   "currency": "RON",
+   "winners": [
+    "BLACK LIGHT S.R.L.",
+    "TOPO CADASTRALA",
+    "TOPO DRAGOMIR TIM"
+   ],
+   "description": "Acord cadru de prestari servicii avand ca obiect: “SERVICII DE CADASTRU NECESARE REGLEMENTARII SITUATIEI JURIDICE A IMOBILELOR PROPRIETATEA MUNICIPIULUI SIBIU SI A EFECTUARII OPERATIUNILOR NECESARE RECONSTITUIRII DREPTULUI DE PROPRIETATE IN BAZA LEGILOR FONDULUI FUNCIAR”, conform specificatiilor prevazute in caietul de sarcini. Numarul de zile pana la care se pot solicita clarificari inainte de data limita de depunere a ofertelor/ candidaturilor: 21 Autoritatea contractanta va transmite raspunsul la clarificari in a 11-a zi inainte de data limita de depunere a ofertelor. Durata contractului…",
+   "status": "",
+   "first_seen": "2026-12-17T13:34:28+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Services cadastraux pour les biens de la municipalité de Sibiu",
+    "summary": "Accord-cadre de services cadastraux pour régulariser la situation juridique des biens de la ville de Sibiu et reconstituer le droit de propriété.",
+    "why": "",
+    "industries": [
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-17T13:34:28+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-079034:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "119666-2026",
+   "notice_type": "UK6",
+   "title": "Marine Connectors and Cables",
+   "buyer": "Met Office",
+   "buyer_country": "GB",
+   "published": "2026-12-17",
+   "url": "https://www.find-tender.service.gov.uk/Notice/119666-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "34930000"
+   ],
+   "deadline": "",
+   "value": 600000.0,
+   "currency": "GBP",
+   "winners": [
+    "MACARTNEY UK LIMITED"
+   ],
+   "description": "Met Office Marine Systems require a cable and connector manufacturing solution to connect meteorological and oceanographic sensors and satellite communications equipment to the automatic weather stations that are survivable in offshore and underwater environments.",
+   "status": "",
+   "first_seen": "2026-12-17T13:34:28+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "spatial",
+    "title_fr": "Câbles et connecteurs marins pour stations météorologiques automatiques",
+    "summary": "Fabrication de câbles et connecteurs reliant capteurs météo et océanographiques et équipements de communication satellite aux stations météo automatiques, en milieu offshore et sous-marin.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-17T13:34:28+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-06c53f:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "119578-2026",
+   "notice_type": "",
+   "title": "Design Agency Services",
+   "buyer": "Pension Protection Fund",
+   "buyer_country": "GB",
+   "published": "2026-12-17",
+   "url": "",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "79415200"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [
+    "Bray Leino Limited"
+   ],
+   "description": "We will be appointing a single service provider to deliver Design Agency Services.\nThe contract will be for an initial term of 3 (three) years with optional extensions to take the maximum possible term to 5 (five) years. The PPF is seeking to strengthen the impact of its communications through the appointment of a specialist external design agency. The agency will work in line with our communications strategy and in partnership with our in-house teams.  \nThe successful agency will provide design, production and project management services across print and digital communications, including…",
+   "status": "",
+   "first_seen": "2026-11-14T08:09:16+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Services d'agence de design et communication",
+    "summary": "Attribution d'un contrat de services d'agence de design (print et digital) au Royaume-Uni pour une durée initiale de 3 ans, extensible à 5 ans.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-11-14T08:09:16+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
   {
    "id": "ted:874289-2026",
    "source": "ted",
@@ -13240,45 +14146,6 @@
     "fit": "faible"
    },
    "analysed_at": "2026-11-13T08:21:26+01:00",
-   "analysis_model": "claude_cli:sonnet"
-  },
-  {
-   "id": "fts:ocds-h6vhtk-06c53f:award",
-   "source": "fts",
-   "kind": "award",
-   "notice": "108102-2026",
-   "notice_type": "UK6",
-   "title": "Design Agency Services",
-   "buyer": "Pension Protection Fund",
-   "buyer_country": "GB",
-   "published": "2026-11-13",
-   "url": "https://www.find-tender.service.gov.uk/Notice/108102-2026",
-   "cpv_label": "",
-   "countries": [
-    "GB"
-   ],
-   "cpv": [
-    "79415200"
-   ],
-   "deadline": "",
-   "value": 1200000.0,
-   "currency": "GBP",
-   "winners": [
-    "Bray Leino Limited"
-   ],
-   "description": "We will be appointing a single service provider to deliver Design Agency Services.\nThe contract will be for an initial term of 3 (three) years with optional extensions to take the maximum possible term to 5 (five) years. The PPF is seeking to strengthen the impact of its communications through the appointment of a specialist external design agency. The agency will work in line with our communications strategy and in partnership with our in-house teams.  \nThe successful agency will provide design, production and project management services across print and digital communications, including…",
-   "status": "",
-   "first_seen": "2026-11-14T08:09:16+01:00",
-   "analysis": {
-    "relevant": false,
-    "segment": "cartographie",
-    "title_fr": "Services d'agence de design et communication",
-    "summary": "Attribution d'un contrat de services d'agence de design (print et digital) au Royaume-Uni pour une durée initiale de 3 ans, extensible à 5 ans.",
-    "why": "",
-    "industries": [],
-    "fit": "faible"
-   },
-   "analysed_at": "2026-11-14T08:09:16+01:00",
    "analysis_model": "claude_cli:sonnet"
   },
   {
