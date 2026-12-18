@@ -1,47 +1,47 @@
 {
  "fx": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "rates": {
-   "USD": 1.0704,
-   "JPY": 173.42,
-   "CZK": 24.519,
+   "USD": 1.0711,
+   "JPY": 172.65,
+   "CZK": 24.495,
    "DKK": 7.4758,
-   "GBP": 0.83885,
-   "HUF": 367.48,
-   "PLN": 4.4683,
-   "RON": 5.3471,
-   "SEK": 11.3685,
-   "CHF": 0.9326,
-   "ISK": 136.6,
-   "NOK": 10.8365,
-   "TRY": 54.8929,
-   "AUD": 1.6723,
-   "BRL": 6.1585,
-   "CAD": 1.5461,
-   "CNY": 7.1843,
-   "HKD": 8.3858,
-   "IDR": 19708.26,
-   "ILS": 3.6166,
-   "INR": 98.5785,
-   "KRW": 1446.65,
-   "MXN": 21.263,
-   "MYR": 4.4753,
-   "NZD": 2.0058,
-   "PHP": 68.544,
-   "SGD": 1.3944,
-   "THB": 36.383,
-   "ZAR": 18.9176
+   "GBP": 0.83848,
+   "HUF": 365.68,
+   "PLN": 4.4565,
+   "RON": 5.3492,
+   "SEK": 11.3355,
+   "CHF": 0.9302,
+   "ISK": 136.4,
+   "NOK": 10.76,
+   "TRY": 54.9552,
+   "AUD": 1.6631,
+   "BRL": 6.1274,
+   "CAD": 1.5465,
+   "CNY": 7.1818,
+   "HKD": 8.3904,
+   "IDR": 19759.17,
+   "ILS": 3.6033,
+   "INR": 98.864,
+   "KRW": 1440.18,
+   "MXN": 21.2684,
+   "MYR": 4.4799,
+   "NZD": 2.0071,
+   "PHP": 68.709,
+   "SGD": 1.3942,
+   "THB": 36.455,
+   "ZAR": 18.9361
   }
  },
- "updated_at": "2026-12-17T13:34:28+01:00",
+ "updated_at": "2026-12-18T13:11:21+01:00",
  "sources": [
   {
    "name": "TED",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "ok": true,
    "error": "",
-   "fetched": 42,
-   "kept": 39,
+   "fetched": 68,
+   "kept": 59,
    "via": "tender"
   },
   {
@@ -49,21 +49,21 @@
    "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
    "ok": true,
    "error": "",
-   "fetched": 1118,
+   "fetched": 1135,
    "kept": 7,
    "via": "tender"
   }
  ],
  "last_run": {
-  "new": 18,
+  "new": 24,
   "sources": [
    {
     "name": "TED",
     "url": "https://api.ted.europa.eu/v3/notices/search",
     "ok": true,
     "error": "",
-    "fetched": 42,
-    "kept": 39,
+    "fetched": 68,
+    "kept": 59,
     "via": "tender"
    },
    {
@@ -71,21 +71,992 @@
     "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
     "ok": true,
     "error": "",
-    "fetched": 1118,
+    "fetched": 1135,
     "kept": 7,
     "via": "tender"
    }
   ],
   "analysis": {
-   "analysed": 18,
-   "relevant": 4,
+   "analysed": 24,
+   "relevant": 6,
    "error": "",
-   "cost_usd": 0.0721
+   "cost_usd": 0.0952
   },
   "pruned": 0
  },
- "fts_synced_until": "2026-12-17T12:00:00",
+ "fts_synced_until": "2026-12-18T12:00:00",
  "tenders": [
+  {
+   "id": "ted:884599-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "884599-2026",
+   "notice_type": "cn-standard",
+   "title": "Създаване на КККР на урбанизираните територии, включително отразяване на зони на ограничения и отстраняване на явна фактическа грешка на застроени територии в землищата на общински центрове гр. Гълъбово, гр. Искър, гр. Кочериново, гр. Куклен, с. Хитрино, с. Ценово и на други населени места в общини Горна Оряховица, Искър, Кочериново, Куклен, Павликени, Хитрино и Ценово” по 7 об. позиции",
+   "buyer": "АГЕНЦИЯ ПО ГЕОДЕЗИЯ, КАРТОГРАФИЯ И КАДАСТЪР",
+   "buyer_country": "BG",
+   "published": "2026-12-18",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/884599-2026",
+   "cpv_label": "Services cadastraux",
+   "countries": [
+    "BG"
+   ],
+   "cpv": [
+    "71354300"
+   ],
+   "deadline": "2027-01-25",
+   "value": 1819149.26,
+   "currency": "EUR",
+   "winners": [],
+   "description": "Създаване на кадастрална карта и кадастрални регистри на урбанизираните територии, включително отразяване на зони на ограничения и отстраняване на явна фактическа грешка на застроени територии в землищата на общински центрове гр. Гълъбово, гр. Искър, гр. Кочериново, гр. Куклен,  с. Хитрино, с. Ценово и на други населени места в общини Горна Оряховица, Искър, Кочериново, Куклен, Павликени, Хитрино и Ценово” по 7 (седем) обособени позиции, както следва: Обособена позиция 1: „Създаване на кадастрална карта и кадастрални регистри на урбанизираните територии, включително отразяване на зони на…",
+   "status": "",
+   "first_seen": "2026-12-18T13:11:21+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Création du cadastre des zones urbanisées de communes bulgares (7 lots)",
+    "summary": "Création de la carte et des registres cadastraux des zones urbanisées de plusieurs communes bulgares, en 7 lots.",
+    "why": "Cadastre parcellaire, hors périmètre.",
+    "industries": [
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-18T13:11:21+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:884485-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "884485-2026",
+   "notice_type": "cn-standard",
+   "title": "Przebudowa i nadbudowa obustronnych wałów przeciwpowodziowych rzeki Gostynki w km lewy wał: 10+620-14+322, prawy wał: 11+450-12+432 w mieście Tychy – prace przygotowawcze",
+   "buyer": "Państwowe Gospodarstwo Wodne Wody Polskie",
+   "buyer_country": "PL",
+   "published": "2026-12-18",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/884485-2026",
+   "cpv_label": "Services de conception technique pour la construction d'ouvrages de génie civil",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71322000",
+    "71352000",
+    "71354000",
+    "71355000",
+    "71351900",
+    "71313000",
+    "71320000",
+    "72242000",
+    "71242000",
+    "71248000"
+   ],
+   "deadline": "2027-01-25",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Przedmiotem zamówienia jest usługa polegająca na wykonaniu dokumentacji projektowej dla Zadania pn.: „Przebudowa i nadbudowa obustronnych wałów przeciwpowodziowych rzeki Gostynki w km lewy wał: 10+620-14+322, prawy wał: 11+450-12+432 w mieście Tychy – prace przygotowawcze” (dalej jako „Zadanie”) wraz z uzyskaniem wszystkich niezbędnych opinii/uzgodnień/pozwoleń/decyzji oraz pełnieniem nadzoru autorskiego, umożliwiających wykonanie na jej podstawie robót budowlanych. Celem przebudowy jest dostosowanie istniejących wałów przeciwpowodziowych do aktualnie obowiązujących przepisów i warunków…",
+   "status": "",
+   "first_seen": "2026-12-18T13:11:21+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Études de rehaussement des digues de la Gostynka à Tychy",
+    "summary": "Documentation de conception, autorisations et suivi d'auteur pour la reconstruction et le rehaussement de digues à Tychy.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-18T13:11:21+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:884162-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "884162-2026",
+   "notice_type": "cn-standard",
+   "title": "Projektowanie i budowa drogi ekspresowej S11 od węzła Radzionków (bez węzła) do węzła Piekary Śląskie (z węzłem)",
+   "buyer": "Generalna Dyrekcja Dróg Krajowych i Autostrad",
+   "buyer_country": "PL",
+   "published": "2026-12-18",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/884162-2026",
+   "cpv_label": "Travaux de construction",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "45000000",
+    "45100000",
+    "45110000",
+    "45200000",
+    "45220000",
+    "45221000",
+    "45230000",
+    "45232000",
+    "45233000",
+    "71000000",
+    "71250000",
+    "71351910",
+    "71352000",
+    "71320000",
+    "71322000",
+    "71354000",
+    "71248000",
+    "45111000",
+    "45112000",
+    "45231000",
+    "71200000",
+    "71310000",
+    "71350000",
+    "71313000"
+   ],
+   "deadline": "2027-02-18",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "1.Przedmiotem zamówienia jest zaprojektowanie i wykonanie budowy drogi ekspresowej S11 na odcinku od km 31+152,32 do km 36+036. Przedmiotowy odcinek drogi ekspresowej zlokalizowany będzie w województwie śląskim, w miastach na prawach powiatu Piekary Śląskie i Bytom. Zakres przedmiotu zamówienia obejmuje zaprojektowanie i wykonanie w szczególności następujących Robót: 1) budowę drogi ekspresowej S11 na odcinku od węzła Radzionków (bez węzła) do węzła Piekary Śląskie (z węzłem), 2) węzły drogowe: zespolony węzeł drogowy Piekary Śląskie, 3) przebudowę istniejących dróg w zakresie kolizji z…",
+   "status": "",
+   "first_seen": "2026-12-18T13:11:21+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Conception et construction de la voie express S11, Radzionków–Piekary Śląskie",
+    "summary": "Conception et construction d'un tronçon d'environ 5 km de voie express S11 avec échangeur, en Silésie.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-18T13:11:21+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:884061-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "884061-2026",
+   "notice_type": "can-standard",
+   "title": "Budowa tunelu pod linią kolejową wraz z dojazdami w ciągu DK71 w Pabianicach” w ramach projektu pn. „Poprawa bezpieczeństwa na skrzyżowaniach kolejowo-drogowych w tym ich przebudowa na skrzyżowania dwupoziomowe”",
+   "buyer": "Generalna Dyrekcja Dróg Krajowych i Autostrad",
+   "buyer_country": "PL",
+   "published": "2026-12-18",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/884061-2026",
+   "cpv_label": "Travaux de construction",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "45000000",
+    "45100000",
+    "45110000",
+    "45111200",
+    "45200000",
+    "45120000",
+    "45220000",
+    "45230000",
+    "45234000",
+    "45233220",
+    "45233260",
+    "45316110",
+    "71000000",
+    "71351910",
+    "71351914",
+    "71354000",
+    "71313450",
+    "71420000",
+    "71322000",
+    "45234100",
+    "45234113",
+    "45234115",
+    "45231400"
+   ],
+   "deadline": "",
+   "value": 29567490.75,
+   "currency": "PLN",
+   "winners": [
+    "Przedsiębiorstwo Budownictwa Komunikacyjnego „MOSTKOL” Sp. z o.o."
+   ],
+   "description": "Przedmiotem zamówienia jest zadanie polegające na opracowaniu dokumentacji projektowej, uzyskaniu wszelkich niezbędnych opinii, pozwoleń, decyzji, a następnie na wykonaniu robót polegających na zaprojektowaniu oraz wybudowaniu bezkolizyjnego powiązania drogowego w postaci tunelu pieszo-jezdnego pod torami kolejowymi o długości około 22,50 m wraz z infrastrukturą towarzyszącą w lokalizacji odcinka drogi krajowej nr 71 (ul. Lutomierskiej) o długości około 0,570 km – od skrzyżowania z ul. Partyzancką do włączenia w stary ślad za tunelem, w tym również budowę odcinka drogi gminnej nr 108369E…",
+   "status": "",
+   "first_seen": "2026-12-18T13:11:21+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Tunnel sous voie ferrée sur la DK71 à Pabianice",
+    "summary": "Conception et construction d'un tunnel piéton et routier sous la voie ferrée et de la route d'accès, à Pabianice. Attribué.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-18T13:11:21+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:883088-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "883088-2026",
+   "notice_type": "can-standard",
+   "title": "Vuelo fotogramétrico y ortofoto 2027",
+   "buyer": "Gobierno de Navarra",
+   "buyer_country": "ES",
+   "published": "2026-12-18",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/883088-2026",
+   "cpv_label": "Services de cartographie aérienne",
+   "countries": [
+    "ES"
+   ],
+   "cpv": [
+    "71354200"
+   ],
+   "deadline": "",
+   "value": 244728.75,
+   "currency": "EUR",
+   "winners": [
+    "TRACASA INSTRUMENTAL SL"
+   ],
+   "description": "Trabajos de vuelo fotogramétrico digital de 20 cm/píxel, apoyo de campo, aerotriangulación, modelos digitales de elevaciones y realización de la ortofotografía básica de 20 cm/píxel de todo el territorio de la Comunidad Foral de Navarra en el año 2027",
+   "status": "",
+   "first_seen": "2026-12-18T13:11:21+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "aerien_lidar",
+    "title_fr": "Vol photogrammétrique et orthophotographie 2027 de la Navarre",
+    "summary": "Vol photogrammétrique numérique à 20 cm/pixel, aérotriangulation, modèles numériques d'élévation et orthophotographie de base de toute la Navarre en 2027. Attribué.",
+    "why": "Prise de vues aérienne attribuée à Tracasa ; les orthophotos satellitaires pourraient être une alternative, mais le marché est capté localement.",
+    "industries": [
+     "foncier",
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-18T13:11:21+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:882707-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "882707-2026",
+   "notice_type": "cn-standard",
+   "title": "Platforma zarządzania zielenią miejską i wsparcia ochrony bioróżnorodności w Kielcach",
+   "buyer": "Gmina Kielce",
+   "buyer_country": "PL",
+   "published": "2026-12-18",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/882707-2026",
+   "cpv_label": "Services de photogrammétrie",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71355100",
+    "48000000",
+    "71354000",
+    "71354100",
+    "72314000",
+    "72312100"
+   ],
+   "deadline": "2027-01-18",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "1. Przedmiot zamówienia obejmuje opracowanie, skonfigurowanie i wdrożenie platformy zarządzania zielenią miejską i wsparcia ochrony bioróżnorodności w Kielcach, obejmującej System 1 — zarządzanie zielenią miejską, System 2 — zarządzanie zielenią uliczną i przestrzenią ulicy, serwis publikacji danych przestrzennych oraz cyfrowego bliźniaka miasta. Zakres obejmuje również inwentaryzacje lotnicze, multisensorowe, terenowe i mobilne, opracowanie i integrację danych oraz produktów i analiz przestrzennych i środowiskowych, wymagane licencje, dokumentację i instruktaże stanowiskowe, a także hosting…",
+   "status": "",
+   "first_seen": "2026-12-18T13:11:21+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "environnement_climat",
+    "title_fr": "Plateforme de gestion des espaces verts et de la biodiversité de Kielce",
+    "summary": "Plateforme de gestion de la végétation urbaine, diffusion de données spatiales et jumeau numérique, avec inventaires aériens et multicapteurs et analyses environnementales pour Kielce.",
+    "why": "Besoin d'images aériennes et d'analyses du territoire ; Airbus pourrait fournir des données ou s'associer à un intégrateur local.",
+    "industries": [
+     "foret_environnement",
+     "infrastructures"
+    ],
+    "fit": "moyenne"
+   },
+   "analysed_at": "2026-12-18T13:11:21+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:882536-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "882536-2026",
+   "notice_type": "cn-standard",
+   "title": "Wykonanie dokumentacji projektowej dla Zadania pn.: „Zabezpieczenie przeciwpowodziowe zlewni cieku Starowiejskiego, m. Pszczyna – prace przygotowawcze\"",
+   "buyer": "Państwowe Gospodarstwo Wodne Wody Polskie",
+   "buyer_country": "PL",
+   "published": "2026-12-18",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/882536-2026",
+   "cpv_label": "Services de conception technique pour la construction d'ouvrages de génie civil",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71322000",
+    "71352000",
+    "71354000",
+    "71355000",
+    "71351900",
+    "71313000",
+    "71320000",
+    "72242000",
+    "71242000",
+    "71248000"
+   ],
+   "deadline": "2027-01-11",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Przedmiotem zamówienia jest usługa polegająca na wykonaniu dokumentacji projektowej dla Zadania pn.: „Zabezpieczenie przeciwpowodziowe zlewni cieku Starowiejskiego, m. Pszczyna – prace przygotowawcze (dalej jako „Zadanie”) wraz z uzyskaniem wszystkich niezbędnych opinii/uzgodnień/pozwoleń/decyzji oraz pełnieniem nadzoru autorskiego, umożliwiających wykonanie na jej podstawie robót budowlanych. Głównym celem opracowania powyższej dokumentacji jest umożliwienie wykonania działań inwestycyjnych w obrębie cieku Starowiejskiego mających za zadanie zabezpieczenie przeciwpowodziowe terenu zlewni…",
+   "status": "",
+   "first_seen": "2026-12-18T13:11:21+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Études de protection contre les crues du bassin du Starowiejski, Pszczyna",
+    "summary": "Documentation de conception, autorisations et suivi d'auteur pour des travaux préparatoires anticrue à Pszczyna.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-18T13:11:21+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:882387-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "882387-2026",
+   "notice_type": "cn-standard",
+   "title": "Budowa kablowej sieci elektroenergetycznej SN-15 kV wraz z budową złączy kablowych ZKSN oraz dobudową dwóch pól w GPZ Lisewo w celu zasilenia ogólnodostępnych stacji ładowania pojazdów ciężarowych na terenie MOP Malankowo Wschód i Zachód",
+   "buyer": "ENERGA-OPERATOR S.A.",
+   "buyer_country": "PL",
+   "published": "2026-12-18",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/882387-2026",
+   "cpv_label": "Travaux de préparation de chantier",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "45100000",
+    "45300000",
+    "45400000",
+    "51000000",
+    "71000000",
+    "45110000",
+    "45220000",
+    "45310000",
+    "45440000",
+    "45450000",
+    "45510000",
+    "45520000",
+    "51100000",
+    "51900000",
+    "71300000",
+    "71340000",
+    "71500000",
+    "71350000",
+    "45111000",
+    "45112000",
+    "45113000",
+    "45222000",
+    "45223000",
+    "45232000",
+    "45233000",
+    "45236000",
+    "45311000",
+    "45314000",
+    "45317000",
+    "45442000",
+    "51110000",
+    "71320000",
+    "71330000",
+    "71352000",
+    "71354000",
+    "71355000",
+    "71356000",
+    "71510000",
+    "71520000",
+    "71540000"
+   ],
+   "deadline": "2027-01-27",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "1. Przedmiotem zamówienia jest wykonanie dokumentacji projektowej budowlano-wykonawczej oraz robót budowlano-montażowych dla zadania: „Budowa kablowej sieci elektroenergetycznej SN-15 kV wraz z budową złączy kablowych ZKSN oraz dobudową dwóch pól w GPZ Lisewo w celu zasilenia ogólnodostępnych stacji ładowania pojazdów ciężarowych na terenie MOP Malankowo Wschód i Zachód”. 1.1. Zakres robót obejmuje wykonanie: 1.1.1. Etapu I – wykonanie dokumentacji projektowej budowlano-wykonawczej, z wszelkimi wymaganymi prawem opiniami, uzgodnieniami i decyzjami wraz z pozyskaniem tytułów prawnych do…",
+   "status": "",
+   "first_seen": "2026-12-18T13:11:21+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Réseau électrique MT 15 kV pour bornes de recharge poids lourds à Malankowo",
+    "summary": "Conception et travaux de réseau câblé moyenne tension et de deux cellules au poste source de Lisewo.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-18T13:11:21+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:882348-2026",
+   "source": "ted",
+   "kind": "planned",
+   "notice": "882348-2026",
+   "notice_type": "pin-only",
+   "title": "Mapping reference data 2027 - Prior information notice/information on the coming competition.",
+   "buyer": "Miljødirektoratet",
+   "buyer_country": "NO",
+   "published": "2026-12-18",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/882348-2026",
+   "cpv_label": "Services de cartographie des zones rurales",
+   "countries": [
+    "NO"
+   ],
+   "cpv": [
+    "71222200",
+    "71354000",
+    "71354200",
+    "90710000",
+    "90711500"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "In 2027 the Norwegian Environment Agency further develops a project that creates all-covering nature maps based on Nature in the Norway system (NiN). In this connection, an assignment is planned for field and desktop mapping of reference data for the nature chart based on mapping units and main types from NiN. The assignment is for mapping nature throughout the Norway and will be announced during the winter of 2027. We are already sharing this information to prepare potential suppliers for the pending procurement. There will be several sub-contracts in the competition, where different…",
+   "status": "",
+   "first_seen": "2026-12-18T13:11:21+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "environnement_climat",
+    "title_fr": "Données de référence pour la cartographie de la nature en Norvège 2027",
+    "summary": "Préinformation : cartographie de terrain et sur documents de la nature (système NiN) sur toute la Norvège, en plusieurs sous-contrats, appel d'offres prévu à l'hiver 2027.",
+    "why": "Besoin national de cartographie des milieux ; l'imagerie satellite peut appuyer les cartes. Un sous-contrat est à surveiller.",
+    "industries": [
+     "foret_environnement"
+    ],
+    "fit": "moyenne"
+   },
+   "analysed_at": "2026-12-18T13:11:21+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:882220-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "882220-2026",
+   "notice_type": "cn-standard",
+   "title": "Opracowanie dokumentacji przygotowawczej wraz z nadzorem autorskim dla zadania \"Zbiornik przeciwpowodziowy Racławice Śląskie na rzece Osobłodze gm. Głogówek\"",
+   "buyer": "Państwowe Gospodarstwo Wodne Wody Polskie",
+   "buyer_country": "PL",
+   "published": "2026-12-18",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/882220-2026",
+   "cpv_label": "Services de conception technique pour la construction d'ouvrages de génie civil",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71322000",
+    "71352000",
+    "71354000",
+    "71355000",
+    "71351900",
+    "71313000",
+    "71320000",
+    "72242000",
+    "71242000",
+    "71248000"
+   ],
+   "deadline": "2027-01-15",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Przedmiotem zamówienia jest usługa polegająca na opracowaniu dokumentacji projektowej dla Projektu pn.: „Budowa zbiornika przeciwpowodziowego Racławice Śląskie, gm. Głogówek i Głubczyce, woj. opolskie – prace przygotowawcze” (dalej jako „Zadanie”) wraz z uzyskaniem wszystkich niezbędnych opinii/ uzgodnień/ pozwoleń/ decyzji oraz pełnieniem nadzoru autorskiego, umożliwiających wykonanie na jej podstawie robót budowlanych. Celem przedsięwzięcia jest budowa suchego zbiornika przeciwpowodziowego na rzece Osobłoga w miejscowości Racławice Śląskie, w celu ochrony przeciwpowodziowej terenów…",
+   "status": "",
+   "first_seen": "2026-12-18T13:11:21+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Études pour le réservoir anticrue de Racławice Śląskie",
+    "summary": "Documentation de conception et suivi d'auteur pour un réservoir sec de protection contre les crues sur l'Osobłoga.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-18T13:11:21+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:881797-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "881797-2026",
+   "notice_type": "cn-standard",
+   "title": "Wykonanie dokumentacji projektowej dla zadania pn.: „Zabezpieczenie przeciwpowodziowe m. Cieszyn – prace przygotowawcze”",
+   "buyer": "Państwowe Gospodarstwo Wodne Wody Polskie",
+   "buyer_country": "PL",
+   "published": "2026-12-18",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/881797-2026",
+   "cpv_label": "Services de conception technique pour la construction d'ouvrages de génie civil",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71322000",
+    "71352000",
+    "71354000",
+    "71355000",
+    "71351900",
+    "71313000",
+    "71320000",
+    "72242000",
+    "71242000",
+    "71248000"
+   ],
+   "deadline": "2027-01-15",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Przedmiotem zamówienia jest usługa polegająca na wykonaniu dokumentacji projektowej dla zadania pn.: „Zabezpieczenie przeciwpowodziowe m. Cieszyn – prace przygotowawcze” (dalej jako „Zadanie”) wraz z uzyskaniem wszystkich niezbędnych opinii/ uzgodnień/ pozwoleń/ decyzji oraz pełnieniem nadzoru autorskiego, umożliwiających wykonanie na jej podstawie robót budowlanych. Celem zamówienia jest stworzenie spójnego systemu ochrony przeciwpowodziowej, umożliwiającego bezpieczne i kontrolowane prowadzenie wód wezbraniowych oraz poprawa przeciwpowodziowa miasta Cieszyn. Projekt realizowany jest w…",
+   "status": "",
+   "first_seen": "2026-12-18T13:11:21+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Études de conception de la protection contre les crues de Cieszyn",
+    "summary": "Documentation de conception, autorisations et suivi d'auteur pour des travaux préparatoires de protection contre les crues à Cieszyn.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-18T13:11:21+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:881619-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "881619-2026",
+   "notice_type": "can-standard",
+   "title": "Aktualizacja bazy danych ewidencji gruntów i budynków wraz z przetworzeniem hybrydowej mapy ewidencyjnej do obiektowej mapy wektorowej, dla 4 obrębów ewidencyjnych na terenie powiatu tatrzańskiego",
+   "buyer": "Powiat Tatrzański",
+   "buyer_country": "PL",
+   "published": "2026-12-18",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/881619-2026",
+   "cpv_label": "Services d'établissement de cartes",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71354000",
+    "71354100",
+    "71354300",
+    "71355000",
+    "48610000"
+   ],
+   "deadline": "",
+   "value": 1370220.0,
+   "currency": "PLN",
+   "winners": [
+    "GEOMIR Sp. z o.o.",
+    "Geodeta Uprawniony mgr inż. Anna Kubok",
+    "RGPROJEKT Sp. z o.o."
+   ],
+   "description": "1. Przedmiotem zamówienia jest wybór Wykonawcy, który będzie świadczył na rzecz Zamawiającego usługi geodezyjne i kartograficzne polegające na aktualizacji bazy danych Ewidencji Gruntów i Budynków [zwanej dalej także „EGiB”] wraz z przetworzeniem hybrydowej mapy ewidencyjnej do postaci wektorowej dla następujących obrębów Powiatu Tatrzańskiego: 1) 121705_2.0505 Poronin w jednostce ewidencyjnej Poronin, 2) 121703_2.0304 Czarna Góra w jednostce ewidencyjnej Bukowina Tatrzańska, 3) 121703_2.0306 Jurgów w jednostce ewidencyjnej Bukowina Tatrzańska, 4) 121703_2.0308 Rzepiska w jednostce…",
+   "status": "",
+   "first_seen": "2026-12-18T13:11:21+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Mise à jour de la base cadastrale de 4 secteurs du powiat de Tatra",
+    "summary": "Actualisation de la base de données du registre foncier et conversion de la carte cadastrale hybride en carte vectorielle pour 4 secteurs.",
+    "why": "Cadastre parcellaire local, hors périmètre.",
+    "industries": [
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-18T13:11:21+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:881614-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "881614-2026",
+   "notice_type": "can-standard",
+   "title": "VP-3488 Žemės sklypų formavimo ir matavimo paslaugos",
+   "buyer": "Akcinė bendrovė Turto bankas (PV)",
+   "buyer_country": "LT",
+   "published": "2026-12-18",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/881614-2026",
+   "cpv_label": "Services cadastraux",
+   "countries": [
+    "LT"
+   ],
+   "cpv": [
+    "71354300"
+   ],
+   "deadline": "",
+   "value": 80000.0,
+   "currency": "EUR",
+   "winners": [
+    "Valstybės įmonė Žemės ūkio duomenų centras"
+   ],
+   "description": "Žemės sklypų formavimo ir matavimo paslaugos",
+   "status": "",
+   "first_seen": "2026-12-18T13:11:21+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Formation et mesurage de parcelles de terrain",
+    "summary": "Services de formation de parcelles et de mesurage pour Turto bankas, attribués au centre de données agricoles.",
+    "why": "",
+    "industries": [
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-18T13:11:21+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:881546-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "881546-2026",
+   "notice_type": "cn-standard",
+   "title": "Înregistrare sistematică a imobilelor în sistemul integrat de cadastru și carte funciară și realizarea unui GIS în baza înregistrării sistematice în Comuna Florești, județul Mehedinți",
+   "buyer": "COMUNA FLORESTI (Primaria Comunei Floresti)",
+   "buyer_country": "RO",
+   "published": "2026-12-18",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/881546-2026",
+   "cpv_label": "Services cadastraux",
+   "countries": [
+    "RO"
+   ],
+   "cpv": [
+    "71354300",
+    "72311100"
+   ],
+   "deadline": "2027-01-12",
+   "value": 3638675.0,
+   "currency": "RON",
+   "winners": [],
+   "description": "Obiectul acestei proceduri il reprezintă atribuirea contractului de achiziție privind realizarea serviciilor de înregistrare sistematică în Sistemul Integrat de Cadastru și Carte Funciara a tuturor imobilelor de pe raza UAT Comuna Floresti, judetul Mehedinti, preluate din Regulamentul privind realizarea, verificarea și recepția lucrărilor sistematice de cadastru și înscrierea din oficiu a imobilelor în cartea funciara aprobat prin Ordinului directorului general al ANCPI nr. 1/2020, cu modificările ulterioare precum și servicii de realizare a unei aplicații tip baza de date ce va include…",
+   "status": "",
+   "first_seen": "2026-12-18T13:11:21+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Enregistrement cadastral systématique et SIG, commune de Floreşti (Mehedinţi)",
+    "summary": "Enregistrement systématique des immeubles au cadastre et livre foncier de la commune, avec base de données SIG associée.",
+    "why": "Cadastre parcellaire local, hors périmètre.",
+    "industries": [
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-18T13:11:21+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:881270-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "881270-2026",
+   "notice_type": "cn-standard",
+   "title": "Nadzór Inwestorski nad zadaniem pn.: \"Zapewnienie bezpieczeństwa powodziowego poprzez budowę, rozbudowę i modernizacje obwałowań rzeki Odry będących w zarządzie RZGW w Gliwicach: • Budowa, przebudowa i modernizacja prawego wału rzeki Odry na długości 2,85 km gmina Bierawa, woj. opolskie, • Budowa lewostronnego wału rzeki Odry Lasaki–Poborszów na terenie gminy Reńska Wieś woj. Polskie - etap II",
+   "buyer": "Państwowe Gospodarstwo Wodne Wody Polskie",
+   "buyer_country": "PL",
+   "published": "2026-12-18",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/881270-2026",
+   "cpv_label": "Supervision des travaux de construction",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71247000",
+    "71310000",
+    "71313450",
+    "71324000",
+    "71332000",
+    "71354000",
+    "71355000",
+    "71356100",
+    "71520000",
+    "71540000"
+   ],
+   "deadline": "2027-01-25",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Przedmiot zamówienia obejmuje Nadzór Inwestorski Inżyniera Projektu nad realizacją Projektu pn.: „Zapewnienie bezpieczeństwa powodziowego poprzez budowę, rozbudowę i modernizację obwałowań rzeki Odry będących w zarządzie RZGW w Gliwicach: • Budowa, przebudowa i modernizacja prawego wału rzeki Odry na długości 2,85 km gmina Bierawa, woj. opolskie, • Budowa lewostronnego wału rzeki Odry Lasaki – Poborszów na terenie gminy Reńska Wieś, woj. opolskie – etap II” w okresie prowadzenia robót budowlanych, dostaw i usług wraz z rozliczeniem rzeczowo-finansowym wykonanych robót, dostaw i usług…",
+   "status": "",
+   "first_seen": "2026-12-18T13:11:21+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Supervision des travaux de digues sur l'Odra (Bierawa, Reńska Wieś)",
+    "summary": "Supervision de chantier pour la construction et la modernisation de digues contre les crues sur l'Odra, en Silésie et Opole.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-18T13:11:21+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:881238-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "881238-2026",
+   "notice_type": "cn-standard",
+   "title": "Wsparcie wydajnego gospodarowania zasobami wodnymi w Gminie Łyszkowice",
+   "buyer": "Gmina Łyszkowice",
+   "buyer_country": "PL",
+   "published": "2026-12-18",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/881238-2026",
+   "cpv_label": "Compteurs à eau",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "38421100",
+    "72263000",
+    "48000000",
+    "38221000",
+    "32441200",
+    "32500000",
+    "45330000",
+    "42912310"
+   ],
+   "deadline": "2027-01-07",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Przedmiotem zamówienia jest wsparcie wydajnego gospodarowania zasobami wodnymi w Gminie Łyszkowice, realizowane jako projekt współfinansowany ze środków Europejskiego Funduszu Rozwoju Regionalnego w ramach programu Fundusze Europejskie dla Łódzkiego 2021–2027; Priorytet: „Fundusze europejskie dla zielonego Łódzkiego”; Działanie: Gospodarowanie wodą; Projekt FELD.02.12-IZ.00-0019/24. Zamówienie zostało podzielone na dwie Części: Część nr 1 – Dostawa i wymiana wodomierzy wraz z systemem zdalnego odczytu, systemem GIS oraz SCADA oraz Część nr 2 – Dostawa poidełek.",
+   "status": "",
+   "first_seen": "2026-12-18T13:11:21+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Compteurs d'eau avec télérelève, SIG et SCADA à Łyszkowice",
+    "summary": "Fourniture et remplacement de compteurs d'eau avec télérelève, SIG et SCADA, et fourniture d'abreuvoirs, dans la commune de Łyszkowice.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-18T13:11:21+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:880965-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "880965-2026",
+   "notice_type": "can-standard",
+   "title": "2026-SM0171 Exécution de l'opération d'aménagement foncier des communes de LESSY et SCY-CHAZELLES",
+   "buyer": "Département de la Moselle",
+   "buyer_country": "FR",
+   "published": "2026-12-18",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/880965-2026",
+   "cpv_label": "Services cadastraux",
+   "countries": [
+    "FR"
+   ],
+   "cpv": [
+    "71354300",
+    "71330000",
+    "71351810",
+    "71355200"
+   ],
+   "deadline": "",
+   "value": 350000.0,
+   "currency": "EUR",
+   "winners": [
+    "GEOGIMO",
+    "SARL CABINET MELEY STROZYNA GEOM EXPERTS"
+   ],
+   "description": "Exécution de l'opération d'aménagement foncier des communes de LESSY et SCY-CHAZELLES",
+   "status": "",
+   "first_seen": "2026-12-18T13:11:21+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Aménagement foncier des communes de Lessy et Scy-Chazelles",
+    "summary": "Exécution d'une opération d'aménagement foncier sur deux communes de Moselle.",
+    "why": "",
+    "industries": [
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-18T13:11:21+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:880510-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "880510-2026",
+   "notice_type": "can-standard",
+   "title": "Aktualizacja geodezyjnej inwentaryzacji powykonawczej w zakresie map zasadniczych na terenie działania Operatora Gazociągów Przesyłowych GAZ-SYSTEM S.A. Oddział Tarnów - w standardzie V-Mapa",
+   "buyer": "Operator Gazociągów Przesyłowych GAZ-SYSTEM S.A.",
+   "buyer_country": "PL",
+   "published": "2026-12-18",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/880510-2026",
+   "cpv_label": "Services d'établissement de cartes",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71354000"
+   ],
+   "deadline": "",
+   "value": 209605.0,
+   "currency": "PLN",
+   "winners": [
+    "WROGEO Marek Jędrzejczak Sp. K."
+   ],
+   "description": "Aktualizacja geodezyjnej inwentaryzacji powykonawczej w zakresie map zasadniczych na terenie działania Operatora Gazociągów Przesyłowych GAZ-SYSTEM S.A. Oddział Tarnów - w standardzie V-Mapa",
+   "status": "",
+   "first_seen": "2026-12-18T13:11:21+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Mise à jour de l'inventaire géodésique des réseaux GAZ-SYSTEM Tarnów (V-Mapa)",
+    "summary": "Actualisation des relevés de récolement et des cartes de base sur le périmètre de GAZ-SYSTEM, agence de Tarnów, au standard V-Mapa.",
+    "why": "Relevés géodésiques au sol ; attribué à WROGEO.",
+    "industries": [
+     "ogme"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-18T13:11:21+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:880397-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "880397-2026",
+   "notice_type": "can-standard",
+   "title": "Contrato mixto de obras y servicios de reforma, mejora, reparación y conservación de pavimentos e infraestructuras en viales, caminos y espacios libres públicos, limpieza de caminos, solares y torrentes del término municipal de Palma. (7 lotes)",
+   "buyer": "Junta de Gobierno del Ayuntamiento de Palma de Mallorca",
+   "buyer_country": "ES",
+   "published": "2026-12-18",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/880397-2026",
+   "cpv_label": "Travaux routiers",
+   "countries": [
+    "ES"
+   ],
+   "cpv": [
+    "45233140",
+    "45111213",
+    "45111220",
+    "45221119",
+    "45232451",
+    "45233144",
+    "45233200",
+    "45233261",
+    "45421148",
+    "71000000",
+    "71247000",
+    "71300000",
+    "71311100",
+    "71317200",
+    "71322000",
+    "71330000",
+    "71354100",
+    "71520000",
+    "72268000",
+    "90511000",
+    "90650000",
+    "90733500"
+   ],
+   "deadline": "",
+   "value": 23210620.0,
+   "currency": "EUR",
+   "winners": [
+    "ACCIONA MANTENIMIENTO DE INFRAESTRUCTURAS, S.A.",
+    "TECNOLOGIA DE LA CONSTRUCCION Y OBRAS PUBLICAS, S.A.",
+    "AGLOMERADOS MALLORCA, S.A.",
+    "EULEN, S.A",
+    "ASFALTOMEROS, S.A.",
+    "IMESAPI - VIABAL"
+   ],
+   "description": "La conservación, reparación, reforma y mejora de los pavimentos e infraestructuras municipales en viales, caminos y espacios libres públicos, competencia de la Regiduría de Infraestructuras, Accesibilidad y Polígonos Industriales. La limpieza y desbroce de materia vegetal, cunetas y recogida de residuos en caminos rurales, espacios libres públicos no ordenados y solares municipales así como su cerramiento en el término municipal de Palma, fosos interiores y exteriores del Castillo de Bellver, y las actuaciones de limpieza, conservación y adecuación de los cauces de los tramos de torrentes…",
+   "status": "",
+   "first_seen": "2026-12-18T13:11:21+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Entretien des voiries et nettoyage des chemins et torrents de Palma (7 lots)",
+    "summary": "Marché mixte de travaux et services d'entretien de chaussées, chemins, espaces libres et torrents de Palma.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-18T13:11:21+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:880290-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "880290-2026",
+   "notice_type": "can-standard",
+   "title": "Cartografía BTA Navarra 2027",
+   "buyer": "Gobierno de Navarra",
+   "buyer_country": "ES",
+   "published": "2026-12-18",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/880290-2026",
+   "cpv_label": "Services de cartographie numérique",
+   "countries": [
+    "ES"
+   ],
+   "cpv": [
+    "71354100"
+   ],
+   "deadline": "",
+   "value": 219045.5,
+   "currency": "EUR",
+   "winners": [
+    "TRACASA INSTRUMENTAL SL"
+   ],
+   "description": "Actualización de la Cartografía SIG en formato BTA del Mapa Topográfico de Navarra a escala 1:5000 (MTNA5), en todas las capas de información, de todo el territorio de la Comunidad Foral de Navarra en el año 2027",
+   "status": "",
+   "first_seen": "2026-12-18T13:11:21+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "cartographie",
+    "title_fr": "Mise à jour de la cartographie SIG BTA de la Navarre 2027 (échelle 1:5000)",
+    "summary": "Mise à jour de toutes les couches de la carte topographique de Navarre au 1:5000 au format BTA SIG, pour 2027. Attribué à Tracasa.",
+    "why": "Cartographie régionale récurrente, attribuée à l'opérateur public local Tracasa.",
+    "industries": [
+     "foncier",
+     "infrastructures"
+    ],
+    "fit": "moyenne"
+   },
+   "analysed_at": "2026-12-18T13:11:21+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
   {
    "id": "ted:879567-2026",
    "source": "ted",
@@ -915,6 +1886,129 @@
    "analysis_model": "claude_cli:sonnet"
   },
   {
+   "id": "fts:ocds-h6vhtk-07d5ee:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "120012-2026",
+   "notice_type": "",
+   "title": "GIS Software",
+   "buyer": "The North Yorkshire Council",
+   "buyer_country": "GB",
+   "published": "2026-12-17",
+   "url": "",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "48000000"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [
+    "ESRI UK Limited"
+   ],
+   "description": "GIS Software provided by ESRI UK Limited. Direct award via the Vertical Application Solutions framework (RM6259)",
+   "status": "",
+   "first_seen": "2026-12-18T13:11:21+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Logiciel SIG fourni par ESRI UK",
+    "summary": "Attribution directe de licences de logiciel SIG à ESRI UK via le cadre RM6259, pour North Yorkshire Council.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-18T13:11:21+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07d5d6:planned",
+   "source": "fts",
+   "kind": "planned",
+   "notice": "119962-2026",
+   "notice_type": "UK2",
+   "title": "Multi-Supplier Open Framework    available to the National Network of Regional Coastal    Monitoring Programmes for the    Provision of Coastal Monitoring Services",
+   "buyer": "New Forest District Council",
+   "buyer_country": "GB",
+   "published": "2026-12-17",
+   "url": "https://www.find-tender.service.gov.uk/Notice/119962-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "71351920",
+    "71351923",
+    "71354100",
+    "71354200",
+    "71354500",
+    "71355000"
+   ],
+   "deadline": "",
+   "value": 18000000.0,
+   "currency": "GBP",
+   "winners": [],
+   "description": "New Forest District Council are acting as the lead authority on behalf of participating authorities (see Appendix B1) to administer a multi - supplier Open Framework which will commenced on the 1st April 2027. The Council is carrying out this exercise to replace the previous Dynamic Purchasing System that was permissible in the older procurement regulations. The Open Framework covers a series of lots to deliver the National Network of Regional Coastal Monitoring Programmes.\nThe National Network of Regional Coastal Monitoring Programme (National Programme) integrates the regional coastal…",
+   "status": "",
+   "first_seen": "2026-12-18T13:11:21+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "environnement_climat",
+    "title_fr": "Accord-cadre de suivi côtier pour le réseau national des programmes régionaux",
+    "summary": "Préinformation : accord-cadre multi-fournisseurs, à partir du 1er avril 2027, pour le suivi côtier du réseau national britannique, en plusieurs lots.",
+    "why": "Suivi du littoral à partir de données d'observation ; possible débouché pour l'imagerie ou l'élévation, via les prestataires.",
+    "industries": [
+     "maritime",
+     "foret_environnement"
+    ],
+    "fit": "moyenne"
+   },
+   "analysed_at": "2026-12-18T13:11:21+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07d568:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "119776-2026",
+   "notice_type": "",
+   "title": "Architectural Services up to Riba Stage 4 for the refurbishment of the former Skill Academy Building",
+   "buyer": "Stockton on Tees Borough Council",
+   "buyer_country": "GB",
+   "published": "2026-12-17",
+   "url": "",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "71311000"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [
+    "HOWARTH LITCHFIELD PARTNERSHIP LIMITED"
+   ],
+   "description": "Design Services to provide Architectural services up to Riba stage 4, including Principal Designer, CDM and Building Regulation duties for the form Stockton Skills Academy Building . \nThe work is to provide additional capacity and create a 50 place satellite unit for a Social, Emotional and Mental Health (SEMH) secondary aged special school in Stockton.  \nThe plan is for the provision to be open for service in Sept 2027 to prevent children being planed out of area.",
+   "status": "",
+   "first_seen": "2026-12-18T13:11:21+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Services d'architecte jusqu'à l'étape RIBA 4 pour la réhabilitation d'un bâtiment à Stockton",
+    "summary": "Services d'architecture pour transformer un ancien bâtiment en unité d'une école spécialisée de 50 places. Le mot satellite désigne ici une annexe scolaire.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-18T13:11:21+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
    "id": "fts:ocds-h6vhtk-079034:award",
    "source": "fts",
    "kind": "award",
@@ -951,6 +2045,47 @@
     "fit": "faible"
    },
    "analysed_at": "2026-12-17T13:34:28+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-078f2a:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "120028-2026",
+   "notice_type": "",
+   "title": "CM141 - Bathymetry & Topographic Surveys -  Smalls, Eddystone and Les Hanois Lighthouses",
+   "buyer": "TRINITY HOUSE",
+   "buyer_country": "GB",
+   "published": "2026-12-17",
+   "url": "",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "71351810"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [
+    "Castle Surveys Limited"
+   ],
+   "description": "Trinity House (TH) holds the operation and maintenance responsibility for over 60 lighthouses around England, Wales, the Channel Islands and Gibraltar. These critical aids-to-navigation (AtoNs) include several Rock Tower lighthouses that require regular modernisation and ongoing maintenance.\nAccordingly, Trinity House would like to investigate the feasibility of utilising jack-up and floating assets to avoid repeated journeys to these remote locations by helicopter to mobilise personnel, equipment and tools.\nTo support this investigation, it is important to have accurate bathymetric and…",
+   "status": "",
+   "first_seen": "2026-12-18T13:11:21+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "cartographie",
+    "title_fr": "Levés bathymétriques et topographiques des phares Smalls, Eddystone et Les Hanois",
+    "summary": "Levés bathymétriques et topographiques autour de trois phares en mer pour étudier l'usage de plateformes auto-élévatrices. Attribué à Castle Surveys.",
+    "why": "Levé marin ponctuel ; signal maritime, mais sans offre Airbus directe.",
+    "industries": [
+     "maritime"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-18T13:11:21+01:00",
    "analysis_model": "claude_cli:sonnet"
   },
   {
