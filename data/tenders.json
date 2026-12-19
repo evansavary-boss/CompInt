@@ -1,47 +1,47 @@
 {
  "fx": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "rates": {
-   "USD": 1.0711,
-   "JPY": 172.65,
-   "CZK": 24.495,
-   "DKK": 7.4758,
-   "GBP": 0.83848,
-   "HUF": 365.68,
-   "PLN": 4.4565,
-   "RON": 5.3492,
-   "SEK": 11.3355,
-   "CHF": 0.9302,
+   "USD": 1.0704,
+   "JPY": 172.87,
+   "CZK": 24.5,
+   "DKK": 7.4756,
+   "GBP": 0.83648,
+   "HUF": 365.7,
+   "PLN": 4.4383,
+   "RON": 5.3497,
+   "SEK": 11.283,
+   "CHF": 0.9293,
    "ISK": 136.4,
-   "NOK": 10.76,
-   "TRY": 54.9552,
-   "AUD": 1.6631,
-   "BRL": 6.1274,
-   "CAD": 1.5465,
-   "CNY": 7.1818,
-   "HKD": 8.3904,
-   "IDR": 19759.17,
-   "ILS": 3.6033,
-   "INR": 98.864,
-   "KRW": 1440.18,
-   "MXN": 21.2684,
-   "MYR": 4.4799,
-   "NZD": 2.0071,
-   "PHP": 68.709,
-   "SGD": 1.3942,
-   "THB": 36.455,
-   "ZAR": 18.9361
+   "NOK": 10.7,
+   "TRY": 55.0372,
+   "AUD": 1.6548,
+   "BRL": 6.0752,
+   "CAD": 1.5453,
+   "CNY": 7.1757,
+   "HKD": 8.3868,
+   "IDR": 19717.36,
+   "ILS": 3.5508,
+   "INR": 98.813,
+   "KRW": 1439.74,
+   "MXN": 21.3959,
+   "MYR": 4.4807,
+   "NZD": 1.9989,
+   "PHP": 68.66,
+   "SGD": 1.3933,
+   "THB": 36.608,
+   "ZAR": 18.9676
   }
  },
- "updated_at": "2026-12-18T13:11:21+01:00",
+ "updated_at": "2026-12-19T12:39:23+01:00",
  "sources": [
   {
    "name": "TED",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "ok": true,
    "error": "",
-   "fetched": 68,
-   "kept": 59,
+   "fetched": 56,
+   "kept": 47,
    "via": "tender"
   },
   {
@@ -49,21 +49,21 @@
    "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
    "ok": true,
    "error": "",
-   "fetched": 1135,
+   "fetched": 1013,
    "kept": 7,
    "via": "tender"
   }
  ],
  "last_run": {
-  "new": 24,
+  "new": 2,
   "sources": [
    {
     "name": "TED",
     "url": "https://api.ted.europa.eu/v3/notices/search",
     "ok": true,
     "error": "",
-    "fetched": 68,
-    "kept": 59,
+    "fetched": 56,
+    "kept": 47,
     "via": "tender"
    },
    {
@@ -71,20 +71,20 @@
     "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
     "ok": true,
     "error": "",
-    "fetched": 1135,
+    "fetched": 1013,
     "kept": 7,
     "via": "tender"
    }
   ],
   "analysis": {
-   "analysed": 24,
-   "relevant": 6,
+   "analysed": 2,
+   "relevant": 1,
    "error": "",
-   "cost_usd": 0.0952
+   "cost_usd": 0.0185
   },
   "pruned": 0
  },
- "fts_synced_until": "2026-12-18T12:00:00",
+ "fts_synced_until": "2026-12-19T11:00:00",
  "tenders": [
   {
    "id": "ted:884599-2026",
@@ -1055,6 +1055,89 @@
     "fit": "moyenne"
    },
    "analysed_at": "2026-12-18T13:11:21+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07d737:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "120579-2026",
+   "notice_type": "UK6",
+   "title": "Traffic Regulation Order (TRO) Review",
+   "buyer": "Hampshire County Council",
+   "buyer_country": "GB",
+   "published": "2026-12-18",
+   "url": "https://www.find-tender.service.gov.uk/Notice/120579-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "63712700",
+    "71000000",
+    "71631480"
+   ],
+   "deadline": "",
+   "value": 248050.0,
+   "currency": "GBP",
+   "winners": [
+    "Causeway Technologies Limited"
+   ],
+   "description": "As Hampshire County Council (HCC) are the local highway authority for Hampshire, the in-house The Safer Roads and Parking team within Universal Service are responsible for producing and managing Traffic Regulation Orders (TROs). The team handle the entire statutory process, which includes legal drafting, public consultations, and final implementation.\nThe Safer Roads and Parking team have a requirement to undertake a comprehensive review of existing Traffic Regulation Orders (TRO) to evaluate the effectiveness, legality, and compliance of existing traffic restrictions. This review will be…",
+   "status": "",
+   "first_seen": "2026-12-19T12:39:23+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Révision des arrêtés de réglementation de la circulation",
+    "summary": "Révision complète des arrêtés de réglementation de la circulation existants du comté, pour en évaluer l'efficacité, la légalité et la conformité. Attribué à Causeway Technologies Limited.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-19T12:39:23+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-078b54:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "120522-2026",
+   "notice_type": "",
+   "title": "Tees Bird Mapping Project",
+   "buyer": "Natural England",
+   "buyer_country": "GB",
+   "published": "2026-12-18",
+   "url": "",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "73112000",
+    "90713000"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [
+    "Ecology Consulting"
+   ],
+   "description": "The Teesmouth & Cleveland Coast SSSI, SPA and Ramsar support assemblages of over 20K over-wintering coastal birds alongside specific SSSI & SPA qualifying bird speices. This project will produce fine scale maps and analysis of designated bird species usage of supporting habitats, FLL ands brownfield habitats. A report detailing the methods, results and discussions must be provided, along with GIS mapping layers that allows interrogation of the analysis and a short guidance document on the use of the mapping tool.",
+   "status": "",
+   "first_seen": "2026-12-19T12:39:23+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "environnement_climat",
+    "title_fr": "Cartographie de l'usage des habitats par les oiseaux côtiers, estuaire de la Tees",
+    "summary": "Cartes fines et analyse de l'usage des habitats par les oiseaux protégés de la zone Teesmouth et côte de Cleveland, avec rapport, couches SIG et guide d'utilisation. Attribué à Ecology Consulting.",
+    "why": "Besoin de cartographie environnementale local; l'imagerie pourrait servir en appui, mais le marché est écologique et déjà attribué.",
+    "industries": [
+     "foret_environnement"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-19T12:39:23+01:00",
    "analysis_model": "claude_cli:sonnet"
   },
   {
