@@ -33,15 +33,15 @@
    "ZAR": 18.9676
   }
  },
- "updated_at": "2026-12-20T12:50:46+01:00",
+ "updated_at": "2026-12-21T15:27:05+01:00",
  "sources": [
   {
    "name": "TED",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "ok": true,
    "error": "",
-   "fetched": 54,
-   "kept": 45,
+   "fetched": 68,
+   "kept": 53,
    "via": "tender"
   },
   {
@@ -49,21 +49,21 @@
    "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
    "ok": true,
    "error": "",
-   "fetched": 448,
+   "fetched": 296,
    "kept": 2,
    "via": "tender"
   }
  ],
  "last_run": {
-  "new": 0,
+  "new": 18,
   "sources": [
    {
     "name": "TED",
     "url": "https://api.ted.europa.eu/v3/notices/search",
     "ok": true,
     "error": "",
-    "fetched": 54,
-    "kept": 45,
+    "fetched": 68,
+    "kept": 53,
     "via": "tender"
    },
    {
@@ -71,21 +71,789 @@
     "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
     "ok": true,
     "error": "",
-    "fetched": 448,
+    "fetched": 296,
     "kept": 2,
     "via": "tender"
    }
   ],
   "analysis": {
-   "analysed": 0,
-   "relevant": 0,
+   "analysed": 18,
+   "relevant": 4,
    "error": "",
-   "cost_usd": null
+   "cost_usd": 0.0731
   },
   "pruned": 0
  },
- "fts_synced_until": "2026-12-20T11:00:00",
+ "fts_synced_until": "2026-12-21T14:00:00",
  "tenders": [
+  {
+   "id": "ted:889660-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "889660-2026",
+   "notice_type": "cn-standard",
+   "title": "Geodataplattform",
+   "buyer": "Huddinge kommun",
+   "buyer_country": "SE",
+   "published": "2026-12-21",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/889660-2026",
+   "cpv_label": "Logiciels et systèmes d'information",
+   "countries": [
+    "SE"
+   ],
+   "cpv": [
+    "48000000",
+    "48326000"
+   ],
+   "deadline": "2027-02-03",
+   "value": 12000000.0,
+   "currency": "SEK",
+   "winners": [],
+   "description": "Huddinge kommun inbjuder till upphandling av en Geodataplattform. Upphandlingen omfattar även Huge Bostäder AB och Huddinge Samhällsfastigheter AB",
+   "status": "",
+   "first_seen": "2026-12-21T15:27:05+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "cartographie",
+    "title_fr": "Plateforme de géodonnées pour la commune de Huddinge",
+    "summary": "Achat d'une plateforme de géodonnées pour la commune de Huddinge et ses sociétés municipales du logement et de l'immobilier.",
+    "why": "Logiciel de géodonnées, signal de marché sans offre Airbus directe.",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-21T15:27:05+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:889349-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "889349-2026",
+   "notice_type": "cn-standard",
+   "title": "Cyfryzacja materiałów państwowego zasobu geodezyjnego i kartograficznego w celu ich udostępniania” realizowana w ramach Projektu „Rozwiązania cyfrowe dla mazowieckiej administracji” (Projekt RoCy) – tura 1.",
+   "buyer": "Województwo Mazowieckie",
+   "buyer_country": "PL",
+   "published": "2026-12-21",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/889349-2026",
+   "cpv_label": "Services de bases de données",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "72320000",
+    "71222200",
+    "71222100",
+    "72314000",
+    "72310000",
+    "71354000"
+   ],
+   "deadline": "2027-01-05",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "1. Przedmiotem zamówienia jest usługa polegająca na „Cyfryzacji materiałów państwowego zasobu geodezyjnego i kartograficznego w celu ich udostępniania” realizowane w ramach Projektu „Rozwiązania cyfrowe dla mazowieckiej administracji (Projekt RoCy)”, współfinansowanego przez Unię Europejską ze środków Europejskiego Funduszu Rozwoju Regionalnego w ramach Funduszy Europejskich dla Mazowsza 20212027 – dla Powiatów: Białobrzeskiego, Gostynińskiego, Grodziskiego, Grójeckiego, Łosickiego, Ostrołęckiego, Piaseczyńskiego, Płockiego, Przasnyskiego, Radomskiego, Sierpeckiego, Sokołowskiego…",
+   "status": "",
+   "first_seen": "2026-12-21T15:27:05+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Numérisation des archives géodésiques et cartographiques, région de Mazovie (tour 1)",
+    "summary": "Numérisation de documents du fonds géodésique et cartographique de plusieurs powiats de Mazovie pour leur mise à disposition, cofinancée par le FEDER.",
+    "why": "Numérisation d'archives, pas de données d'observation.",
+    "industries": [
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-21T15:27:05+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:889308-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "889308-2026",
+   "notice_type": "cn-standard",
+   "title": "ACUERDO MARCO BASADO EN CRITERIOS DE CALIDAD TÉCNICA CON 5 EMPRESARIOS PARA LA POSTERIOR ADJUDICACIÓN DE CONTRATOS BASADOS DE SERVICIOS DE LA DIPUTACIÓN DE BARCELONA RELATIVOS A TRABAJOS DE CARTOGRAFÍA TOPOGRÁFICA LOCAL DE MUNICIPIOS DE LA PROVINCIA DE BARCELONA",
+   "buyer": "Diputación de Barcelona",
+   "buyer_country": "ES",
+   "published": "2026-12-21",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/889308-2026",
+   "cpv_label": "Services de cartographie numérique",
+   "countries": [
+    "ES"
+   ],
+   "cpv": [
+    "71354100"
+   ],
+   "deadline": "2027-02-01",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "ACUERDO MARCO BASADO EN CRITERIOS DE CALIDAD TÉCNICA CON 5 EMPRESARIOS PARA LA POSTERIOR ADJUDICACIÓN DE CONTRATOS BASADOS DE SERVICIOS DE LA DIPUTACIÓN DE BARCELONA RELATIVOS A TRABAJOS DE CARTOGRAFÍA TOPOGRÁFICA LOCAL DE MUNICIPIOS DE LA PROVINCIA DE BARCELONA",
+   "status": "",
+   "first_seen": "2026-12-21T15:27:05+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "cartographie",
+    "title_fr": "Accord-cadre de cartographie topographique locale des communes de la province de Barcelone",
+    "summary": "Accord-cadre avec 5 prestataires pour des travaux de cartographie topographique locale des communes de la province de Barcelone, attribués par marchés subséquents.",
+    "why": "Cartographie à l'échelle d'une province, pouvant s'appuyer sur de l'imagerie ou des MNT en sous-traitance.",
+    "industries": [
+     "foncier",
+     "infrastructures"
+    ],
+    "fit": "moyenne"
+   },
+   "analysed_at": "2026-12-21T15:27:05+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:888727-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "888727-2026",
+   "notice_type": "cn-standard",
+   "title": "Wykonanie dokumentacji projektowej dla zadania pn.: „Zapewnienie bezpieczeństwa powodziowego powiatu kędzierzyńsko-kozielskiego poprzez budowę, rozbudowę i modernizację obwałowań rzeki Odry na odcinku od m. Dziergowice do m. Kędzierzyn-Koźle – prace przygotowawcze”",
+   "buyer": "Państwowe Gospodarstwo Wodne Wody Polskie",
+   "buyer_country": "PL",
+   "published": "2026-12-21",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/888727-2026",
+   "cpv_label": "Services de conception technique pour la construction d'ouvrages de génie civil",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71322000",
+    "71352000",
+    "71354000",
+    "71355000",
+    "71351900",
+    "71313000"
+   ],
+   "deadline": "2027-01-15",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Przedmiotem zamówienia jest usługa polegająca na wykonaniu dokumentacji projektowej dla Zadania pn.: „Zapewnienie bezpieczeństwa powodziowego powiatu kędzierzyńsko-kozielskiego poprzez budowę, rozbudowę i modernizację obwałowań rzeki Odry na odcinku od m. Dziergowice do m. Kędzierzyn-Koźle – prace przygotowawcze” (dalej jako „Zadanie”) wraz z uzyskaniem wszystkich niezbędnych opinii/uzgodnień/pozwoleń/decyzji oraz pełnieniem nadzoru autorskiego, umożliwiających wykonanie na jej podstawie robót budowlanych. Zakres inwestycji obejmuje zaprojektowanie prawostronnego obwałowania celem pełnego…",
+   "status": "",
+   "first_seen": "2026-12-21T15:27:05+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Études de conception des digues de l'Odre, Dziergowice – Kędzierzyn-Koźle",
+    "summary": "Documentation de conception pour construire, étendre et moderniser les digues de l'Odre contre les crues, avec autorisations et suivi d'exécution.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-21T15:27:05+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:888542-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "888542-2026",
+   "notice_type": "cn-standard",
+   "title": "Dostawa i wdrożenie zaawansowanej platformy do kompleksowego zarządzania siecią wodociągową w Łowiczu",
+   "buyer": "ZAKŁAD USŁUG KOMUNALNYCH W ŁOWICZU",
+   "buyer_country": "PL",
+   "published": "2026-12-21",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/888542-2026",
+   "cpv_label": "Logiciels et systèmes d'information",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "48000000",
+    "72263000",
+    "72227000",
+    "38221000"
+   ],
+   "deadline": "2026-12-29",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Przedmiotem zamówienia jest dostawa i wdrożenie zintegrowanej Platformy do monitorowania, analizy i zarządzania siecią wodociągową miasta Łowicz, która zapewni bardziej wydajne gospodarowanie wodą, ograniczenie strat wody oraz usprawnienie eksploatacji, planowania rozwoju i obsługi odbiorców. zgodnie z wymaganiami opisanymi w Opisie Przedmiotu Zamówienia",
+   "status": "",
+   "first_seen": "2026-12-21T15:27:05+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Plateforme de gestion du réseau d'eau potable de Łowicz",
+    "summary": "Fourniture et déploiement d'une plateforme de suivi, d'analyse et de gestion du réseau d'eau de Łowicz, pour réduire les pertes d'eau.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-21T15:27:05+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:888516-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "888516-2026",
+   "notice_type": "cn-standard",
+   "title": "Wykonanie strategicznej mapy hałasu m.st. Warszawy (dalej SMH #2027)",
+   "buyer": "Miasto Stołeczne Warszawa",
+   "buyer_country": "PL",
+   "published": "2026-12-21",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/888516-2026",
+   "cpv_label": "Services d'établissement de cartes",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71354000"
+   ],
+   "deadline": "2027-01-18",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Przedmiotem zamówienia jest wykonanie Strategicznej mapy hałasu m.st. Warszawy 2027. Przedmiot zamówienia określony został we wzorze umowy z załącznikami, stanowiący Załącznik nr 1 do Opisu Potrzeb i Wymagań (OPW). OPW stanowi zestaw założeń Zamawiającego. Założenia będą podlegały negocjacjom i mogą ulec zmianom w toku negocjacji. Ostateczny zakres zamówienia zostanie określony w Specyfikacji Warunków Zamówienia (dalej: SWZ), w tym w projektowanych postanowieniach umowy. Minimalne wymagania dot. OPZ lub realizacji zamówienia niepodlegające negocjacjom, które muszą spełniać wszystkie oferty…",
+   "status": "",
+   "first_seen": "2026-12-21T15:27:05+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "environnement_climat",
+    "title_fr": "Carte stratégique du bruit de Varsovie 2027",
+    "summary": "Réalisation de la carte stratégique du bruit de la ville de Varsovie pour 2027, dans une procédure avec négociation des exigences.",
+    "why": "Cartographie environnementale urbaine, où des données géographiques peuvent servir en sous-traitance.",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "moyenne"
+   },
+   "analysed_at": "2026-12-21T15:27:05+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:887718-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "887718-2026",
+   "notice_type": "cn-standard",
+   "title": "Inwentaryzacja geodezyjna gazociągów znajdujących się na terenie działania Oddziału Poznań Operatora Gazociągów Przesyłowych GAZ-SYSTEM S.A.",
+   "buyer": "Operator Gazociągów Przesyłowych GAZ-SYSTEM S.A.",
+   "buyer_country": "PL",
+   "published": "2026-12-21",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/887718-2026",
+   "cpv_label": "Services d'arpentage",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71355000",
+    "71354000"
+   ],
+   "deadline": "2027-01-28",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "1. Przedmiotem Zamówienia jest: Inwentaryzacja geodezyjna gazociągów znajdujących się na terenie działania Oddziału Poznań Operatora Gazociągów Przesyłowych GAZ-SYSTEM S.A. 2. Szczegółowy opis przedmiotu Zamówienia zawiera Załącznik nr 1 do SWZ - Opis przedmiotu Zamówienia oraz Załącznik nr 2 do SWZ – wzór umowy.",
+   "status": "",
+   "first_seen": "2026-12-21T15:27:05+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Inventaire géodésique des gazoducs, région de Poznań, GAZ-SYSTEM",
+    "summary": "Relevés géodésiques d'inventaire des gazoducs sur la zone de l'agence de Poznań du gestionnaire GAZ-SYSTEM.",
+    "why": "Relevé au sol, hors périmètre.",
+    "industries": [
+     "ogme"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-21T15:27:05+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:887632-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "887632-2026",
+   "notice_type": "can-standard",
+   "title": "A02 INSB Obj.G16 St.Andrä - Donnersbergt. - 38. Abruf_RV Los 5 - Erhebung und Erstellung Leitungsinformationssystem Flüssigkeiten der ASFINAG 2023ff",
+   "buyer": "Autobahnen- und Schnellstraßen- Finanzierungs-Aktiengesellschaft",
+   "buyer_country": "AT",
+   "published": "2026-12-21",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/887632-2026",
+   "cpv_label": "Services d'inspection des égouts",
+   "countries": [
+    "AT"
+   ],
+   "cpv": [
+    "90491000",
+    "90470000",
+    "72314000",
+    "71354100",
+    "71250000"
+   ],
+   "deadline": "",
+   "value": 5171503.2,
+   "currency": "EUR",
+   "winners": [
+    "Kalcher Kanaltechnik GmbH",
+    "Soljoy GmbH"
+   ],
+   "description": "Für die geplante Umsetzung des Projekts \"A02 INSB Obj.G16 St.Andrä - Donnersbergt.\" ist die Erhebung, Verortung, Spülung, Inspektion, Dichtheitsprüfung, Bewertung und Datenbankerstellung des ASFINAG Abwassersystems erforderlich.",
+   "status": "",
+   "first_seen": "2026-12-21T15:27:05+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Relevé et base de données du réseau d'assainissement ASFINAG, A02 Sankt Andrä",
+    "summary": "Attribution à Kalcher Kanaltechnik et Soljoy du relevé, de l'inspection et de la base de données du réseau d'eaux usées de l'ASFINAG sur l'A02.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-21T15:27:05+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:887240-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "887240-2026",
+   "notice_type": "can-standard",
+   "title": "Opracowanie Studium korytarzowego i Studium techniczno-ekonomiczno-środowiskowego z elementami Koncepcji programowej wraz z materiałami do uzyskania decyzji o środowiskowych uwarunkowaniach (...).",
+   "buyer": "Generalna Dyrekcja Dróg Krajowych i Autostrad Oddział w Łodzi",
+   "buyer_country": "PL",
+   "published": "2026-12-21",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/887240-2026",
+   "cpv_label": "Services d'architecture, services de construction, services d'ingénierie et services d'inspection",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71000000",
+    "71242000",
+    "71250000",
+    "71320000",
+    "71332000",
+    "71354000"
+   ],
+   "deadline": "",
+   "value": 3150000.0,
+   "currency": "PLN",
+   "winners": [
+    "IVIA S.A."
+   ],
+   "description": "Pełna nazwa zamówienia brzmi: opracowanie studium korytarzowego i studium techniczno-ekonomiczno-środowiskowego z elementami koncepcji programowej wraz z materiałami do uzyskania decyzji o środowiskowych uwarunkowaniach dla zadania „Budowa obwodnicy Wielunia w ciągu drogi krajowej nr 45”.",
+   "status": "",
+   "first_seen": "2026-12-21T15:27:05+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Études de corridor et technico-environnementales, contournement de Wieluń (DK 45)",
+    "summary": "Attribution à IVIA S.A. des études de corridor et technico-économiques-environnementales pour le contournement de Wieluń sur la route nationale 45.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-21T15:27:05+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:886175-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "886175-2026",
+   "notice_type": "cn-standard",
+   "title": "Vectorisation de plans pour alimentation d'une base de données graphique à partir de plans fournis",
+   "buyer": "GIE Expertise et support-CDC HABITAT",
+   "buyer_country": "FR",
+   "published": "2026-12-21",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/886175-2026",
+   "cpv_label": "Services de cartographie numérique",
+   "countries": [
+    "FR"
+   ],
+   "cpv": [
+    "71354100"
+   ],
+   "deadline": "2027-01-27",
+   "value": 2700000.0,
+   "currency": "EUR",
+   "winners": [],
+   "description": "Accord-cadre à bons de commande portant sur la vectorisation de plans de masse, de plans parcellaires, de plans de bâtiments, d'étages et logements en vue de l'alimentation du SITP du Groupe CDC Habitat dans ses différentes versions (SITP 1, SITP 2, SITP 3).",
+   "status": "",
+   "first_seen": "2026-12-21T15:27:05+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Vectorisation de plans pour alimenter la base graphique du SITP de CDC Habitat",
+    "summary": "Accord-cadre à bons de commande pour vectoriser des plans de masse, parcellaires, de bâtiments et de logements afin d'alimenter le système d'information patrimonial de CDC Habitat.",
+    "why": "Numérisation de plans à l'échelle du bâtiment, hors offre Airbus.",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-21T15:27:05+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:886162-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "886162-2026",
+   "notice_type": "can-standard",
+   "title": "Nekilnojamojo turto objektų kadastrinių matavimų, apskaitos ir įkainojimo paslaugos - 52 Konkretus pirkimas",
+   "buyer": "VšĮ Vilniaus pirkimų agentūra",
+   "buyer_country": "LT",
+   "published": "2026-12-21",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/886162-2026",
+   "cpv_label": "Services cadastraux",
+   "countries": [
+    "LT"
+   ],
+   "cpv": [
+    "71354300"
+   ],
+   "deadline": "",
+   "value": 290.0,
+   "currency": "EUR",
+   "winners": [
+    "Valstybės įmonė Registrų centras"
+   ],
+   "description": "Kviečiame pateikti pasiūlymą Nekilnojamojo turto objektų kadastrinių matavimų, apskaitos ir įkainojimo paslaugos - 52 Konkretus pirkimas pirkime (toliau – pirkimas). Informacija apie pirkimą pateikta pirkimo dokumentuose.",
+   "status": "",
+   "first_seen": "2026-12-21T15:27:05+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Mesures cadastrales, comptabilité et évaluation de biens immobiliers (marché spécifique 52)",
+    "summary": "Attribution d'un marché spécifique de mesures cadastrales et d'évaluation de biens immobiliers, remporté par le Centre des registres.",
+    "why": "",
+    "industries": [
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-21T15:27:05+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:885854-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "885854-2026",
+   "notice_type": "cn-standard",
+   "title": "Provision Of Mobile Transit Application for Journey Planning and Real Time Passenger Information",
+   "buyer": "National Transport Authority_1149",
+   "buyer_country": "IE",
+   "published": "2026-12-21",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/885854-2026",
+   "cpv_label": "Services d'implémentation de logiciels",
+   "countries": [
+    "IE"
+   ],
+   "cpv": [
+    "72263000",
+    "48813200",
+    "48813000",
+    "48100000",
+    "72267000",
+    "72261000",
+    "48326000",
+    "48326100"
+   ],
+   "deadline": "2027-02-03",
+   "value": 3700000.0,
+   "currency": "EUR",
+   "winners": [],
+   "description": "Provision, configuration, branding, implementation, maintenance and support of a real time passenger information and journey planning app. The solution will be branded in accordance with NTA's Transport for Ireland (TFI) Brand Guidelines. NTA's objective is to procure an established, market-proven solution that can be rapidly rebranded and deployed with minimal custom development, rather than the development of a bespoke application. Tenderers must therefore demonstrate substantial experience in delivering comparable transport applications and provide evidence that their existing product…",
+   "status": "",
+   "first_seen": "2026-12-21T15:27:05+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Application mobile d'information voyageurs en temps réel et de calcul d'itinéraire",
+    "summary": "Fourniture, paramétrage et maintenance d'une application mobile de planification de trajets et d'information voyageurs en temps réel pour l'autorité irlandaise des transports.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-21T15:27:05+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:885706-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "885706-2026",
+   "notice_type": "cn-standard",
+   "title": "Modernizacja ewidencji gruntów i budynków – 2 Części",
+   "buyer": "Powiat Zawierciański - Starostwo Powiatowe w Zawierciu",
+   "buyer_country": "PL",
+   "published": "2026-12-21",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/885706-2026",
+   "cpv_label": "Services cadastraux",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71354300",
+    "71355000"
+   ],
+   "deadline": "2027-01-18",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Przedmiotem zamówienia przeprowadzenie modernizacji ewidencji gruntów i budynków dla sześciu (6) obrębów ewidencyjnych w powiecie zawierciańskim, w trybie ustawy z dnia 17 maja 1989 r. Prawo geodezyjne i kartograficzne oraz zgodnie z przepisami rozporządzenia Ministra Rozwoju, Pracy i Technologii z dnia 27 lipca 2021 r. w sprawie ewidencji gruntów i budynków. Osiągnięcie zakładanego celu pracy pozwoli na podniesienie jakości danych w ewidencji gruntów i budynków, jak również pozwoli na usprawnienie procesu prowadzenia, obsługi i udostępniania ewidencji gruntów i budynków w postaci zbiorów…",
+   "status": "",
+   "first_seen": "2026-12-21T15:27:05+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Modernisation du cadastre des terrains et bâtiments, powiat de Zawiercie (2 lots)",
+    "summary": "Modernisation du registre des terrains et bâtiments pour six secteurs cadastraux du powiat de Zawiercie, en 2 lots.",
+    "why": "Cadastre parcellaire, hors périmètre.",
+    "industries": [
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-21T15:27:05+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:885483-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "885483-2026",
+   "notice_type": "cn-standard",
+   "title": "Opracowanie dokumentacji projektowej dla zadania pn.: „Budowa drogi dla pieszych i rowerów w ciągu DK 83 na odc. Charłupia Mała - Sieradz wraz z rozbiórką i budową nowego obiektu mostowego na rz. Myja”.",
+   "buyer": "Generalna Dyrekcja Dróg Krajowych i Autostrad",
+   "buyer_country": "PL",
+   "published": "2026-12-21",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/885483-2026",
+   "cpv_label": "Services d'architecture, services de construction, services d'ingénierie et services d'inspection",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71000000",
+    "71242000",
+    "71250000",
+    "71320000",
+    "71332000",
+    "71354000",
+    "71248000"
+   ],
+   "deadline": "2026-12-30",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Zamówienie obejmuje wykonanie: mapy do celów projektowych, projektu budowlanego i wykonawczego, badań i opracowań geologicznych oraz geotechnicznych, materiałów do wniosku o zezwolenie na realizacji inwestycji drogowej (ZRID) oraz dokumentacji przetargowej (STWiORB, przedmiarów robót, kosztorysów ofertowych i kosztorysu inwestorskiego). Zamówienie ponadto obejmuje opracowanie i przygotowanie odpowiedzi na pytania oferentów i dokonywanie ewentualnych modyfikacji opracowanych dokumentów w okresie trwania postępowania przetargowego na realizację robót budowlanych i w okresie rękojmi za wady dla…",
+   "status": "",
+   "first_seen": "2026-12-21T15:27:05+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Études de conception d'une voie piétons-cyclistes le long de la DK 83, Charłupia Mała – Sieradz",
+    "summary": "Études de conception d'une piste piétons et vélos et d'un nouveau pont sur la Myja, incluant carte pour la conception, études géotechniques et dossier d'appel d'offres.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-21T15:27:05+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:885340-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "885340-2026",
+   "notice_type": "cn-standard",
+   "title": "Projekt i budowa drogi ekspresowej S12 odcinek węzeł Wieniawa (bez węzła) - węzeł Radom Południe (z węzłem)",
+   "buyer": "Generalna Dyrekcja Dróg Krajowych i Autostrad",
+   "buyer_country": "PL",
+   "published": "2026-12-21",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/885340-2026",
+   "cpv_label": "Travaux de construction",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "45000000",
+    "45100000",
+    "45110000",
+    "45120000",
+    "45200000",
+    "45210000",
+    "45220000",
+    "45230000",
+    "45260000",
+    "45300000",
+    "45310000",
+    "45320000",
+    "45330000",
+    "45340000",
+    "45400000",
+    "71000000",
+    "71313450",
+    "71351910",
+    "71351914",
+    "71354000",
+    "71420000"
+   ],
+   "deadline": "2027-03-15",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Zamówienie obejmuje w szczególności: 1) Zaprojektowanie i budowę drogi ekspresowej S12 na odcinku od węzła Wieniawa (bez węzła) do węzła Radom Południe ( z węzłem ) na odcinku od około km 29+107 (zgodnie z kilometrażem decyzji o środowiskowych uwarunkowaniach z dn. 10 stycznia 2023 r. zn. DOOŚ-WDŚOO.420.78.2021.KN.25) do km około 1+080 (zgodnie z kilometrażem decyzji o środowiskowych uwarunkowaniach z dn. 19 listopada 2024 r. zn. WOOŚ-II.420.70.2021.MBR.83) do granicy działki drogi gminnej DG3506603W o przekroju 2 jezdni o dwóch pasach ruchu i pasie awaryjnym, wraz z obiektami inżynierskimi…",
+   "status": "",
+   "first_seen": "2026-12-21T15:27:05+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Conception et construction de la voie express S12, Wieniawa – Radom Sud",
+    "summary": "Conception et construction d'une voie express S12 entre l'échangeur de Wieniawa et celui de Radom Południe, avec ouvrages d'art. Marché de travaux.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-21T15:27:05+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:884970-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "884970-2026",
+   "notice_type": "cn-standard",
+   "title": "Servicii de intocmire documentatii cadastrale si rapoarte de evaluare in vederea dobândirii prin expropriere/transfer rest imobile de expropriat pentru gropile de imprumut si mutarile de utilitati necesare realizarii obiectivului de investitie “Drum de mare viteza Ploiesti – Buzau- Focsani-Bacau – Pascani” -Tronson Buzau – Focsani",
+   "buyer": "COMPANIA NATIONALA DE ADMINISTRARE A INFRASTRUCTURII RUTIERE S.A.",
+   "buyer_country": "RO",
+   "published": "2026-12-21",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/884970-2026",
+   "cpv_label": "Services cadastraux",
+   "countries": [
+    "RO"
+   ],
+   "cpv": [
+    "71354300",
+    "79419000"
+   ],
+   "deadline": "2027-02-02",
+   "value": 2940000.0,
+   "currency": "RON",
+   "winners": [],
+   "description": "Obiectul acestui contract il reprezinta intocmirea documentatiilor cadastrale si a rapoartlore de evaluare in vederea dobândirii prin expropriere/transfer rest imobile de expropriat pentru gropile de imprumut si mutarile de utilitati necesare realizarii obiectivului de investitie “Drum de mare viteza Ploiesti – Buzau- Focsani-Bacau – Pascani” -Tronson Buzau – Focsani, in conformitate cu prevederile Caietului de Sarcini si ale legislatiei in domeniu. In conformitate cu prevederile art. 160 alin. (1) din Legea nr. 98/2016 cu modificarile si completarile ulterioare, termenul limita pana la care…",
+   "status": "",
+   "first_seen": "2026-12-21T15:27:05+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Documentations cadastrales et rapports d'évaluation pour expropriations, route Buzau–Focsani",
+    "summary": "Documentation cadastrale et rapports d'évaluation pour l'expropriation de terrains liés à la voie rapide Ploiesti–Buzau–Focsani–Bacau–Pascani, tronçon Buzau–Focsani.",
+    "why": "",
+    "industries": [
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-21T15:27:05+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07d7c8:open",
+   "source": "fts",
+   "kind": "open",
+   "notice": "120880-2026",
+   "notice_type": "UK4",
+   "title": "North Northamptonshire Local Plan - Urban Capacity Study",
+   "buyer": "North Northamptonshire Council",
+   "buyer_country": "GB",
+   "published": "2026-12-21",
+   "url": "https://www.find-tender.service.gov.uk/Notice/120880-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "71410000"
+   ],
+   "deadline": "2027-01-22",
+   "value": 80000.0,
+   "currency": "GBP",
+   "winners": [],
+   "description": "North Northamptonshire Council  is reviewing and replacing its strategic planning policies, set out in the adopted Joint Core Strategy and Part 2 Local Plans, through its Unitary-wide North Northamptonshire Local Plan.   \nAs part of the evidence base, the Council is seeking to commission an Urban Capacity and Delivery Study to assess the development potential for future housing sites across the Plan area by providing an understanding of the capacity of its urban areas (Growth Towns and Market Towns) alongside other key settlements to help meet the housing needs up to 2045. This work will…",
+   "status": "",
+   "first_seen": "2026-12-21T15:27:05+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Étude de capacité urbaine pour le plan local de North Northamptonshire",
+    "summary": "Étude de capacité urbaine et de réalisation de logements jusqu'en 2045, pour appuyer le plan local de North Northamptonshire.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-21T15:27:05+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07d76b:open",
+   "source": "fts",
+   "kind": "open",
+   "notice": "120683-2026",
+   "notice_type": "UK4",
+   "title": "Corporate Geographic Information System (GIS)",
+   "buyer": "Oxford City Council",
+   "buyer_country": "GB",
+   "published": "2026-12-21",
+   "url": "https://www.find-tender.service.gov.uk/Notice/120683-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "38221000",
+    "48000000",
+    "48326000",
+    "48326100",
+    "72000000",
+    "72261000",
+    "72263000",
+    "72267000",
+    "72311100",
+    "72322000"
+   ],
+   "deadline": "2027-01-28",
+   "value": 263997.0,
+   "currency": "GBP",
+   "winners": [],
+   "description": "The Council requires a corporate GIS solution to support spatial data creation, management, analysis, integration, publishing and collaboration. The solution must be capable of supporting current service requirements and future organisational change, including collaboration and data sharing with other councils in the context of Local Government Reorganisation (LGR).",
+   "status": "",
+   "first_seen": "2026-12-21T15:27:05+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "cartographie",
+    "title_fr": "Système d'information géographique d'entreprise pour Oxford City Council",
+    "summary": "Solution SIG pour créer, gérer, analyser et publier des données spatiales, avec partage entre collectivités dans le cadre de la réorganisation locale.",
+    "why": "Logiciel SIG, sans offre Airbus directe.",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-21T15:27:05+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
   {
    "id": "ted:884599-2026",
    "source": "ted",
