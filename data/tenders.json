@@ -1,47 +1,47 @@
 {
  "fx": {
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "rates": {
-   "USD": 1.0704,
-   "JPY": 172.87,
-   "CZK": 24.5,
-   "DKK": 7.4756,
-   "GBP": 0.83648,
-   "HUF": 365.7,
-   "PLN": 4.4383,
-   "RON": 5.3497,
-   "SEK": 11.283,
-   "CHF": 0.9293,
-   "ISK": 136.4,
-   "NOK": 10.7,
-   "TRY": 55.0372,
-   "AUD": 1.6548,
-   "BRL": 6.0752,
-   "CAD": 1.5453,
-   "CNY": 7.1757,
-   "HKD": 8.3868,
-   "IDR": 19717.36,
-   "ILS": 3.5508,
-   "INR": 98.813,
-   "KRW": 1439.74,
-   "MXN": 21.3959,
-   "MYR": 4.4807,
-   "NZD": 1.9989,
-   "PHP": 68.66,
-   "SGD": 1.3933,
-   "THB": 36.608,
-   "ZAR": 18.9676
+   "USD": 1.0707,
+   "JPY": 173.05,
+   "CZK": 24.491,
+   "DKK": 7.4757,
+   "GBP": 0.83743,
+   "HUF": 365.4,
+   "PLN": 4.4253,
+   "RON": 5.3488,
+   "SEK": 11.2465,
+   "CHF": 0.9277,
+   "ISK": 136.3,
+   "NOK": 10.6535,
+   "TRY": 55.0748,
+   "AUD": 1.6517,
+   "BRL": 6.0768,
+   "CAD": 1.5431,
+   "CNY": 7.1782,
+   "HKD": 8.384,
+   "IDR": 19679.73,
+   "ILS": 3.5601,
+   "INR": 98.906,
+   "KRW": 1427.52,
+   "MXN": 21.3899,
+   "MYR": 4.483,
+   "NZD": 1.9953,
+   "PHP": 68.824,
+   "SGD": 1.3934,
+   "THB": 36.586,
+   "ZAR": 18.9817
   }
  },
- "updated_at": "2026-12-21T15:27:05+01:00",
+ "updated_at": "2026-12-22T14:42:02+01:00",
  "sources": [
   {
    "name": "TED",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "ok": true,
    "error": "",
-   "fetched": 68,
-   "kept": 53,
+   "fetched": 66,
+   "kept": 50,
    "via": "tender"
   },
   {
@@ -49,21 +49,21 @@
    "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
    "ok": true,
    "error": "",
-   "fetched": 296,
-   "kept": 2,
+   "fetched": 747,
+   "kept": 8,
    "via": "tender"
   }
  ],
  "last_run": {
-  "new": 18,
+  "new": 17,
   "sources": [
    {
     "name": "TED",
     "url": "https://api.ted.europa.eu/v3/notices/search",
     "ok": true,
     "error": "",
-    "fetched": 68,
-    "kept": 53,
+    "fetched": 66,
+    "kept": 50,
     "via": "tender"
    },
    {
@@ -71,21 +71,859 @@
     "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
     "ok": true,
     "error": "",
-    "fetched": 296,
-    "kept": 2,
+    "fetched": 747,
+    "kept": 8,
     "via": "tender"
    }
   ],
   "analysis": {
-   "analysed": 18,
-   "relevant": 4,
+   "analysed": 17,
+   "relevant": 5,
    "error": "",
-   "cost_usd": 0.0731
+   "cost_usd": 0.0711
   },
   "pruned": 0
  },
- "fts_synced_until": "2026-12-21T14:00:00",
+ "fts_synced_until": "2026-12-22T13:00:00",
  "tenders": [
+  {
+   "id": "ted:894362-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "894362-2026",
+   "notice_type": "can-standard",
+   "title": "Opracowanie dokumentacji i wykonanie robót budowlanych dla linii 110kV relacji Leśniów – Przylep, Przylep – Krośnieńska, Łużycka – Braniborska",
+   "buyer": "ENEA Operator sp. z o.o.",
+   "buyer_country": "PL",
+   "published": "2026-12-22",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/894362-2026",
+   "cpv_label": "Travaux de construction",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "45000000",
+    "45100000",
+    "45112000",
+    "45200000",
+    "45220000",
+    "45222000",
+    "45223000",
+    "45230000",
+    "45231000",
+    "45232000",
+    "45233000",
+    "45236000",
+    "45300000",
+    "45310000",
+    "45311000",
+    "45314000",
+    "45316000",
+    "45317000",
+    "45400000",
+    "45440000",
+    "45442000",
+    "45450000",
+    "45500000",
+    "45510000",
+    "45520000",
+    "71000000",
+    "71200000",
+    "71220000",
+    "71300000",
+    "71310000",
+    "71320000",
+    "71330000",
+    "71340000",
+    "71350000",
+    "71351000",
+    "71353000",
+    "71354000",
+    "71355000",
+    "71356000",
+    "71400000",
+    "71410000",
+    "71420000",
+    "71500000",
+    "71510000",
+    "71520000",
+    "71530000",
+    "71540000",
+    "45113000"
+   ],
+   "deadline": "",
+   "value": 19738000.0,
+   "currency": "PLN",
+   "winners": [
+    "ENPROM Sp. z o.o."
+   ],
+   "description": "Przedmiotem zamówienia jest przebudowanie napowietrznej linii elektroenergetycznej 110 kV relacji GPZ Leśniów – Przylep, Przylep – Krośnieńska, Łużycka – Braniborska w zakresie umożliwiającym pracę linii przy temperaturze przewodów fazowych +80°C. Zakres przebudowy, tj. wykonania prac dostosowawczych umożliwiających pracę linii przy temperaturze przewodów fazowych +80°C. W celu realizacji prac należy uzyskać wszystkie wymagane obowiązującymi przepisami prawa opinie, uzgodnienia, zgody, decyzje, pozwolenia, zgłoszenia itp. Całość prac należy wykonać zgodnie ze Specyfikacją Warunków Zamówienia…",
+   "status": "",
+   "first_seen": "2026-12-22T14:42:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Études et travaux d'adaptation de lignes électriques 110 kV",
+    "summary": "ENEA Operator attribue à ENPROM les études et travaux permettant à des lignes aériennes 110 kV de fonctionner à plus haute température.",
+    "why": "",
+    "industries": [
+     "ogme",
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-22T14:42:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:894328-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "894328-2026",
+   "notice_type": "cn-standard",
+   "title": "Servicios para la creación del gemelo digital de la red de carreteras de la comunidad de Madrid",
+   "buyer": "Comunidad de Madrid. Consejería de Vivienda, Transportes e Infraestructuras",
+   "buyer_country": "ES",
+   "published": "2026-12-22",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/894328-2026",
+   "cpv_label": "Services de conseil en génie civil",
+   "countries": [
+    "ES"
+   ],
+   "cpv": [
+    "71311000",
+    "72230000",
+    "72310000",
+    "71354100"
+   ],
+   "deadline": "2027-02-01",
+   "value": 1548523.46,
+   "currency": "EUR",
+   "winners": [],
+   "description": "El presente contrato tiene por objeto la obtención, estructuración y digitalización de la información geométrica y territorial de la Red de Carreteras de la Comunidad de Madrid, con la finalidad de desarrollar un Gemelo Digital integral y georreferenciado de la infraestructura viaria autonómica. Los trabajos comprenderán la captura y procesamiento de información mediante tecnologías de Mobile Mapping System (MMS), imágenes georreferenciadas y datos LiDAR, así como la revisión y digitalización de ejes, la generación de modelos digitales y la obtención del inventario geométrico y funcional de…",
+   "status": "",
+   "first_seen": "2026-12-22T14:42:02+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "cartographie",
+    "title_fr": "Jumeau numérique du réseau routier de la Communauté de Madrid",
+    "summary": "La Communauté de Madrid fait relever et numériser son réseau routier (cartographie mobile, images géoréférencées, LiDAR) pour créer un jumeau numérique.",
+    "why": "Signal de marché sur les jumeaux numériques d'infrastructures ; la collecte est surtout terrestre.",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-22T14:42:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:893698-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "893698-2026",
+   "notice_type": "cn-standard",
+   "title": "MI-CFT26-047 E. coli testing services to the Marine Institute",
+   "buyer": "Marine Institute_1141",
+   "buyer_country": "IE",
+   "published": "2026-12-22",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/893698-2026",
+   "cpv_label": "Services de recherche marine",
+   "countries": [
+    "IE"
+   ],
+   "cpv": [
+    "73112000",
+    "79311300",
+    "85111820",
+    "71354500",
+    "98361000",
+    "98360000",
+    "98362100",
+    "77830000",
+    "90711300",
+    "71620000"
+   ],
+   "deadline": "2027-02-01",
+   "value": 215000.0,
+   "currency": "EUR",
+   "winners": [],
+   "description": "The Marine Institute invites tenders to this request for tenders from economic operators for the provision of services for the testing of shellfish from Irish production sites for E. coli using a standard 5 tube 3 dilution most probable number method (ISO 16649-3) in accordance with Regulation (EC) 627/2019. This competition will be divided into three (03) Lots. Each Lot will result in a separate contract. The Marine Institute requires analytical services providing testing of shellfish for E. coli in 3 discrete geographic regions which correspond to the 3 lots. The numbers of samples to be…",
+   "status": "",
+   "first_seen": "2026-12-22T14:42:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Analyses d'E. coli dans les coquillages",
+    "summary": "Le Marine Institute irlandais achète, en trois lots régionaux, des analyses d'E. coli sur les coquillages des sites de production irlandais.",
+    "why": "",
+    "industries": [
+     "maritime"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-22T14:42:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:893564-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "893564-2026",
+   "notice_type": "cn-standard",
+   "title": "\"Rozbudowa Koszalińskiej Sieci Rowerowej\" - etap I: Zadanie nr 4: Jamno etap I odcinek wzdłuż ul. Jamneńskiej od ul. Filtrowej do ul. Koszalińskiej; Zadanie nr 5: Jamno etap II odcinek wzdłuż ul. Północnej i Starowiejskiej. \"Rozbudowa Koszalińskiej Sieci Rowerowej\" - etap II: Zadanie nr 6: ul. Koszalińska - w formule \"zaprojektuj i wybuduj\"",
+   "buyer": "ZARZĄD DRÓG I TRANSPORTU W KOSZALINIE",
+   "buyer_country": "PL",
+   "published": "2026-12-22",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/893564-2026",
+   "cpv_label": "Travaux de construction de pipelines, de lignes de communication et d'énergie, d'autoroutes, de routes, d'aérodromes et de voies ferrées; travaux de nivelage",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "45230000",
+    "71320000",
+    "45100000",
+    "45200000",
+    "71300000",
+    "71200000",
+    "71500000",
+    "45110000",
+    "71240000",
+    "71330000",
+    "71350000",
+    "71510000",
+    "45111000",
+    "45112000",
+    "45231000",
+    "45233000",
+    "71242000",
+    "71248000",
+    "71332000",
+    "71335000",
+    "71354000"
+   ],
+   "deadline": "2027-02-02",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "1. Przedmiotem zamówienia jest wykonanie robót budowlanych w formule „zaprojektuj i wybuduj”: Rozbudowa Koszalińskiej Sieci Rowerowej – etap I: Zadanie nr 4: Jamno etap I odcinek wzdłuż ul. Jamneńskiej od ul. Filtrowej do ul. Koszalińskiej Zadanie nr 5: Jamno etap II odcinek wzdłuż ul. Północnej i Starowiejskiej Rozbudowa Koszalińskiej Sieci Rowerowej – etap II: Zadanie nr 6: ul. Koszalińska 2. Przedmiot zamówienia obejmuje w szczególności: Zadanie nr 4: Przedmiotem zamówienia jest wykonanie robót budowlanych w ramach zadania: „Rozbudowa Koszalińskiej Sieci Rowerowej – etap I: Zadanie nr 4…",
+   "status": "",
+   "first_seen": "2026-12-22T14:42:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Conception-réalisation de l'extension du réseau cyclable de Koszalin",
+    "summary": "La direction des routes de Koszalin achète les études et travaux de nouveaux tronçons cyclables.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-22T14:42:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:893315-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "893315-2026",
+   "notice_type": "cn-standard",
+   "title": "Budowa drogi dojazdowej z osiedla Kliny do stacji SKA w Opatkowicach - zamówienie w formule zaprojektuj i wybuduj",
+   "buyer": "Zarząd Inwestycji Miejskich w Krakowie",
+   "buyer_country": "PL",
+   "published": "2026-12-22",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/893315-2026",
+   "cpv_label": "Travaux de construction de routes",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "45233120",
+    "45233140",
+    "45233130",
+    "45233220",
+    "45233252",
+    "71320000",
+    "71322000",
+    "45100000",
+    "45111200",
+    "45233260",
+    "71500000",
+    "71354000",
+    "45233290",
+    "45232150",
+    "45230000",
+    "45233000"
+   ],
+   "deadline": "2027-01-11",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "1. Przedmiotem zamówienia jest opracowanie dokumentacji projektowej oraz wykonanie robót budowlanych obejmujących budowę drogi dojazdowej z osiedla Kliny do stacji SKA w Opatkowicach (zwany dalej „Przedmiotem zamówienia”),w podziale na zadania: 1) Zadanie 1 (realizowane przez Zamawiającego 1):budowa drogi dojazdowej z osiedla Kliny do stacji SKA w Opatkowicach wraz z niezbędną infrastrukturą techniczną, miejscami postojowymi i pętlą autobusową. 2) Zadanie 2 (realizowane przez Zamawiającego 2): budowa magistrali oraz sieci wodociągowej w ramach zadania pn. „Budowa drogi dojazdowej z osiedla…",
+   "status": "",
+   "first_seen": "2026-12-22T14:42:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Conception-réalisation d'une route d'accès à une gare à Cracovie",
+    "summary": "Cracovie achète les études et les travaux d'une route d'accès à la station ferroviaire d'Opatkowice et d'un réseau d'eau.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-22T14:42:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:892907-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "892907-2026",
+   "notice_type": "can-standard",
+   "title": "SERVICII INTEGRATE DE CARTOGRAFIERE, DIGITALIZARE ȘI IMPLEMENTARE SISTEM INFORMATIC DE GESTIUNE A CIMITIRELOR",
+   "buyer": "SC GOSPODARIRE URBANA SRL",
+   "buyer_country": "RO",
+   "published": "2026-12-22",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/892907-2026",
+   "cpv_label": "Services d'implémentation de logiciels",
+   "countries": [
+    "RO"
+   ],
+   "cpv": [
+    "72263000",
+    "71354000",
+    "72267000"
+   ],
+   "deadline": "",
+   "value": 1800000.0,
+   "currency": "RON",
+   "winners": [
+    "GEODATA SERVICES"
+   ],
+   "description": "Obiectul procedurii este achizitionarea de servicii integrate de cartografiere, digitalizare și implementare sistem informatic de gestiune a cimitirelor (Eternitatea, Sf. Lazăr, Ștefan cel Mare), asa cum sunt ele descrise in caietul de sarcini. Acestea sunt compuse din urmatoarele : COMPONENTA A: SERVICII DE CARTARE ȘI CULEGERE DATE (TEREN) 1. Metodologia Hibridă (Aer + Sol); 2. Colectarea Datelor Epigrafice (Inventar Nume Decedați); 3. Livrabile GIS; COMPONENTA B: SISTEMUL INFORMATIC ȘI INTEGRAREA CU ARHIVA 1. Modulul de administrare a cimitirelor; 2. Interoperabilitate (API) și…",
+   "status": "",
+   "first_seen": "2026-12-22T14:42:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Cartographie, numérisation et système de gestion de cimetières",
+    "summary": "Une régie urbaine roumaine attribue le relevé air et sol de trois cimetières, les livrables SIG et un système informatique de gestion.",
+    "why": "",
+    "industries": [
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-22T14:42:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:892710-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "892710-2026",
+   "notice_type": "cn-standard",
+   "title": "ACCORD-CADRE À BONS DE COMMANDE POUR DES PRESTATIONS DE GEOMETRES ET D'INVESTIGATIONS COMPLENTAIRES DE RESEAUX CONCESSIONNAIRES",
+   "buyer": "AQUAVESC",
+   "buyer_country": "FR",
+   "published": "2026-12-22",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/892710-2026",
+   "cpv_label": "Services topographiques",
+   "countries": [
+    "FR"
+   ],
+   "cpv": [
+    "71351810",
+    "71354300",
+    "71352000"
+   ],
+   "deadline": "2027-01-26",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "La présente consultation a pour objet des levés topographiques de surface, d'ouvrages, de prestations de géomètres-experts, d'investigations complémentaires de réseaux et de marquage-piquetage des réseaux. Le périmètre d'intervention est constitué de l'ensemble des communes membres du syndicat d'assainissement HYDREAULYS et du syndicat d'eau potable AQUAVESC.",
+   "status": "",
+   "first_seen": "2026-12-22T14:42:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Accord-cadre de géomètres et d'investigations sur les réseaux",
+    "summary": "AQUAVESC commande des levés topographiques, des prestations de géomètres-experts et des repérages de réseaux dans les communes d'HYDREAULYS et d'AQUAVESC.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-22T14:42:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:892303-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "892303-2026",
+   "notice_type": "cn-standard",
+   "title": "VP-3487 STATINIŲ KADASTRINIŲ MATAVIMŲ PASLAUGOS PIRKIMAS (AK)",
+   "buyer": "Akcinė bendrovė Turto bankas (PV)",
+   "buyer_country": "LT",
+   "published": "2026-12-22",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/892303-2026",
+   "cpv_label": "Services cadastraux",
+   "countries": [
+    "LT"
+   ],
+   "cpv": [
+    "71354300"
+   ],
+   "deadline": "2026-12-28",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Perkamos statinių kadastrinių matavimų paslaugos.",
+   "status": "",
+   "first_seen": "2026-12-22T14:42:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Mesures cadastrales de bâtiments",
+    "summary": "La banque publique immobilière lituanienne Turto bankas achète des services de mesures cadastrales d'ouvrages bâtis.",
+    "why": "",
+    "industries": [
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-22T14:42:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:892052-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "892052-2026",
+   "notice_type": "can-standard",
+   "title": "20260626_mobiles GIS",
+   "buyer": "schwaben netz gmbh",
+   "buyer_country": "DE",
+   "published": "2026-12-22",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/892052-2026",
+   "cpv_label": "Systèmes d'information géographique (GIS ou équivalent)",
+   "countries": [
+    "DE"
+   ],
+   "cpv": [
+    "38221000"
+   ],
+   "deadline": "",
+   "value": 118550.0,
+   "currency": "EUR",
+   "winners": [],
+   "description": "Einführung einer neuen mobilen GIS-Lösung zur effizienten Erfassung, Bearbeitung und Nutzung von Geodaten im Außendienst und in weiteren mobilen Einsatzszenarien",
+   "status": "",
+   "first_seen": "2026-12-22T14:42:02+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "cartographie",
+    "title_fr": "Nouvelle solution SIG mobile pour le travail de terrain",
+    "summary": "L'opérateur de réseaux schwaben netz a attribué le marché d'une solution SIG mobile pour saisir, traiter et utiliser des géodonnées sur le terrain.",
+    "why": "Achat de logiciel SIG sans offre Airbus directe.",
+    "industries": [
+     "ogme",
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-22T14:42:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:891359-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "891359-2026",
+   "notice_type": "can-standard",
+   "title": "Request for Tenders for the establishment of a Multi Supplier Framework Agreement for the provision of Geographic Information Systems (GIS) Development, Managed Services and Support Services",
+   "buyer": "Department of Housing Local Government and Heritage",
+   "buyer_country": "IE",
+   "published": "2026-12-22",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/891359-2026",
+   "cpv_label": "Services de technologies de l'information",
+   "countries": [
+    "IE"
+   ],
+   "cpv": [
+    "72222300",
+    "38221000",
+    "72316000"
+   ],
+   "deadline": "",
+   "value": 8100000.0,
+   "currency": "EUR",
+   "winners": [
+    "Trabajos Catastrales S.A.",
+    "Esri Ireland_19857",
+    "Compass Informatics Ltd",
+    "Jacobs Engineering Ireland Ltd",
+    "Accenture Limited (Primary Account)",
+    "Turner and Townsend Ltd",
+    "Irish Mapping and GIS Solutions (trading as IMGS)",
+    "WSP UK Ltd",
+    "1Spatial Group Limited",
+    "Geographical Information Systems Express",
+    "Geolytical Ltd",
+    "People and Place Limited"
+   ],
+   "description": "The Department of Housing, Local Government and Heritage (the “Department”) uses Geographic Information Systems (GIS) to support informed decision-making through the use of geospatial data. GIS is widely used across the Department to support business units in evidence-based decision-making, project delivery, data management, and communication through analytical and visualisation tools. Given the scale, complexity, and volume of projects undertaken by the Contracting Authority, it is not feasible to meet all GIS resource requirements internally. As a result, the GIS team must adopt a…",
+   "status": "",
+   "first_seen": "2026-12-22T14:42:02+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "cartographie",
+    "title_fr": "Accord-cadre multi-attributaire de développement, infogérance et support SIG",
+    "summary": "Le ministère irlandais du Logement, des Collectivités locales et du Patrimoine attribue un accord-cadre de développement et de support SIG pour ses services.",
+    "why": "Retenus : Esri Ireland, Compass Informatics, Jacobs, Accenture, Turner and Townsend, Trabajos Catastrales. Partenaires ou concurrents à connaître.",
+    "industries": [
+     "foncier",
+     "foret_environnement",
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-22T14:42:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:891228-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "891228-2026",
+   "notice_type": "cn-standard",
+   "title": "THE PROVISION OF GIS AND EARTH OBSERVATION PROFESSIONAL SUPPORT AND ASSOCIATED SERVICES NATIONWIDE 2027–2032",
+   "buyer": "Coillte CGA",
+   "buyer_country": "IE",
+   "published": "2026-12-22",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/891228-2026",
+   "cpv_label": "Services d'analyse de données",
+   "countries": [
+    "IE"
+   ],
+   "cpv": [
+    "72316000",
+    "38221000",
+    "71354100"
+   ],
+   "deadline": "2027-01-29",
+   "value": 2000000.0,
+   "currency": "EUR",
+   "winners": [],
+   "description": "The contracting authority are seeking expressions of interest from a suitably qualified service providers with expertise for the provision of Geographical Information System (GIS)and earth observation professional support and associated services to support and enable the on-going delivery of its GIS and Earth Observation work on a nationwide basis. Support will be divided into two separate lots. Lot 1 – GIS Support: Mapping, Data Analysis and Modelling Lot 2 – Earth Observation Support: Data Analysis and Modelling To access the tender documentation for this competition please log on to…",
+   "status": "",
+   "first_seen": "2026-12-22T14:42:02+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "environnement_climat",
+    "title_fr": "Appui professionnel en SIG et observation de la Terre pour Coillte (2027-2032)",
+    "summary": "Coillte recherche des prestataires, en deux lots (SIG ; analyse et modélisation d'observation de la Terre), pour ses travaux dans tout le pays de 2027 à 2032.",
+    "why": "Le lot 2 porte sur l'observation de la Terre : Airbus peut répondre, seul ou avec un partenaire, avec imagerie et services d'analyse.",
+    "industries": [
+     "foret_environnement"
+    ],
+    "fit": "forte"
+   },
+   "analysed_at": "2026-12-22T14:42:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:891185-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "891185-2026",
+   "notice_type": "can-standard",
+   "title": "37/2025 - ITI Gestão Recursos Hídricos",
+   "buyer": "Associação dos Beneficiários do Plano de Rega do Sotavento do Algarve",
+   "buyer_country": "PT",
+   "published": "2026-12-22",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/891185-2026",
+   "cpv_label": "Études techniques",
+   "countries": [
+    "PT"
+   ],
+   "cpv": [
+    "71335000",
+    "71354400",
+    "71351900"
+   ],
+   "deadline": "",
+   "value": 503900.52,
+   "currency": "EUR",
+   "winners": [
+    "TPF – Consultores de Engenharia e Arquitetura, S.A.",
+    "Prospectiva — Projectos, Serviços e Estudos, S.A.",
+    "Território XXI — Gestão Integrada do Território e do Ambiente, Unipessoal, Lda.",
+    "HAEDES Portugal, Lda.",
+    "GeoXXI, Lda.",
+    "THE EQUATOR COMPANY, S.A.",
+    "AGRI-PRO AMBIENTE, Consultores S.A."
+   ],
+   "description": "CONCURSO PÚBLICO PARA CELEBRAÇÃO DE UM CONTRATO PARA AQUISIÇÃO DE SERVIÇOS PARA ELABORAÇÃO DOS ESTUDOS SOBRE AS DISPONIBILIDADES ATUAIS E FUTURAS DE ÁGUA NAS LINHAS DE ÁGUA DA MARGEM DIREITA DO RIO GUADIANA ENTRE A RIBª DO VASCÃO E A RIBª DO BELICHE E DO SOTAVENTO ALGARVIO, SOBRE OS VALORES BIOLÓGICOS E OS SERVIÇOS DOS ECOSSISTEMAS PRESTADOS POR ESTAS LINHAS DE ÁGUA E IDENTIFICAÇÃO DE ZONAS DE FRUIÇÃO FLUVIAL, E PROMOÇÃO DA RECARGA DE AQUÍFEROS A PARTIR DA INFILTRAÇÃO DE ÁGUA DA RIBEIRA DA LAGOA",
+   "status": "",
+   "first_seen": "2026-12-22T14:42:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Études sur les ressources en eau, la biologie et la recharge des aquifères en Algarve",
+    "summary": "Attribution d'études sur la disponibilité en eau, les valeurs biologiques et la recharge des aquifères entre le Guadiana et le Sotavento algarvio.",
+    "why": "",
+    "industries": [
+     "agriculture",
+     "foret_environnement"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-22T14:42:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:890835-2026",
+   "source": "ted",
+   "kind": "planned",
+   "notice": "890835-2026",
+   "notice_type": "pin-only",
+   "title": "Software for predicting faults in the power grid using machine learning",
+   "buyer": "ELVIA AS",
+   "buyer_country": "NO",
+   "published": "2026-12-22",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/890835-2026",
+   "cpv_label": "Machines industrielles",
+   "countries": [
+    "NO"
+   ],
+   "cpv": [
+    "42000000",
+    "42900000",
+    "42960000",
+    "42961000",
+    "42961200",
+    "43000000",
+    "43100000",
+    "43130000",
+    "43133000",
+    "43133200",
+    "65000000",
+    "65300000",
+    "65310000",
+    "71000000",
+    "71200000",
+    "71240000",
+    "71242000",
+    "71300000",
+    "71350000",
+    "71351000",
+    "71351900",
+    "71351910",
+    "71351920",
+    "71354000",
+    "71354400",
+    "72000000",
+    "72200000",
+    "72220000",
+    "73000000",
+    "73200000",
+    "73400000",
+    "73420000"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "An important part of Elvia's assignment is to continuously rectify faults in the power grid that cause power outages. The largest external cause of these faults is weather and wind, heavy and wet snow, leaf fall and lightning strikes. The background to the project is that the process of scaling the emergency preparedness today is based on human interpretations of the long-term weather forecast. An emergency preparedness level that is too low increases downtime and gives rise to unnecessary costs related to interruptions (also known as KILE costs), while a preparedness level that is too high…",
+   "status": "",
+   "first_seen": "2026-12-22T14:42:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Logiciel de prévision des pannes du réseau électrique par apprentissage automatique",
+    "summary": "Le distributeur norvégien Elvia prépare l'achat d'un logiciel prédisant les pannes dues à la météo pour dimensionner ses équipes d'urgence.",
+    "why": "Le besoin décrit porte sur la prévision météo ; aucune donnée géospatiale ou satellitaire n'est mentionnée.",
+    "industries": [
+     "ogme"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-22T14:42:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:889984-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "889984-2026",
+   "notice_type": "cn-standard",
+   "title": "Servicii de documentare digitală a monumentelor istorice în cadrul proiectului eMonumente",
+   "buyer": "MINISTERUL CULTURII",
+   "buyer_country": "RO",
+   "published": "2026-12-22",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/889984-2026",
+   "cpv_label": "Services de documentation",
+   "countries": [
+    "RO"
+   ],
+   "cpv": [
+    "79131000",
+    "71354000",
+    "72312000"
+   ],
+   "deadline": "2027-01-18",
+   "value": 16453884.3,
+   "currency": "RON",
+   "winners": [],
+   "description": "Ministerul Culturii, prin Unitatea de Management a Proiectului, a semnat contractul de finantare G 2025 – 142295 / 29.11.2025 pentru implementarea proiectului ”eMonumente”, Cod MySMIS 338862. Proiectul este cofinanțat de Uniunea Europeană prin Programul Creștere Inteligentă, Digitalizare și Instrumente Financiare 2021 – 2027, Acțiunea 3.1, Creșterea rolului culturii în societate prin valorizarea avantajelor digitalizării, Măsura 1: Dezvoltarea de conținut digital despre patrimoniu pentru valorizarea culturii în scopul dezvoltării sustenabile locale și incluziunii sociale. Contractul de…",
+   "status": "",
+   "first_seen": "2026-12-22T14:42:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Documentation numérique de monuments historiques (projet eMonumente)",
+    "summary": "Le ministère roumain de la Culture achète des services de documentation numérique de monuments historiques dans un projet cofinancé par l'UE.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-22T14:42:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07d8e6:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "121377-2026",
+   "notice_type": "UK5",
+   "title": "Integrated physical AI platform for asset condition, pollution and flooding risk",
+   "buyer": "YORKSHIRE WATER SERVICES LIMITED",
+   "buyer_country": "GB",
+   "published": "2026-12-22",
+   "url": "https://www.find-tender.service.gov.uk/Notice/121377-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "72222300",
+    "73100000",
+    "90400000"
+   ],
+   "deadline": "",
+   "value": 1900000.0,
+   "currency": "GBP",
+   "winners": [
+    "BrightAI Corporation"
+   ],
+   "description": "Yorkshire Water (YW)  seek an integrated physical AI platform, as using separate products for drone analytics, sensors, field devices and data analytics would create separate models that cannot see each other's data, leave early warning signs unconnected and delay decisions. Having all required capabilities within a single foundation model ensures one view of the condition and performance of each asset, findings ranked by pollution and flooding risk, and evidence that repairs have fixed the fault.\nThe integrated platform must deliver all of the following functionalities within a single…",
+   "status": "",
+   "first_seen": "2026-12-22T14:42:02+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Plateforme d'IA pour l'état des actifs et les risques de pollution et d'inondation",
+    "summary": "Yorkshire Water attribue à BrightAI une plateforme intégrant drones, capteurs, appareils de terrain et analyse de données pour surveiller ses actifs.",
+    "why": "Signal : un service des eaux achète une IA intégrée incluant l'analyse d'images de drones ; aucun besoin satellitaire exprimé.",
+    "industries": [
+     "infrastructures",
+     "foret_environnement"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-22T14:42:02+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07d7c8:open",
+   "source": "fts",
+   "kind": "open",
+   "notice": "121169-2026",
+   "notice_type": "UK4",
+   "title": "North Northamptonshire Local Plan - Urban Capacity Study",
+   "buyer": "North Northamptonshire Council",
+   "buyer_country": "GB",
+   "published": "2026-12-22",
+   "url": "https://www.find-tender.service.gov.uk/Notice/121169-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "71410000"
+   ],
+   "deadline": "2027-01-29",
+   "value": 80000.0,
+   "currency": "GBP",
+   "winners": [],
+   "description": "North Northamptonshire Council  is reviewing and replacing its strategic planning policies, set out in the adopted Joint Core Strategy and Part 2 Local Plans, through its Unitary-wide North Northamptonshire Local Plan.\nAs part of the evidence base, the Council is seeking to commission an Urban Capacity and Delivery Study to assess the development potential for future housing sites across the Plan area by providing an understanding of the capacity of its urban areas (Growth Towns and Market Towns) alongside other key settlements to help meet the housing needs up to 2045. This work will also…",
+   "status": "",
+   "first_seen": "2026-12-21T15:27:05+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Étude de capacité urbaine pour le plan local de North Northamptonshire",
+    "summary": "Étude de capacité urbaine et de réalisation de logements jusqu'en 2045, pour appuyer le plan local de North Northamptonshire.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-21T15:27:05+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07d76b:open",
+   "source": "fts",
+   "kind": "open",
+   "notice": "121141-2026",
+   "notice_type": "UK4",
+   "title": "Corporate Geographic Information System (GIS)",
+   "buyer": "Oxford City Council",
+   "buyer_country": "GB",
+   "published": "2026-12-22",
+   "url": "https://www.find-tender.service.gov.uk/Notice/121141-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "38221000",
+    "48000000",
+    "48326000",
+    "48326100",
+    "72000000",
+    "72261000",
+    "72263000",
+    "72267000",
+    "72311100",
+    "72322000"
+   ],
+   "deadline": "2027-01-28",
+   "value": 263997.0,
+   "currency": "GBP",
+   "winners": [],
+   "description": "The Council requires a corporate GIS solution to support spatial data creation, management, analysis, integration, publishing and collaboration. The solution must be capable of supporting current service requirements and future organisational change, including collaboration and data sharing with other councils in the context of Local Government Reorganisation (LGR).",
+   "status": "",
+   "first_seen": "2026-12-21T15:27:05+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "cartographie",
+    "title_fr": "Système d'information géographique d'entreprise pour Oxford City Council",
+    "summary": "Solution SIG pour créer, gérer, analyser et publier des données spatiales, avec partage entre collectivités dans le cadre de la réorganisation locale.",
+    "why": "Logiciel SIG, sans offre Airbus directe.",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-21T15:27:05+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
   {
    "id": "ted:889660-2026",
    "source": "ted",
@@ -772,86 +1610,104 @@
    "analysis_model": "claude_cli:sonnet"
   },
   {
-   "id": "fts:ocds-h6vhtk-07d7c8:open",
+   "id": "fts:ocds-h6vhtk-07d83c:open",
    "source": "fts",
    "kind": "open",
-   "notice": "120880-2026",
+   "notice": "121090-2026",
    "notice_type": "UK4",
-   "title": "North Northamptonshire Local Plan - Urban Capacity Study",
-   "buyer": "North Northamptonshire Council",
+   "title": "Port of Port Talbot Metocean, Passive Acoustic Monitoring, and Water Quality Surveys",
+   "buyer": "ASSOCIATED BRITISH PORTS",
    "buyer_country": "GB",
    "published": "2026-12-21",
-   "url": "https://www.find-tender.service.gov.uk/Notice/120880-2026",
+   "url": "https://www.find-tender.service.gov.uk/Notice/121090-2026",
    "cpv_label": "",
    "countries": [
     "GB"
    ],
    "cpv": [
-    "71410000"
+    "71351900",
+    "71351920",
+    "71354500"
    ],
-   "deadline": "2027-01-22",
-   "value": 80000.0,
+   "deadline": "2027-01-20",
+   "value": 630000.0,
    "currency": "GBP",
    "winners": [],
-   "description": "North Northamptonshire Council  is reviewing and replacing its strategic planning policies, set out in the adopted Joint Core Strategy and Part 2 Local Plans, through its Unitary-wide North Northamptonshire Local Plan.   \nAs part of the evidence base, the Council is seeking to commission an Urban Capacity and Delivery Study to assess the development potential for future housing sites across the Plan area by providing an understanding of the capacity of its urban areas (Growth Towns and Market Towns) alongside other key settlements to help meet the housing needs up to 2045. This work will…",
+   "description": "Associated British Ports (ABP) intends to award a utilities service contract for the delivery of Metocean, Passive Acoustic Monitoring (PAM) and Water Quality surveys at the Port of Port Talbot. \nThe scope of the Services includes a combined survey to collect metocean, water quality and marine mammal (acoustic) data. Metocean data are required including currents (acquired through the Acoustic Doppler Current Profiler (ADCP)), periodic Conductivity, Temperature and Depth (CTD) profiles; and discrete water chemistry sampling. Marine mammal data acquisition involves monitoring using Passive…",
    "status": "",
-   "first_seen": "2026-12-21T15:27:05+01:00",
+   "first_seen": "2026-12-22T14:42:02+01:00",
    "analysis": {
     "relevant": false,
-    "segment": "cartographie",
-    "title_fr": "Étude de capacité urbaine pour le plan local de North Northamptonshire",
-    "summary": "Étude de capacité urbaine et de réalisation de logements jusqu'en 2045, pour appuyer le plan local de North Northamptonshire.",
+    "segment": "environnement_climat",
+    "title_fr": "Relevés océanométéorologiques, acoustiques et de qualité de l'eau à Port Talbot",
+    "summary": "Associated British Ports achète des relevés en mer (courants, profils d'eau, chimie, suivi acoustique des mammifères marins) au port de Port Talbot.",
     "why": "",
-    "industries": [],
+    "industries": [
+     "maritime"
+    ],
     "fit": "faible"
    },
-   "analysed_at": "2026-12-21T15:27:05+01:00",
+   "analysed_at": "2026-12-22T14:42:02+01:00",
    "analysis_model": "claude_cli:sonnet"
   },
   {
-   "id": "fts:ocds-h6vhtk-07d76b:open",
+   "id": "fts:ocds-h6vhtk-07d824:planned",
    "source": "fts",
-   "kind": "open",
-   "notice": "120683-2026",
-   "notice_type": "UK4",
-   "title": "Corporate Geographic Information System (GIS)",
-   "buyer": "Oxford City Council",
+   "kind": "planned",
+   "notice": "121045-2026",
+   "notice_type": "UK3",
+   "title": "Ordnance Survey Aerial Survey and Remote Sensing Programme",
+   "buyer": "ORDNANCE SURVEY LIMITED",
    "buyer_country": "GB",
    "published": "2026-12-21",
-   "url": "https://www.find-tender.service.gov.uk/Notice/120683-2026",
+   "url": "https://www.find-tender.service.gov.uk/Notice/121045-2026",
    "cpv_label": "",
    "countries": [
     "GB"
    ],
    "cpv": [
-    "38221000",
-    "48000000",
+    "71354200",
+    "71354100",
+    "71355100",
+    "71355000",
+    "71354000",
+    "71351810",
     "48326000",
+    "79962000",
+    "72310000",
+    "60424110",
+    "60424100",
+    "60444000",
+    "60445000",
+    "34711110",
+    "34711400",
+    "38296000",
+    "38295000",
+    "48328000",
     "48326100",
-    "72000000",
-    "72261000",
-    "72263000",
-    "72267000",
-    "72311100",
-    "72322000"
+    "38200000",
+    "38651000"
    ],
-   "deadline": "2027-01-28",
-   "value": 263997.0,
+   "deadline": "",
+   "value": 26000000.0,
    "currency": "GBP",
    "winners": [],
-   "description": "The Council requires a corporate GIS solution to support spatial data creation, management, analysis, integration, publishing and collaboration. The solution must be capable of supporting current service requirements and future organisational change, including collaboration and data sharing with other councils in the context of Local Government Reorganisation (LGR).",
+   "description": "Ordnance Survey (OS) is providing advance notice of a planned procurement to support the delivery of its future aerial remote sensing programme. The procurement will support OS's continued acquisition, processing and delivery of remotely sensed data used to maintain and enhance the National Map of Great Britain. OS intends to undertake a competitive flexible procedure under the Procurement Act 2023, using the Government Commercial Agency's Space Technology Solutions Dynamic Market (RM6370).\nThe proposed procurement will comprise three lots detailed in this notice. The contracts are expected…",
    "status": "",
-   "first_seen": "2026-12-21T15:27:05+01:00",
+   "first_seen": "2026-12-22T14:42:02+01:00",
    "analysis": {
     "relevant": true,
-    "segment": "cartographie",
-    "title_fr": "Système d'information géographique d'entreprise pour Oxford City Council",
-    "summary": "Solution SIG pour créer, gérer, analyser et publier des données spatiales, avec partage entre collectivités dans le cadre de la réorganisation locale.",
-    "why": "Logiciel SIG, sans offre Airbus directe.",
-    "industries": [],
-    "fit": "faible"
+    "segment": "aerien_lidar",
+    "title_fr": "Futur programme de levés aériens et de télédétection de l'Ordnance Survey",
+    "summary": "Préavis de l'Ordnance Survey : acquisition, traitement et livraison de données de télédétection en trois lots pour tenir à jour la carte nationale de Grande-Bretagne.",
+    "why": "Passé par le marché dynamique Space Technology Solutions (RM6370) : vérifier les lots et l'inscription d'Airbus avant la mise en concurrence.",
+    "industries": [
+     "foncier",
+     "infrastructures"
+    ],
+    "fit": "moyenne"
    },
-   "analysed_at": "2026-12-21T15:27:05+01:00",
+   "analysed_at": "2026-12-22T14:42:02+01:00",
    "analysis_model": "claude_cli:sonnet"
   },
   {
