@@ -1,47 +1,47 @@
 {
  "fx": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "rates": {
-   "USD": 1.0707,
-   "JPY": 173.05,
-   "CZK": 24.491,
+   "USD": 1.069,
+   "JPY": 172.84,
+   "CZK": 24.435,
    "DKK": 7.4757,
-   "GBP": 0.83743,
-   "HUF": 365.4,
-   "PLN": 4.4253,
-   "RON": 5.3488,
-   "SEK": 11.2465,
-   "CHF": 0.9277,
-   "ISK": 136.3,
-   "NOK": 10.6535,
-   "TRY": 55.0748,
-   "AUD": 1.6517,
-   "BRL": 6.0768,
-   "CAD": 1.5431,
-   "CNY": 7.1782,
-   "HKD": 8.384,
-   "IDR": 19679.73,
-   "ILS": 3.5601,
-   "INR": 98.906,
-   "KRW": 1427.52,
-   "MXN": 21.3899,
-   "MYR": 4.483,
-   "NZD": 1.9953,
-   "PHP": 68.824,
-   "SGD": 1.3934,
-   "THB": 36.586,
-   "ZAR": 18.9817
+   "GBP": 0.83609,
+   "HUF": 366.55,
+   "PLN": 4.4338,
+   "RON": 5.349,
+   "SEK": 11.2555,
+   "CHF": 0.9247,
+   "ISK": 136.0,
+   "NOK": 10.609,
+   "TRY": 55.0132,
+   "AUD": 1.6458,
+   "BRL": 6.0686,
+   "CAD": 1.5345,
+   "CNY": 7.1692,
+   "HKD": 8.3749,
+   "IDR": 19702.15,
+   "ILS": 3.582,
+   "INR": 99.1975,
+   "KRW": 1431.26,
+   "MXN": 21.4137,
+   "MYR": 4.4636,
+   "NZD": 1.987,
+   "PHP": 68.657,
+   "SGD": 1.3909,
+   "THB": 36.448,
+   "ZAR": 19.0987
   }
  },
- "updated_at": "2026-12-22T14:42:02+01:00",
+ "updated_at": "2026-12-23T14:18:01+01:00",
  "sources": [
   {
    "name": "TED",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "ok": true,
    "error": "",
-   "fetched": 66,
-   "kept": 50,
+   "fetched": 59,
+   "kept": 45,
    "via": "tender"
   },
   {
@@ -49,21 +49,21 @@
    "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
    "ok": true,
    "error": "",
-   "fetched": 747,
-   "kept": 8,
+   "fetched": 1038,
+   "kept": 12,
    "via": "tender"
   }
  ],
  "last_run": {
-  "new": 17,
+  "new": 20,
   "sources": [
    {
     "name": "TED",
     "url": "https://api.ted.europa.eu/v3/notices/search",
     "ok": true,
     "error": "",
-    "fetched": 66,
-    "kept": 50,
+    "fetched": 59,
+    "kept": 45,
     "via": "tender"
    },
    {
@@ -71,21 +71,911 @@
     "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
     "ok": true,
     "error": "",
-    "fetched": 747,
-    "kept": 8,
+    "fetched": 1038,
+    "kept": 12,
     "via": "tender"
    }
   ],
   "analysis": {
-   "analysed": 17,
-   "relevant": 5,
+   "analysed": 20,
+   "relevant": 8,
    "error": "",
-   "cost_usd": 0.0711
+   "cost_usd": 0.0797
   },
   "pruned": 0
  },
- "fts_synced_until": "2026-12-22T13:00:00",
+ "fts_synced_until": "2026-12-23T13:00:00",
  "tenders": [
+  {
+   "id": "ted:899216-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "899216-2026",
+   "notice_type": "cn-standard",
+   "title": "Servicii de înregistrare sistematică a imobilelor în Sistemul Integrat de Cadastru și Carte Funciară pe raza unității administrativ-teritoriale Dridu, județul Ialomița și implementarea unei platforme informatice GIS",
+   "buyer": "Comuna Dridu (Primaria Dridu)",
+   "buyer_country": "RO",
+   "published": "2026-12-23",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/899216-2026",
+   "cpv_label": "Services cadastraux",
+   "countries": [
+    "RO"
+   ],
+   "cpv": [
+    "71354300",
+    "38221000",
+    "48820000",
+    "71351810",
+    "71355100",
+    "72212000",
+    "72311100"
+   ],
+   "deadline": "2027-01-11",
+   "value": 1963500.0,
+   "currency": "RON",
+   "winners": [],
+   "description": "Datorită restricției de 4.000 de caractere, detaliile se regăsesc în Caietul de sarcini. Prezenta documentație de atribuire conține cerințele, criteriile, regulile și informațiile necesare pentru a asigura potențialilor ofertanți o informare completă, corectă și explicită cu privire la modul de aplicare a procedurii de atribuire a contractului având ca obiect Servicii de înregistrare sistematică a imobilelor în Sistemul Integrat de Cadastru și Carte Funciară pe raza unității administrativ-teritoriale Dridu, județul Ialomița, și implementarea unei platforme informatice GIS – contract…",
+   "status": "",
+   "first_seen": "2026-12-23T14:18:01+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Enregistrement cadastral systématique et plateforme SIG pour la commune de Dridu",
+    "summary": "Enregistrement des immeubles au cadastre et au livre foncier de Dridu (județ de Ialomița) et mise en place d'une plateforme SIG.",
+    "why": "",
+    "industries": [
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-23T14:18:01+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:898911-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "898911-2026",
+   "notice_type": "cn-standard",
+   "title": "Usługi geodezyjne w zakresie sporządzenia dokumentacji geodezyjno-kartograficznej dla nieruchomości Zasobu WRSP będących we władaniu KOWR OT we Wrocławiu” postępowanie znak WRO.WO.260.30.2026",
+   "buyer": "Krajowy Ośrodek Wsparcia Rolnictwa Oddział Terenowy we Wrocławiu",
+   "buyer_country": "PL",
+   "published": "2026-12-23",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/898911-2026",
+   "cpv_label": "Services d'arpentage",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71355000",
+    "71354000"
+   ],
+   "deadline": "2027-02-08",
+   "value": 233100.0,
+   "currency": "PLN",
+   "winners": [],
+   "description": "Przedmiotem zamówienia są usługi geodezyjne w zakresie sporządzenia dokumentacji geodezyjno-kartograficznej na nieruchomościach Zasobu WRSP będących we władaniu KOWR OT we Wrocławiu, polegające m.in. na: podziale nieruchomości, ustaleniu linii brzegu wody płynącej i wznowieniu/ustaleniu znaków granicznych. Zamówienie podzielono na 34 odrębne przedmioty zamówienia. Szczegółowy opis usług do wykonania zgodnie z założeniami technicznymi przedstawiono w załączniku nr 10 do SWZ „Wykaz nieruchomości do podziału’’ oraz dokumentacji stanowiącej załącznik nr 11 do SWZ. Pozostałe warunki realizacji…",
+   "status": "",
+   "first_seen": "2026-12-23T14:18:01+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Documentation géodésique pour des biens fonciers agricoles de l'État",
+    "summary": "Divisions parcellaires, limites de berges et bornage sur des biens gérés par l'agence KOWR de Wrocław, en 34 parties.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-23T14:18:01+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:898587-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "898587-2026",
+   "notice_type": "cn-standard",
+   "title": "Zakup oprogramowania, wdrożenie i uruchomienie e-usług ze szkoleniami w ramach projektu „Cyfryzacja administracji publicznej dla Gminy Radzionków” – część 1 i część 2",
+   "buyer": "Gmina Radzionków",
+   "buyer_country": "PL",
+   "published": "2026-12-23",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/898587-2026",
+   "cpv_label": "Logiciels et systèmes d'information",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "48000000",
+    "72263000",
+    "48613000",
+    "38221000",
+    "80533100",
+    "30213300",
+    "30231300",
+    "30216130",
+    "30213000",
+    "32420000",
+    "48820000",
+    "48823000",
+    "48730000",
+    "31154000",
+    "30216110",
+    "31213300"
+   ],
+   "deadline": "2027-01-12",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "1. Przedmiotem zamówienia jest zakup oprogramowania, wdrożenie i uruchomienie e-usług ze szkoleniami w ramach projektu „Cyfryzacja administracji publicznej dla Gminy Radzionków”. 2. Przedmiot zamówienia został podzielony na dwie części i obejmuje w szczególności: 2.1. Część nr 1 - Cyfryzacja procesów back-office oraz wdrożenie e-usług publicznych, obejmujące cyfryzację procesów back-office oraz wdrożenie e-usług publicznych (zakup licencji, wdrożenie, digitalizacja zasobów oraz szkolenia), w tym: a) Modernizacja stron www z dostosowaniem ich do wymogów WCAG; b) Modernizacja EBOI…",
+   "status": "",
+   "first_seen": "2026-12-23T14:18:01+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Logiciels et e-services pour la numérisation de l'administration communale",
+    "summary": "Achat, déploiement et formation pour la numérisation des processus et des services en ligne de la commune de Radzionków.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-23T14:18:01+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:898383-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "898383-2026",
+   "notice_type": "cn-standard",
+   "title": "Dáta pre vytvorenie tematického 3D modelu",
+   "buyer": "Mesto Žilina",
+   "buyer_country": "SK",
+   "published": "2026-12-23",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/898383-2026",
+   "cpv_label": "Services de cartographie aérienne",
+   "countries": [
+    "SK"
+   ],
+   "cpv": [
+    "71354200",
+    "72314000"
+   ],
+   "deadline": "2027-01-21",
+   "value": 194418.33,
+   "currency": "EUR",
+   "winners": [],
+   "description": "Predmetom zákazky je uzavretie Zmluvy o dielo na: Časť 1.: Dodávka Súborného diela - výstupov leteckého zberu dát - s možnosťou využitia pre 3D modelovanie - podľa špecifikácie uvedenej v Prílohe č. 1 Zmluvy o dielo. Časť 2.: Dodávka Súborného diela dátovej základne pre 3D model - podľa špecifikácie uvedenej v Prílohe č. 1 Zmluvy o dielo. Časť 1: Dodávka Súborného diela – výstupov leteckého zberu dát – s možnosťou využitia pre 3D modelovanie. Predmetom časti 1 je dodanie súborného diela pozostávajúceho najmä z leteckých meračských snímok (pôvodných nadirových a šikmých snímok), zafarbeného…",
+   "status": "",
+   "first_seen": "2026-12-23T14:18:01+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "aerien_lidar",
+    "title_fr": "Acquisition aérienne et base de données pour un modèle 3D thématique de la ville",
+    "summary": "La ville de Žilina achète une collecte aérienne (images verticales et obliques) et la base de données destinée à un modèle 3D.",
+    "why": "Signal de marché sur les modèles 3D urbains, ici à partir d'acquisitions aériennes.",
+    "industries": [
+     "foncier",
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-23T14:18:01+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:897849-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "897849-2026",
+   "notice_type": "cn-standard",
+   "title": "Geodetické služby",
+   "buyer": "Bratislavská vodárenská spoločnosť, a.s.",
+   "buyer_country": "SK",
+   "published": "2026-12-23",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/897849-2026",
+   "cpv_label": "Services d'arpentage",
+   "countries": [
+    "SK"
+   ],
+   "cpv": [
+    "71355000",
+    "71354300"
+   ],
+   "deadline": "2027-01-22",
+   "value": 710000.0,
+   "currency": "EUR",
+   "winners": [],
+   "description": "Geodetické a kartografické služby pre prípravu, projektovanie, povoľovanie, majetkovoprávne vysporiadanie, realizáciu a kolaudáciu vodohospodárskych stavieb ako aj rekonštrukcií vodohospodárskych stavieb obstarávateľa, najmä geodetické zamerania, geometrické plány, vytyčovanie hraníc pozemkov, inžinierska geodézia, dokumentácia skutočného vyhotovenia stavby a činnosti pre majetkovoprávne vysporiadanie.",
+   "status": "",
+   "first_seen": "2026-12-23T14:18:01+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Services de géomètre pour les ouvrages d'eau",
+    "summary": "Levés, plans parcellaires, bornage et géodésie d'ingénierie pour la construction et la rénovation d'ouvrages hydrauliques à Bratislava.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-23T14:18:01+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:897826-2026",
+   "source": "ted",
+   "kind": "planned",
+   "notice": "897826-2026",
+   "notice_type": "pin-only",
+   "title": "Open Market Consultation (OMC) for a future Pre-Commercial Procurement (PCP) of R&D (research and development) services aimed at stimulating the development of innovative, scalable and replicable digital solutions that help cities reduce greenhouse gas emissions and progress towards their net-zero targets _ Orbit2ZERO.",
+   "buyer": "ANAPTYXIAKI ATHINAS ANONYMI ETAIREIA - ANAPTYXIAKOS ORGANISMOS TOPIKIS AYTODIOIKISIS",
+   "buyer_country": "GR",
+   "published": "2026-12-23",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/897826-2026",
+   "cpv_label": "Services de recherche et développement expérimental",
+   "countries": [
+    "GR",
+    "NL",
+    "BE",
+    "PT",
+    "PL",
+    "BG"
+   ],
+   "cpv": [
+    "73100000",
+    "71314200",
+    "71410000",
+    "71354100",
+    "72316000",
+    "72212460",
+    "72200000",
+    "72314000",
+    "71314000",
+    "71315200",
+    "90712100",
+    "90711500",
+    "71354200",
+    "71314300",
+    "71311200",
+    "90731100",
+    "50111100"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "This Prior Information Notice announces an open market consultation (OMC) and provides early information on a forthcoming Pre-Commercial Procurement (PCP) to be carried out by the Orbit2Zero project. It is funded by the European Union under the Horizon Europe topic HORIZON-MISS-2026-04-PCP-CIT-01, \"Boosting the transformation towards climate-neutral cities, the net-zero economy and open strategic autonomy through Pre-Commercial Procurement (PCP)\", under Grant Agreement No. 101319236. The EU has given a grant for this procurement, but does not participate as a contracting authority in the…",
+   "status": "",
+   "first_seen": "2026-12-23T14:18:01+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "environnement_climat",
+    "title_fr": "Consultation de marché Orbit2ZERO : solutions numériques pour la neutralité carbone des villes",
+    "summary": "Consultation préalable à un achat de R&D pour des solutions numériques réduisant les émissions urbaines (projet Horizon Europe, coordonné depuis Athènes).",
+    "why": "À surveiller : le nom du projet suggère un volet satellitaire, non confirmé par l'extrait.",
+    "industries": [
+     "foret_environnement",
+     "infrastructures"
+    ],
+    "fit": "moyenne"
+   },
+   "analysed_at": "2026-12-23T14:18:01+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:897788-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "897788-2026",
+   "notice_type": "cn-standard",
+   "title": "Przebudowa sieci elektroenergetycznych na potrzeby ogólnodostępnych stacji ładowania dużych mocy w formule zaprojektuj – wybuduj, w m. Gdańsk ul. Lubowidzka 33, w m. Kowale ul. Energetyczna 17",
+   "buyer": "ENERGA-OPERATOR S.A.",
+   "buyer_country": "PL",
+   "published": "2026-12-23",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/897788-2026",
+   "cpv_label": "Travaux de construction de lignes électriques",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "45231400",
+    "71320000",
+    "71355000",
+    "71354000",
+    "45233250"
+   ],
+   "deadline": "2027-01-13",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "1. Przedmiotem zamówienia jest wykonanie dokumentacji projektowej budowlano-wykonawczej oraz robót budowlano-montażowych w formule zaprojektuj i wybuduj, na podstawie której możliwa będzie realizacja budowy zarówno pod względem formalno-prawnym, jak i technicznym oraz wykonanie robót zgodnie z tą dokumentacją projektową w podziale na dwie Części zamówienia dla zakresów: 1.1. Część 1 - budowa przyłącza elektroenergetycznego kablowego SN-15kV dla zasilania ogólnodostępnej stacji ładowania pojazdów w m. Gdańsk ul. Lubowidzka 33, z podziałem na Etapy: 1.1.1. Etap I – wykonanie dokumentacji…",
+   "status": "",
+   "first_seen": "2026-12-23T14:18:01+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Conception-construction de raccordements électriques pour des bornes de recharge à haute puissance",
+    "summary": "Études et travaux de réseaux électriques pour des stations de recharge à Gdańsk et Kowale.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-23T14:18:01+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:897702-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "897702-2026",
+   "notice_type": "cn-standard",
+   "title": "Réalisation d’études foncières, de travaux topographiques et de prestations associées (2 lots)",
+   "buyer": "Syctom : Agence métropolitaine des déchets",
+   "buyer_country": "FR",
+   "published": "2026-12-23",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/897702-2026",
+   "cpv_label": "Services cadastraux",
+   "countries": [
+    "FR"
+   ],
+   "cpv": [
+    "71354300",
+    "71351810"
+   ],
+   "deadline": "2027-02-04",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Le présent accord-cadre a pour objet la réalisation d’études foncières, de travaux topographiques et de prestations associées. Le présent accord-cadre est divisé en deux lots, chacun étant mono attributaire. Le lot n°1 de l’accord-cadre répond aux besoins liés à la gestion foncière du patrimoine (relevant du domaine des géomètres experts) et le lot n°2 permet de disposer des prestations techniques nécessaires à la connaissance précise des sites et ouvrages préalablement aux études, travaux et opérations d’aménagement conduits par le Syctom. Le marché est un accord-cadre mono-attributaires à…",
+   "status": "",
+   "first_seen": "2026-12-23T14:18:01+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Études foncières et travaux topographiques pour les sites du Syctom (2 lots)",
+    "summary": "Accord-cadre d'études foncières et de topographie pour le patrimoine et les sites de l'agence de traitement des déchets.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-23T14:18:01+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:897654-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "897654-2026",
+   "notice_type": "cn-standard",
+   "title": "De realisatie van gebiedsdekkende digitale kleurenluchtopnames, stereomodelvormingen en orthofotomozaïeken voor het Vlaamse en Brusselse Hoofdstedelijk Gewest (zomerluchtopnamen)",
+   "buyer": "Eigen Vermogen Digitaal Vlaanderen",
+   "buyer_country": "BE",
+   "published": "2026-12-23",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/897654-2026",
+   "cpv_label": "Services de cartographie aérienne",
+   "countries": [
+    "BE"
+   ],
+   "cpv": [
+    "71354200"
+   ],
+   "deadline": "2027-01-25",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "De realisatie van gebiedsdekkende digitale kleurenluchtopnames, stereomodelvormingen en orthofotomozaïeken voor het Vlaamse en Brusselse Hoofdstedelijk Gewest (zomerluchtopnamen)",
+   "status": "",
+   "first_seen": "2026-12-23T14:18:01+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "aerien_lidar",
+    "title_fr": "Couverture aérienne couleur d'été et orthophotos de la Flandre et de Bruxelles",
+    "summary": "Prises de vues aériennes numériques couleur, modèles stéréo et mosaïques d'orthophotos couvrant la Région flamande et Bruxelles-Capitale.",
+    "why": "Signal de marché : achat d'orthophotos à l'échelle régionale par voie aérienne.",
+    "industries": [
+     "foncier",
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-23T14:18:01+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:897419-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "897419-2026",
+   "notice_type": "can-standard",
+   "title": "Opracowanie dokumentacji projektowej dla zadania pn.: „Budowa drogi dla pieszych i rowerów w ciągu DK83 na odc. Tomisławice-Mikołajewice”",
+   "buyer": "Generalna Dyrekcja Dróg Krajowych i Autostrad",
+   "buyer_country": "PL",
+   "published": "2026-12-23",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/897419-2026",
+   "cpv_label": "Services d'architecture, services de construction, services d'ingénierie et services d'inspection",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71000000",
+    "71242000",
+    "71250000",
+    "71320000",
+    "71332000",
+    "71354000",
+    "71248000"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Zamówienie obejmuje wykonanie: mapy do celów projektowych, projektu budowlanego i wykonawczego, badań i opracowań geologicznych oraz geotechnicznych, materiałów do wniosku o zezwolenie na realizacji inwestycji drogowej (ZRID) oraz dokumentacji przetargowej (STWiORB, przedmiarów robót, kosztorysów ofertowych i kosztorysu inwestorskiego). Zamówienie ponadto obejmuje opracowanie i przygotowanie odpowiedzi na pytania oferentów i dokonywanie ewentualnych modyfikacji opracowanych dokumentów w okresie trwania postępowania przetargowego na realizację robót budowlanych i w okresie rękojmi za wady dla…",
+   "status": "",
+   "first_seen": "2026-12-23T14:18:01+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Études de conception d'une voie piétonne et cyclable le long de la DK83",
+    "summary": "Cartes pour la conception, projets, études géotechniques et dossiers d'appel d'offres pour la section Tomisławice–Mikołajewice.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-23T14:18:01+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:897405-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "897405-2026",
+   "notice_type": "cn-standard",
+   "title": "Accords-cadres portant sur la réalisation de missions de géomètres et repérage des réseaux pour 1001 Vies Habitat",
+   "buyer": "1001 VIES HABITAT",
+   "buyer_country": "FR",
+   "published": "2026-12-23",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/897405-2026",
+   "cpv_label": "Services d'arpentage",
+   "countries": [
+    "FR"
+   ],
+   "cpv": [
+    "71355000",
+    "71351810",
+    "71354300",
+    "71354100"
+   ],
+   "deadline": "2027-01-20",
+   "value": 2410000.0,
+   "currency": "EUR",
+   "winners": [],
+   "description": "Missions de géomètres et repérage des réseaux sur le patrimoine de 1001 VIES HABITAT.",
+   "status": "",
+   "first_seen": "2026-12-23T14:18:01+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Accords-cadres de géomètres et repérage des réseaux sur un patrimoine immobilier",
+    "summary": "Missions de géomètres et repérage des réseaux sur le patrimoine de 1001 Vies Habitat.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-23T14:18:01+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:896996-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "896996-2026",
+   "notice_type": "can-standard",
+   "title": "Nowoczesne zarządzanie krajobrazem i infrastrukturą drogową poprzez inwentaryzację zasobów i budowę baz danych przestrzennych oraz uruchomienie nowych e-usług w mieście Zduńska Wola",
+   "buyer": "Miasto Zduńska Wola",
+   "buyer_country": "PL",
+   "published": "2026-12-23",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/896996-2026",
+   "cpv_label": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "72000000",
+    "72300000",
+    "72400000",
+    "72200000",
+    "38221000",
+    "48000000"
+   ],
+   "deadline": "",
+   "value": 1699939.04,
+   "currency": "PLN",
+   "winners": [
+    "SMART FACTOR Sp. z o.o."
+   ],
+   "description": "1. Przedmiotem zamówienia jest przeprowadzenie inwentaryzacji zasobów przestrzennych wraz z budową baz danych oraz uruchomienie e-usług publicznych w celu zwiększenie jakości zarządzania infrastrukturą drogową i krajobrazem miasta Zduńska Wola. 2. Szczegółowy opis przedmiotu zamówienia stanowi załącznik nr 5 do SWZ.",
+   "status": "",
+   "first_seen": "2026-12-23T14:18:01+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "cartographie",
+    "title_fr": "Inventaire du paysage et des routes, bases de données spatiales et e-services",
+    "summary": "Zduńska Wola fait inventorier ses ressources spatiales, constituer des bases de données et lancer des e-services pour gérer routes et paysage.",
+    "why": "Attribué à SMART FACTOR ; marché communal de données géographiques.",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-23T14:18:01+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:894872-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "894872-2026",
+   "notice_type": "can-standard",
+   "title": "Gewässervermessungen Elbe-Nordsee 2027 / 2028",
+   "buyer": "Wasserstraßen- und Schifffahrtsamt Elbe-Nordsee",
+   "buyer_country": "DE",
+   "published": "2026-12-23",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/894872-2026",
+   "cpv_label": "Services de cartographie maritime",
+   "countries": [
+    "DE"
+   ],
+   "cpv": [
+    "71354500",
+    "71353100"
+   ],
+   "deadline": "",
+   "value": 844930.0,
+   "currency": "EUR",
+   "winners": [
+    "Nicola Engineering GmbH"
+   ],
+   "description": "Zur Unterstützung der Aufgaben der Wasserstraßen- und Schifffahrtsverwaltung nach WaStrG soll die Geometrie von Teilen der Bundeswasserstraßen (Unterwassertopographie, Ufernahebereiche) vermessen werden. Die bei der Durchführung gewonnenen Messdaten sollen in nachfolgenden Arbeitsprozessen ausgewertet und vertragsgemäß zu Produkten verarbeitet werden. In diesem Wertschöpfungsprozess wird z. B. die eindeutige Umwandlung von sensorbezogenen Rohdaten in Koordinaten, Plausibilisierung sowie weitergehende Auswertungen stattfinden.",
+   "status": "",
+   "first_seen": "2026-12-23T14:18:01+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "cartographie",
+    "title_fr": "Levés bathymétriques et des berges des voies navigables Elbe–mer du Nord 2027-2028",
+    "summary": "Mesure de la topographie sous-marine et des abords de berges des voies navigables fédérales, puis traitement des données, pour 2027-2028.",
+    "why": "Attribué à Nicola Engineering ; levés hydrographiques sans offre Airbus directe.",
+    "industries": [
+     "maritime",
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-23T14:18:01+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:894746-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "894746-2026",
+   "notice_type": "cn-standard",
+   "title": "Wykonanie projektu budowlano-wykonawczego oraz robót budowlano-montażowych według tego projektu dla zadania pn. „Budowa wyprowadzeń SN 15kV z GPZ Kraski na potrzeby stacji ładowania pojazdów na MOP Kozanki Wielkie i MOP Zaborów”.",
+   "buyer": "ENERGA-OPERATOR S.A.",
+   "buyer_country": "PL",
+   "published": "2026-12-23",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/894746-2026",
+   "cpv_label": "Travaux de construction de lignes électriques",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "45231400",
+    "51000000",
+    "71000000",
+    "45100000",
+    "45110000",
+    "45111000",
+    "45112000",
+    "45113000",
+    "45223000",
+    "45222000",
+    "71300000",
+    "45232000",
+    "45236000",
+    "45300000",
+    "45450000",
+    "45440000",
+    "45510000",
+    "45520000",
+    "51100000",
+    "45310000",
+    "51900000",
+    "71330000",
+    "45220000",
+    "45400000",
+    "71340000",
+    "71350000",
+    "71500000",
+    "71355000",
+    "71356000",
+    "71520000",
+    "71540000",
+    "45311000",
+    "45314000",
+    "45317000",
+    "51110000",
+    "71220000",
+    "71320000",
+    "71354000",
+    "71510000",
+    "71352000",
+    "45000000"
+   ],
+   "deadline": "2027-02-01",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "1. Przedmiotem zamówienia jest wykonanie projektu budowlano-wykonawczego oraz robót budowlano-montażowych według tego projektu dla zadania pn. „Budowa wyprowadzeń SN 15kV z GPZ Kraski na potrzeby stacji ładowania pojazdów na MOP Kozanki Wielkie i MOP Zaborów”, składającego się w szczególności z: 1.1.Etapu I – wykonanie dokumentacji projektowej budowlano-wykonawczej, z wszelkimi wymaganymi prawem opiniami, uzgodnieniami i decyzjami wraz z pozyskaniem tytułów prawnych do nieruchomości niezbędnych do realizacji zadania, na podstawie Programu Funkcjonalno-Użytkowego (zwanego dalej „PFU”) i…",
+   "status": "",
+   "first_seen": "2026-12-23T14:18:01+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Conception et travaux de lignes 15 kV pour des bornes de recharge sur aires d'autoroute",
+    "summary": "Conception et construction de départs électriques 15 kV pour alimenter des stations de recharge de véhicules.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-23T14:18:01+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:894674-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "894674-2026",
+   "notice_type": "cn-standard",
+   "title": "Luftbild- und Laserscanbefliegung 2027-2029",
+   "buyer": "Landeshauptstadt München, Kommunalreferat",
+   "buyer_country": "DE",
+   "published": "2026-12-23",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/894674-2026",
+   "cpv_label": "Services de cartographie aérienne",
+   "countries": [
+    "DE"
+   ],
+   "cpv": [
+    "71354200",
+    "71355100"
+   ],
+   "deadline": "2027-02-03",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Gegenstand der ausgeschriebenen Leistung ist der Erwerb hochaufgelöster Nadir und Oblique Luftbilder (≤ 0,05 m/Pixel) mit hoher Überlappung (≥ 80% in Längs- und ≥ 60% in Querrichtung) für das 465 km² große Bearbeitungsgebiet im Großraum München.",
+   "status": "",
+   "first_seen": "2026-12-23T14:18:01+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "aerien_lidar",
+    "title_fr": "Prises de vues aériennes et relevés laser 2027-2029 du Grand Munich",
+    "summary": "Achat d'images aériennes verticales et obliques à 5 cm ou mieux, avec balayage laser d'après le titre, sur 465 km² autour de Munich, pour 2027-2029.",
+    "why": "Signal de demande urbaine pour la très haute résolution et le relief ; résolution hors de portée du satellite.",
+    "industries": [
+     "foncier",
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-23T14:18:01+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07da04:open",
+   "source": "fts",
+   "kind": "open",
+   "notice": "121923-2026",
+   "notice_type": "UK4",
+   "title": "Marine Survey and Monitoring Services",
+   "buyer": "Anglian Water Services Limited",
+   "buyer_country": "GB",
+   "published": "2026-12-23",
+   "url": "https://www.find-tender.service.gov.uk/Notice/121923-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "71313000",
+    "71351200",
+    "71351500",
+    "71351920",
+    "71351923",
+    "71353100",
+    "71354500",
+    "90711400",
+    "90711500"
+   ],
+   "deadline": "",
+   "value": 13000000.0,
+   "currency": "GBP",
+   "winners": [],
+   "description": "Anglian Water Services Limited intends to establish a Marine Survey and Monitoring Services Framework for its proposed Norfolk and Lincolnshire desalination projects and, where appropriate, future desalination requirements within the advertised scope.\nThe framework forms part of the Coastal Monitoring Phase 3 programme and covers specialist marine surveys, investigations, assessments and monitoring.\nServices will support feasibility, site selection, environmental assessment, design and consenting through to award of the Competitively Appointed Provider (CAP) contract. Construction and…",
+   "status": "",
+   "first_seen": "2026-12-23T14:18:01+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "environnement_climat",
+    "title_fr": "Accord-cadre d'études et de suivi marins pour des projets de dessalement",
+    "summary": "Anglian Water veut des études et un suivi marins, du choix des sites aux autorisations, pour le dessalement dans le Norfolk et le Lincolnshire.",
+    "why": "Surtout des campagnes en mer ; un suivi côtier par satellite pourrait au mieux compléter en sous-traitance.",
+    "industries": [
+     "maritime",
+     "foret_environnement",
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-23T14:18:01+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07d9c1:planned",
+   "source": "fts",
+   "kind": "planned",
+   "notice": "121805-2026",
+   "notice_type": "UK2",
+   "title": "B983 (2027) - Inspection of Submarine Cables",
+   "buyer": "Northern Ireland Electricity Networks Limited",
+   "buyer_country": "GB",
+   "published": "2026-12-23",
+   "url": "https://www.find-tender.service.gov.uk/Notice/121805-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "71351924",
+    "71354500",
+    "31321400",
+    "31321500"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "NIE Networks require an inspection of the Rathlin and Enniskillen submarine cables to verify the continued integrity and condition of these cables.  The Rathlin submarine cable connects Ballycastle to Rathlin Island and forms a critical component of the NIE Networks distribution system, providing the sole electrical connection between the mainland network and Rathlin Island. The existing asset comprises an approximately 10.5 km, 33 kV (energised at 11 kV) three-core 120 mm² submarine cable installed in 2007 between Ballycastle and Church Bay, Rathlin Island. The deepest point cable route is…",
+   "status": "",
+   "first_seen": "2026-12-23T14:18:01+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Inspection de câbles électriques sous-marins (2027)",
+    "summary": "NIE Networks prévoit d'inspecter en 2027 les câbles sous-marins de Rathlin et d'Enniskillen pour vérifier leur intégrité.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-23T14:18:01+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-0775ea:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "121826-2026",
+   "notice_type": "UK6",
+   "title": "UK6 Contract Award Notice - 715869481/715926479 - DOEA/0084-ShipVetting 2027-2032",
+   "buyer": "Ministry of Defence",
+   "buyer_country": "GB",
+   "published": "2026-12-23",
+   "url": "https://www.find-tender.service.gov.uk/Notice/121826-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "34512800",
+    "63726600",
+    "71354500",
+    "71631420",
+    "79212300",
+    "90714400"
+   ],
+   "deadline": "",
+   "value": 80595.0,
+   "currency": "GBP",
+   "winners": [
+    "ShipSure (Seatec UK Limited)"
+   ],
+   "description": "The Authority has a need for assurance vetting of Ocean Tankers under contract to the Authority, either directly, or obtained by fuel Suppliers for delivery to the Authority’s sites under the Authority’s fuel supply contracts.  The Authority has two ships on long term charter, which provide the majority of the Authority’s fuel transport requirement.  These ships will require annual TMSA.  The Authority also takes some fuel consignments under Delivery Duty Paid (DDP) conditions.  Under DDP, the supplier of the fuel is responsible for delivery, which normally involves that company chartering a…",
+   "status": "",
+   "first_seen": "2026-12-23T14:18:01+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "defense_securite",
+    "title_fr": "Vérification d'assurance des pétroliers affrétés par la Défense 2027-2032",
+    "summary": "Le ministère de la Défense fait évaluer la conformité des pétroliers qui livrent son carburant, pour 2027-2032.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-23T14:18:01+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-06af9d:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "121872-2026",
+   "notice_type": "UK6",
+   "title": "Multi-Disciplinary Consultancy Services Tranche1",
+   "buyer": "NHMF (NPC) LIMITED",
+   "buyer_country": "GB",
+   "published": "2026-12-23",
+   "url": "https://www.find-tender.service.gov.uk/Notice/121872-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "71241000",
+    "71315300",
+    "71315400",
+    "71354200",
+    "71355000",
+    "71540000",
+    "71621000",
+    "72224000",
+    "72263000",
+    "77231400",
+    "77231500",
+    "79410000",
+    "79421000",
+    "79422000",
+    "79994000",
+    "80511000",
+    "90711500",
+    "90713000",
+    "71315210",
+    "71353000",
+    "71354100",
+    "71541000"
+   ],
+   "deadline": "",
+   "value": 120000000.0,
+   "currency": "GBP",
+   "winners": [
+    "BURKINSHAW SURVEYING LIMITED",
+    "COTALITY U.K. LIMITED",
+    "CURRIE & BROWN UK LIMITED",
+    "DRONE PERSPECTIVE LTD",
+    "FAITHORN FARRELL TIMMS LLP",
+    "GLEEDS LLP",
+    "LANCASTER MALONEY MARTIN LTD",
+    "PARCOR LTD",
+    "PROCOM-IM Ltd T/A Procom Group",
+    "RAND ASSOCIATES CONSULTANCY SERVICES LIMITED",
+    "RAPLEYS LIMITED LIABILITY PARTNERSHIP",
+    "SAVILLS (UK) LIMITED",
+    "STORM TEMPEST LIMITED",
+    "TAYLOR LEWIS LIMITED"
+   ],
+   "description": "NHMF Frameworx on behalf of NHMF (NPC) members wishes to appoint a number of Consultancy Services to two Frameworks, one for Direct Awards, and one for Mini-Competitions.\nThe Frameworks are national covering England, Wales, Scotland and Northern Ireland with the ability to operate in specific geographical regions.\nThis tranche of work will include lots for:\nStock Condition Surveys\nAsset management Consultancy (including Procurement Consultancy, Strategy Support, Service reviews etc.,)\nEnergy Performance\nRetrofit Consultancy",
+   "status": "",
+   "first_seen": "2026-12-23T14:18:01+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Accords-cadres de conseil immobilier pluridisciplinaire (états du bâti, énergie)",
+    "summary": "Accords-cadres nationaux de conseil pour les membres de NHMF : diagnostics du parc immobilier, gestion d'actifs, performance énergétique.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-23T14:18:01+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
   {
    "id": "ted:894362-2026",
    "source": "ted",
@@ -798,6 +1688,51 @@
    "analysis_model": "claude_cli:sonnet"
   },
   {
+   "id": "fts:ocds-h6vhtk-07d8f9:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "121408-2026",
+   "notice_type": "UK5",
+   "title": "Remotely operated drone services for sites and watercourses",
+   "buyer": "YORKSHIRE WATER SERVICES LIMITED",
+   "buyer_country": "GB",
+   "published": "2026-12-22",
+   "url": "https://www.find-tender.service.gov.uk/Notice/121408-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "35613000",
+    "60440000",
+    "71700000",
+    "90733000"
+   ],
+   "deadline": "",
+   "value": 490293.0,
+   "currency": "GBP",
+   "winners": [
+    "ISTAR LIMITED"
+   ],
+   "description": "Yorkshire Water requires a single, integrated drone service to deliver proactive monitoring and rapid incident response through its existing drone in a box installation at key operational sites and along defined watercourse routes. Timely mobilisation is a critical operational priority, as increased winter rainfall, saturated ground and high river levels place additional pressure on wastewater networks, treatment works, stormwater storage and receiving rivers. The service must provide actionable visual information to support earlier identification of abnormal conditions, flooding and…",
+   "status": "",
+   "first_seen": "2026-12-23T14:18:01+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "aerien_lidar",
+    "title_fr": "Service de drones télépilotés pour la surveillance de sites et de cours d'eau",
+    "summary": "Yorkshire Water achète un service de drones en station pour surveiller ses sites et cours d'eau et réagir vite aux incidents et inondations.",
+    "why": "Attribué à ISTAR ; signal de demande pour la surveillance rapide des inondations et des réseaux d'eau.",
+    "industries": [
+     "infrastructures",
+     "foret_environnement"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-23T14:18:01+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
    "id": "fts:ocds-h6vhtk-07d8e6:award",
    "source": "fts",
    "kind": "award",
@@ -922,6 +1857,46 @@
     "fit": "faible"
    },
    "analysed_at": "2026-12-21T15:27:05+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-06d38d:open",
+   "source": "fts",
+   "kind": "open",
+   "notice": "121655-2026",
+   "notice_type": "UK4",
+   "title": "Manned Aircraft Mounted Lidar and Camera Instrumentation Retender",
+   "buyer": "ENVIRONMENT AGENCY",
+   "buyer_country": "GB",
+   "published": "2026-12-22",
+   "url": "https://www.find-tender.service.gov.uk/Notice/121655-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "38296000"
+   ],
+   "deadline": "2027-01-18",
+   "value": 3727048.04,
+   "currency": "GBP",
+   "winners": [],
+   "description": "Defra intend to run an open tender to procure two (2) Airborne Lidar and Camera Systems. \nThe systems will be used for mapping the terrestrial and coastal environment to fulfil our statutory requirements principally for flood and coastal risk management and incident response.  \nThe EA is looking for the Contractor to supply a fully integrated airborne lidar and aerial imaging system designed to deliver high-accuracy digital elevation data and 4 band NIR-RGB imagery.  \nThe camera must produce 4-band metric imagery suitable for orthophoto production and complementing the lidar data to support…",
+   "status": "",
+   "first_seen": "2026-12-16T03:06:03+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "aerien_lidar",
+    "title_fr": "Deux systèmes aéroportés LiDAR et caméra pour la cartographie du territoire",
+    "summary": "Achat de deux systèmes aéroportés intégrés LiDAR et caméra 4 bandes (PIR-RVB) pour produire modèles d'élévation et orthophotos, pour la gestion du risque d'inondation et littoral au Royaume-Uni.",
+    "why": "Achat d'équipement aérien, pas de données satellitaires ; signal de marché sur les modèles d'élévation et l'imagerie pour le risque d'inondation.",
+    "industries": [
+     "foret_environnement",
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-16T03:06:03+01:00",
    "analysis_model": "claude_cli:sonnet"
   },
   {
@@ -4615,46 +5590,6 @@
     "summary": "Accord-cadre pour réparer et réduire les fuites de SF6 sur les appareillages sous gaz des postes de transport électrique en Grande-Bretagne.",
     "why": "",
     "industries": [],
-    "fit": "faible"
-   },
-   "analysed_at": "2026-12-16T03:06:03+01:00",
-   "analysis_model": "claude_cli:sonnet"
-  },
-  {
-   "id": "fts:ocds-h6vhtk-06d38d:open",
-   "source": "fts",
-   "kind": "open",
-   "notice": "118890-2026",
-   "notice_type": "UK4",
-   "title": "Manned Aircraft Mounted Lidar and Camera Instrumentation Retender",
-   "buyer": "ENVIRONMENT AGENCY",
-   "buyer_country": "GB",
-   "published": "2026-12-15",
-   "url": "https://www.find-tender.service.gov.uk/Notice/118890-2026",
-   "cpv_label": "",
-   "countries": [
-    "GB"
-   ],
-   "cpv": [
-    "38296000"
-   ],
-   "deadline": "2027-01-18",
-   "value": 3727048.04,
-   "currency": "GBP",
-   "winners": [],
-   "description": "Defra intend to run an open tender to procure two (2) Airborne Lidar and Camera Systems and are asking for Expressions of Interest.\nThe systems will be used for mapping the terrestrial and coastal environment to fulfil our statutory requirements principally for flood and coastal risk management and incident response.  \nThe EA is looking for the Contractor to supply a fully integrated airborne lidar and aerial imaging system designed to deliver high-accuracy digital elevation data and 4 band NIR-RGB imagery.  \nThe camera must produce 4-band metric imagery suitable for orthophoto production…",
-   "status": "",
-   "first_seen": "2026-12-16T03:06:03+01:00",
-   "analysis": {
-    "relevant": true,
-    "segment": "aerien_lidar",
-    "title_fr": "Deux systèmes aéroportés LiDAR et caméra pour la cartographie du territoire",
-    "summary": "Achat de deux systèmes aéroportés intégrés LiDAR et caméra 4 bandes (PIR-RVB) pour produire modèles d'élévation et orthophotos, pour la gestion du risque d'inondation et littoral au Royaume-Uni.",
-    "why": "Achat d'équipement aérien, pas de données satellitaires ; signal de marché sur les modèles d'élévation et l'imagerie pour le risque d'inondation.",
-    "industries": [
-     "foret_environnement",
-     "infrastructures"
-    ],
     "fit": "faible"
    },
    "analysed_at": "2026-12-16T03:06:03+01:00",
