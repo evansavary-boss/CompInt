@@ -1,47 +1,47 @@
 {
  "fx": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "rates": {
-   "USD": 1.069,
-   "JPY": 172.84,
-   "CZK": 24.435,
-   "DKK": 7.4757,
-   "GBP": 0.83609,
-   "HUF": 366.55,
-   "PLN": 4.4338,
-   "RON": 5.349,
-   "SEK": 11.2555,
-   "CHF": 0.9247,
-   "ISK": 136.0,
-   "NOK": 10.609,
-   "TRY": 55.0132,
-   "AUD": 1.6458,
-   "BRL": 6.0686,
-   "CAD": 1.5345,
-   "CNY": 7.1692,
-   "HKD": 8.3749,
-   "IDR": 19702.15,
-   "ILS": 3.582,
-   "INR": 99.1975,
-   "KRW": 1431.26,
-   "MXN": 21.4137,
-   "MYR": 4.4636,
+   "USD": 1.0678,
+   "JPY": 172.73,
+   "CZK": 24.47,
+   "DKK": 7.4756,
+   "GBP": 0.8367,
+   "HUF": 366.83,
+   "PLN": 4.4325,
+   "RON": 5.3489,
+   "SEK": 11.2235,
+   "CHF": 0.9249,
+   "ISK": 135.8,
+   "NOK": 10.625,
+   "TRY": 54.9524,
+   "AUD": 1.6437,
+   "BRL": 6.0352,
+   "CAD": 1.5356,
+   "CNY": 7.1575,
+   "HKD": 8.3685,
+   "IDR": 19674.91,
+   "ILS": 3.5329,
+   "INR": 99.145,
+   "KRW": 1429.46,
+   "MXN": 21.4044,
+   "MYR": 4.4527,
    "NZD": 1.987,
-   "PHP": 68.657,
-   "SGD": 1.3909,
-   "THB": 36.448,
-   "ZAR": 19.0987
+   "PHP": 68.591,
+   "SGD": 1.3894,
+   "THB": 36.348,
+   "ZAR": 18.9923
   }
  },
- "updated_at": "2026-12-23T14:18:01+01:00",
+ "updated_at": "2026-12-24T14:27:40+01:00",
  "sources": [
   {
    "name": "TED",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "ok": true,
    "error": "",
-   "fetched": 59,
-   "kept": 45,
+   "fetched": 74,
+   "kept": 55,
    "via": "tender"
   },
   {
@@ -49,21 +49,21 @@
    "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
    "ok": true,
    "error": "",
-   "fetched": 1038,
-   "kept": 12,
+   "fetched": 974,
+   "kept": 10,
    "via": "tender"
   }
  ],
  "last_run": {
-  "new": 20,
+  "new": 13,
   "sources": [
    {
     "name": "TED",
     "url": "https://api.ted.europa.eu/v3/notices/search",
     "ok": true,
     "error": "",
-    "fetched": 59,
-    "kept": 45,
+    "fetched": 74,
+    "kept": 55,
     "via": "tender"
    },
    {
@@ -71,21 +71,576 @@
     "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
     "ok": true,
     "error": "",
-    "fetched": 1038,
-    "kept": 12,
+    "fetched": 974,
+    "kept": 10,
     "via": "tender"
    }
   ],
   "analysis": {
-   "analysed": 20,
-   "relevant": 8,
+   "analysed": 13,
+   "relevant": 4,
    "error": "",
-   "cost_usd": 0.0797
+   "cost_usd": 0.0544
   },
   "pruned": 0
  },
- "fts_synced_until": "2026-12-23T13:00:00",
+ "fts_synced_until": "2026-12-24T13:00:00",
  "tenders": [
+  {
+   "id": "ted:902966-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "902966-2026",
+   "notice_type": "can-standard",
+   "title": "REALISATION D'UNE ORTHOPHOTOGRAPHIE HIVER, D'UN LEVER LIDAR ET D'UN PHOTOMAILLAGE 3D SUR LE TERRITOIRE DE LA METROPOLE DE LYON",
+   "buyer": "CRAIG - Centre Régional Auvergne-Rhône-Alpes de l Information Géographique",
+   "buyer_country": "FR",
+   "published": "2026-12-24",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/902966-2026",
+   "cpv_label": "Services de photographie aérienne",
+   "countries": [
+    "FR"
+   ],
+   "cpv": [
+    "79961200",
+    "71354100"
+   ],
+   "deadline": "",
+   "value": 189420.0,
+   "currency": "EUR",
+   "winners": [
+    "ATGT Géomètre Expert - SA SCOP"
+   ],
+   "description": "La présente consultation concerne la réalisation d’une prise de vues aériennes hiver (verticales et obliques) et d’un lever LiDAR concomitant sur environ 676 km².",
+   "status": "",
+   "first_seen": "2026-12-24T14:27:40+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "aerien_lidar",
+    "title_fr": "Orthophotographie d'hiver, LiDAR et maillage 3D de la Métropole de Lyon",
+    "summary": "Le CRAIG attribue des prises de vues aériennes d'hiver, verticales et obliques, avec levé LiDAR sur environ 676 km² de la Métropole de Lyon.",
+    "why": "Attribué à ATGT Géomètre Expert : signal d'achat de données 3D urbaines par voie aérienne.",
+    "industries": [
+     "infrastructures",
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-24T14:27:40+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:902687-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "902687-2026",
+   "notice_type": "can-standard",
+   "title": "“SISTEM INFORMATIC INTEGRAT DE MONITORIZARE OPERAȚIONALĂ” finanțat din Aport de capital",
+   "buyer": "EXPLOATARE SISTEM ZONAL PRAHOVA SA",
+   "buyer_country": "RO",
+   "published": "2026-12-24",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/902687-2026",
+   "cpv_label": "Matériel de communication de données",
+   "countries": [
+    "RO"
+   ],
+   "cpv": [
+    "32581000",
+    "38221000",
+    "42961200",
+    "48000000",
+    "48820000",
+    "51210000",
+    "72260000",
+    "72321000",
+    "80533100"
+   ],
+   "deadline": "",
+   "value": 12666667.0,
+   "currency": "RON",
+   "winners": [],
+   "description": "Obiectul contractului ce urmează a fi atribuit constă în furnizarea si prestarea serviciilor de dezvoltare si implementare a unui ”SISTEM INFORMATIC INTEGRAT DE MONITORIZARE OPERAȚIONALĂ” care va putea asigura pe termen lung sustenabilitatea generală a companiei din punct de vedere al disponibilității și mobilității de personal, din perspectiva asigurării suportului logistic și implicit din punct de vedere al costurilor, în perioada convenită şi în conformitate cu obligaţiile asumate prin contract, cu urmatoarele componente principale: 1. Componenta GIS, care va permite gestionarea si…",
+   "status": "",
+   "first_seen": "2026-12-24T14:27:40+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Système informatique intégré de suivi opérationnel avec composante SIG",
+    "summary": "Exploatare Sistem Zonal Prahova achète le développement et le déploiement d'un système de suivi opérationnel comprenant un module SIG.",
+    "why": "Informatique d'exploitation avec SIG interne, sans besoin de données d'observation de la Terre.",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-24T14:27:40+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:902491-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "902491-2026",
+   "notice_type": "cn-standard",
+   "title": "Weiterführung digitalen Kanalkatasters",
+   "buyer": "Stadt Lauf a. d. Pegnitz",
+   "buyer_country": "DE",
+   "published": "2026-12-24",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/902491-2026",
+   "cpv_label": "Services de conception technique pour la construction d'ouvrages de génie civil",
+   "countries": [
+    "DE"
+   ],
+   "cpv": [
+    "71322000",
+    "71354300"
+   ],
+   "deadline": "2027-01-18",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Vermessung = Planung / Ausschreibung / Überwachung ; Kanalreinigung = Planung / Ausschreibung / Überwachung / Zustandserfassung / Zustandsbewertung / Sanierungsplanung",
+   "status": "",
+   "first_seen": "2026-12-24T14:27:40+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Poursuite du cadastre numérique des réseaux d'assainissement",
+    "summary": "La ville de Lauf an der Pegnitz achète des prestations de levé, de curage, d'état des lieux et de planification de la réhabilitation de ses canalisations.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-24T14:27:40+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:902367-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "902367-2026",
+   "notice_type": "cn-standard",
+   "title": "Acord Cadru – Servicii Cadastrale – 36 luni",
+   "buyer": "MUNICIPIUL BACAU",
+   "buyer_country": "RO",
+   "published": "2026-12-24",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/902367-2026",
+   "cpv_label": "Services cadastraux",
+   "countries": [
+    "RO"
+   ],
+   "cpv": [
+    "71354300"
+   ],
+   "deadline": "2027-01-28",
+   "value": 11228220.0,
+   "currency": "RON",
+   "winners": [],
+   "description": "Servicii de cadastru și publicitate imobiliară, necesare reglementării situației juridice a imobilelor, asupra cărora Municipiul Bacău deține drept de proprietate sau alte drepturi reale precum si a efectuarii operatiunilor tehnice (planuri topografice ) necesare introducerii imobilelor terenurilor/constructiilor in inventarul bunurilor ce apartin domeniului public/privat al UAT Mun. Bacau. Acordul- cadru se va încheia cu 1 singur operator economic iar atribuirea Contractelor subsecvente încheiate în baza Acordului cadru se va efectua fără reluarea competiției. Acordul-cadru se va încheia pe…",
+   "status": "",
+   "first_seen": "2026-12-24T14:27:40+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "cartographie",
+    "title_fr": "Accord-cadre de services cadastraux pour la ville de Bacău",
+    "summary": "Services de cadastre et plans topographiques pour régulariser et inventorier les biens immobiliers de la ville de Bacău, sur 36 mois.",
+    "why": "",
+    "industries": [
+     "foncier"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-24T14:27:40+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:902295-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "902295-2026",
+   "notice_type": "can-standard",
+   "title": "Servicii de amenajare a pădurilor",
+   "buyer": "REGIA NATIONALA A PADURILOR - ROMSILVA RA",
+   "buyer_country": "RO",
+   "published": "2026-12-24",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/902295-2026",
+   "cpv_label": "Services de conception d'études",
+   "countries": [
+    "RO"
+   ],
+   "cpv": [
+    "79311100",
+    "71354100",
+    "77230000",
+    "77231400",
+    "90711000"
+   ],
+   "deadline": "",
+   "value": 5051224.3,
+   "currency": "RON",
+   "winners": [
+    "INSTITUTUL NATIONAL DE CERCETARE-DEZVOLTARE IN SILVICULTURA MARIN DRACEA",
+    "Padopotera",
+    "NOCO CARPATIC"
+   ],
+   "description": "Serviciile de amenajare a pădurilor se vor atribui în anul 2026 prin incheierea unui contract pe fiecare lot. Suprafața cumulată a loturilor este 278.651,04 ha. Suprafața fiecărui lot este precizată în descrierea loturilor. Serviciile presupun elaborarea amenajamentului silvic, un produs al activităţii de amenajare cu conţinut tehnico-organizatoric, fundamentat ecologic, prin care se stabilesc, pentru o perioadă de timp, lucrările necesare a fi executate într-o unitate de producţie, în scopul aducerii şi, ulterior, al menţinerii caracteristicilor structurale ale arboretelor şi ale pădurii în…",
+   "status": "",
+   "first_seen": "2026-12-24T14:27:40+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Élaboration de plans d'aménagement forestier sur environ 278 650 ha",
+    "summary": "Romsilva attribue par lots l'élaboration de plans d'aménagement forestier couvrant 278 651 ha, en 2026.",
+    "why": "Signal sur la gestion forestière en Roumanie ; l'avis ne mentionne ni imagerie ni télédétection.",
+    "industries": [
+     "foret_environnement"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-24T14:27:40+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:902176-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "902176-2026",
+   "notice_type": "cn-standard",
+   "title": "AQUA MONTIS” Διευθέτηση χειμάρρων στις ορεινές λεκάνες εντός περιοχών ευθύνης των Δασαρχείων Λάρισας, Λαμίας, Τρικάλων, Μουζακίου και Αγιάς και εντός των ορίων του Υ.Δ. Θεσσαλίας (EL08)",
+   "buyer": "Υπουργείο Περιβάλλοντος και Ενέργειας",
+   "buyer_country": "GR",
+   "published": "2026-12-24",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/902176-2026",
+   "cpv_label": "Travaux de construction de barrages et d'ouvrages fixes similaires",
+   "countries": [
+    "GR"
+   ],
+   "cpv": [
+    "45247200",
+    "45240000",
+    "45112500",
+    "45112400",
+    "45233120",
+    "45223500",
+    "45231110",
+    "44175000",
+    "45262510",
+    "71320000",
+    "71354100",
+    "45453100",
+    "77310000",
+    "45342000"
+   ],
+   "deadline": "2027-01-29",
+   "value": 78232538.97,
+   "currency": "EUR",
+   "winners": [],
+   "description": "Στο αντικείμενο του υπό ανάθεση Έργου περιλαμβάνεται: i. η εκπόνηση από τον ανάδοχο και η υποβολή, προς το αρμόδιο αποφαινόμενο όργανο της Αναθέτουσας Αρχής, για έγκριση, της οριστικής δασοτεχνικής μελέτης διευθέτησης χειμάρρων και ορεινών λεκανών απορροής (στο εξής η «Μελέτη»), η οποία θα αφορά τις εργασίες που περιγράφονται στο κατωτέρω σημείο (ii). Κατά την εκπόνηση της Μελέτης στο πλαίσιο εκτέλεσης της Σύμβασης και σύμφωνα με τις υποδείξεις της αρμόδιας Διευθύνουσας Υπηρεσίας, οι τελικές υπό έγκριση θέσεις και επεμβάσεις δύνανται να διαφοροποιηθούν σε σχέση με την Εγκεκριμένη…",
+   "status": "",
+   "first_seen": "2026-12-24T14:27:40+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Correction de torrents dans les bassins de montagne de cinq secteurs forestiers de Thessalie",
+    "summary": "Étude définitive et travaux de correction de torrents dans les secteurs forestiers de Larissa, Lamia, Trikala, Mouzaki et Agia (AQUA MONTIS).",
+    "why": "",
+    "industries": [
+     "foret_environnement",
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-24T14:27:40+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:901507-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "901507-2026",
+   "notice_type": "can-standard",
+   "title": "KM fasorfenntartási, kaszálási feladatok ellát.",
+   "buyer": "Budapest Főváros II. Kerületi Önkormányzat",
+   "buyer_country": "HU",
+   "published": "2026-12-24",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/901507-2026",
+   "cpv_label": "Réalisation et entretien d'espaces verts",
+   "countries": [
+    "HU"
+   ],
+   "cpv": [
+    "77310000",
+    "71354300",
+    "43325000",
+    "45112711",
+    "45236250",
+    "77300000",
+    "77313000",
+    "77314100",
+    "77315000",
+    "90610000"
+   ],
+   "deadline": "",
+   "value": 1500000000.0,
+   "currency": "HUF",
+   "winners": [],
+   "description": "Keretmegállapodás keretében Ajánlatkérő részére Budapest Főváros II. kerület közigazgatási területén belül fasorfenntartási, kaszálási feladatok ellátása.",
+   "status": "",
+   "first_seen": "2026-12-24T14:27:40+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Entretien des arbres d'alignement et fauchage dans le IIe arrondissement de Budapest",
+    "summary": "Accord-cadre attribué pour l'entretien des arbres d'alignement et le fauchage sur le territoire du IIe arrondissement de Budapest.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-24T14:27:40+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:900863-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "900863-2026",
+   "notice_type": "cn-standard",
+   "title": "Bayernbefliegung 2027, LDBV",
+   "buyer": "Freistaat Bayern vertreten durch das Bayerische Landesamt für Steuern - Zentrale Vergabestelle -",
+   "buyer_country": "DE",
+   "published": "2026-12-24",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/900863-2026",
+   "cpv_label": "Services de cartographie aérienne",
+   "countries": [
+    "DE"
+   ],
+   "cpv": [
+    "71354200"
+   ],
+   "deadline": "2027-02-02",
+   "value": 1.0,
+   "currency": "EUR",
+   "winners": [],
+   "description": "Bayernbefliegung 2027, LDBV Beschaffung von georeferenzierten Luftbildern samt Metadaten zur Ableitung von photogrammetrischen Folgeprodukten wie z.B. DOP oder DOM für das bayerische Landesamt für Digitalisierung, Breitband und Vermessung (LDBV, Auftraggeber (AG)).",
+   "status": "",
+   "first_seen": "2026-12-24T14:27:40+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "aerien_lidar",
+    "title_fr": "Campagne de photographies aériennes de la Bavière 2027",
+    "summary": "Le Land de Bavière achète des images aériennes géoréférencées et leurs métadonnées pour produire en 2027 des orthophotos et des modèles numériques de surface.",
+    "why": "Besoin d'orthophotos et de modèles de surface à l'échelle régionale, demandé ici par voie aérienne.",
+    "industries": [
+     "foncier",
+     "agriculture",
+     "foret_environnement"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-24T14:27:40+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:900086-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "900086-2026",
+   "notice_type": "cn-standard",
+   "title": "\"AQUA MONTIS” Διευθέτηση χειμάρρων στις ορεινές λεκάνες εντός περιοχών ευθύνης του Δασαρχείου Καλαμπάκας και εντός των ορίων του Υ.Δ. Θεσσαλίας (EL08)",
+   "buyer": "Υπουργείο Περιβάλλοντος και Ενέργειας",
+   "buyer_country": "GR",
+   "published": "2026-12-24",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/900086-2026",
+   "cpv_label": "Travaux de construction de barrages et d'ouvrages fixes similaires",
+   "countries": [
+    "GR"
+   ],
+   "cpv": [
+    "45247200",
+    "45247210",
+    "45247211",
+    "45247212",
+    "45247220",
+    "45240000",
+    "45112500",
+    "45112400",
+    "45112420",
+    "45112310",
+    "45233120",
+    "45233160",
+    "45233141",
+    "45233142",
+    "45223500",
+    "45262311",
+    "44141000",
+    "45231110",
+    "44175000",
+    "45262510",
+    "45453100",
+    "77310000",
+    "34928200",
+    "45342000",
+    "77200000",
+    "77231300",
+    "71320000",
+    "77231900",
+    "90712200",
+    "79421200",
+    "79930000",
+    "71354100"
+   ],
+   "deadline": "2027-01-28",
+   "value": 36525156.77,
+   "currency": "EUR",
+   "winners": [],
+   "description": "Στο αντικείμενο του υπό ανάθεση Έργου περιλαμβάνεται: i. η εκπόνηση από τον ανάδοχο και η υποβολή, προς το αρμόδιο αποφαινόμενο όργανο της Αναθέτουσας Αρχής, για έγκριση, της οριστικής δασοτεχνικής μελέτης διευθέτησης χειμάρρων και ορεινών λεκανών απορροής, η οποία θα αφορά τις εργασίες που περιγράφονται στο υπό στοιχεία (ii) κατωτέρω (στο εξής η «Μελέτη»). Κατά την εκπόνηση της Μελέτης στο πλαίσιο εκτέλεσης της Σύμβασης και σύμφωνα με τις υποδείξεις της αρμόδιας Διευθύνουσας Υπηρεσίας, οι τελικές υπό έγκριση θέσεις και επεμβάσεις δύνανται να διαφοροποιηθούν σε σχέση με την Εγκεκριμένη…",
+   "status": "",
+   "first_seen": "2026-12-24T14:27:40+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Correction de torrents dans les bassins de montagne du secteur forestier de Kalambaka",
+    "summary": "Étude définitive et travaux de correction de torrents et de bassins versants de montagne en Thessalie (projet AQUA MONTIS).",
+    "why": "",
+    "industries": [
+     "foret_environnement",
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-24T14:27:40+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "ted:900020-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "900020-2026",
+   "notice_type": "cn-standard",
+   "title": "KM parkok, zöldfelületek fenntartási fel. ellát.",
+   "buyer": "Budapest Főváros II. Kerületi Önkormányzat",
+   "buyer_country": "HU",
+   "published": "2026-12-24",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/900020-2026",
+   "cpv_label": "Services d'entretien de parcs",
+   "countries": [
+    "HU"
+   ],
+   "cpv": [
+    "77313000",
+    "77300000",
+    "43325000",
+    "45112711",
+    "45236250",
+    "71354300",
+    "77310000",
+    "77314100",
+    "77315000",
+    "90610000"
+   ],
+   "deadline": "2027-01-11",
+   "value": 4500000000.0,
+   "currency": "HUF",
+   "winners": [],
+   "description": "Keretmegállapodás keretében Ajánlatkérő részére Budapest Főváros II. kerület közigazgatási területén belül parkok, zöldfelületek fenntartási feladatainak ellátása. Karakterkorlátra tekintettel a VI.3) pont (BT-300) folytatása: 7) A szerződéskötés feltétele, hogy a nyertes Ajánlattevő az Sz/1. alkalmassági követelmény szerint bemutatott, a hulladékjegyzékről szóló 72/2013. (VIII. 27.) VM rendelet 2. sz. melléklete szerinti 20 02 01 HAK kódszámú biológiailag lebomló hulladék, 20 02 02 HAK kódszámú talaj és kövek hulladék, valamint 17 09 04 HAK kódszámú kevert építési bontási hulladék…",
+   "status": "",
+   "first_seen": "2026-12-24T14:27:40+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "environnement_climat",
+    "title_fr": "Entretien des parcs et espaces verts du IIe arrondissement de Budapest",
+    "summary": "Accord-cadre d'entretien des parcs et espaces verts sur le territoire du IIe arrondissement de Budapest.",
+    "why": "",
+    "industries": [],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-24T14:27:40+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07daeb:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "122312-2026",
+   "notice_type": "UK6",
+   "title": "GIS Cloud Consultancy Services",
+   "buyer": "Natural Resources Wales",
+   "buyer_country": "GB",
+   "published": "2026-12-24",
+   "url": "https://www.find-tender.service.gov.uk/Notice/122312-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "72200000"
+   ],
+   "deadline": "",
+   "value": 800000.0,
+   "currency": "GBP",
+   "winners": [
+    "ESRI UK Ltd"
+   ],
+   "description": "Provision of GIS Cloud Consultancy Services on a project-by-project basis with no commitment to spend.",
+   "status": "",
+   "first_seen": "2026-12-24T14:27:40+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "cartographie",
+    "title_fr": "Conseil en SIG dans le cloud, à la demande",
+    "summary": "Natural Resources Wales attribue des prestations de conseil en SIG cloud, commandées projet par projet sans engagement de dépense.",
+    "why": "Attribué à ESRI UK : signal sur l'environnement SIG de l'organisme.",
+    "industries": [
+     "foret_environnement"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-24T14:27:40+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07dad6:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "122280-2026",
+   "notice_type": "UK6",
+   "title": "GIS Cloud Consultancy Services",
+   "buyer": "Natural Resources Wales",
+   "buyer_country": "GB",
+   "published": "2026-12-24",
+   "url": "https://www.find-tender.service.gov.uk/Notice/122280-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "72200000"
+   ],
+   "deadline": "",
+   "value": 800000.0,
+   "currency": "GBP",
+   "winners": [
+    "ESRI UK Ltd"
+   ],
+   "description": "Provision of expert technical support and advice on enhancements to new and existing ESRI systems integral to NRW's strategic mapping solutions.",
+   "status": "",
+   "first_seen": "2026-12-24T14:27:40+01:00",
+   "analysis": {
+    "relevant": true,
+    "segment": "cartographie",
+    "title_fr": "Appui expert à l'évolution des systèmes SIG ESRI",
+    "summary": "Natural Resources Wales attribue un appui technique expert pour faire évoluer les systèmes ESRI de ses solutions de cartographie stratégique.",
+    "why": "Attribué à ESRI UK : l'organisme s'appuie sur l'écosystème ESRI.",
+    "industries": [
+     "foret_environnement"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-24T14:27:40+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
   {
    "id": "ted:899216-2026",
    "source": "ted",
@@ -768,6 +1323,45 @@
     "fit": "faible"
    },
    "analysed_at": "2026-12-23T14:18:01+01:00",
+   "analysis_model": "claude_cli:sonnet"
+  },
+  {
+   "id": "fts:ocds-h6vhtk-07da35:planned",
+   "source": "fts",
+   "kind": "planned",
+   "notice": "122025-2026",
+   "notice_type": "UK3",
+   "title": "pro_25876 - Digital Display Screens (DDS) Service Support Contract 27-31",
+   "buyer": "National Highways Limited",
+   "buyer_country": "GB",
+   "published": "2026-12-23",
+   "url": "https://www.find-tender.service.gov.uk/Notice/122025-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "72611000"
+   ],
+   "deadline": "",
+   "value": 1400000.0,
+   "currency": "GBP",
+   "winners": [],
+   "description": "National Highways intends to procure a national maintenance and technical support service for its existing Dynamic Display Systems (DDS), located across approximately 12 operational and test sites throughout England.\nThe requirement will include second- and third-line technical support, preventative and reactive maintenance, incident management, software and licensing support, replacement components, secure remote engineering access and associated technical services.\nThe systems support National Highways' operational control rooms and are essential to maintaining the availability of CCTV…",
+   "status": "",
+   "first_seen": "2026-12-24T14:27:40+01:00",
+   "analysis": {
+    "relevant": false,
+    "segment": "defense_securite",
+    "title_fr": "Maintenance des écrans d'affichage dynamique des salles de contrôle routières (2027-2031)",
+    "summary": "National Highways prévoit d'acheter la maintenance et le support technique de ses systèmes d'affichage dynamique sur environ 12 sites en Angleterre.",
+    "why": "",
+    "industries": [
+     "infrastructures"
+    ],
+    "fit": "faible"
+   },
+   "analysed_at": "2026-12-24T14:27:40+01:00",
    "analysis_model": "claude_cli:sonnet"
   },
   {
