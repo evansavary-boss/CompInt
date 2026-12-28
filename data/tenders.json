@@ -1,47 +1,47 @@
 {
  "fx": {
-  "date": "2026-12-24",
+  "date": "2026-12-28",
   "rates": {
-   "USD": 1.0695,
-   "JPY": 173.21,
-   "CZK": 24.493,
-   "DKK": 7.4748,
-   "GBP": 0.83718,
-   "HUF": 365.58,
-   "PLN": 4.4243,
-   "RON": 5.3489,
-   "SEK": 11.238,
-   "CHF": 0.9249,
-   "ISK": 135.8,
-   "NOK": 10.664,
-   "TRY": 55.1905,
-   "AUD": 1.6412,
-   "BRL": 6.0418,
-   "CAD": 1.5362,
-   "CNY": 7.1433,
-   "HKD": 8.3825,
-   "IDR": 19709.66,
-   "ILS": 3.5323,
-   "INR": 99.3505,
-   "KRW": 1427.52,
-   "MXN": 21.322,
-   "MYR": 4.4481,
-   "NZD": 1.9855,
-   "PHP": 68.56,
-   "SGD": 1.3894,
-   "THB": 36.267,
-   "ZAR": 18.9841
+   "USD": 1.0677,
+   "JPY": 173.58,
+   "CZK": 24.518,
+   "DKK": 7.4747,
+   "GBP": 0.83538,
+   "HUF": 365.85,
+   "PLN": 4.443,
+   "RON": 5.3487,
+   "SEK": 11.2335,
+   "CHF": 0.9237,
+   "ISK": 135.6,
+   "NOK": 10.6288,
+   "TRY": 55.1446,
+   "AUD": 1.6424,
+   "BRL": 6.0621,
+   "CAD": 1.5321,
+   "CNY": 7.1355,
+   "HKD": 8.3699,
+   "IDR": 19696.93,
+   "ILS": 3.55,
+   "INR": 99.8255,
+   "KRW": 1430.08,
+   "MXN": 21.3089,
+   "MYR": 4.4496,
+   "NZD": 1.9853,
+   "PHP": 68.815,
+   "SGD": 1.3892,
+   "THB": 36.345,
+   "ZAR": 19.0743
   }
  },
- "updated_at": "2026-12-27T13:48:48+01:00",
+ "updated_at": "2026-12-28T16:44:39+01:00",
  "sources": [
   {
    "name": "TED",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "ok": true,
    "error": "",
-   "fetched": 34,
-   "kept": 25,
+   "fetched": 19,
+   "kept": 14,
    "via": "tender"
   },
   {
@@ -49,21 +49,21 @@
    "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
    "ok": true,
    "error": "",
-   "fetched": 0,
+   "fetched": 6,
    "kept": 0,
    "via": "tender"
   }
  ],
  "last_run": {
-  "new": 0,
+  "new": 4,
   "sources": [
    {
     "name": "TED",
     "url": "https://api.ted.europa.eu/v3/notices/search",
     "ok": true,
     "error": "",
-    "fetched": 34,
-    "kept": 25,
+    "fetched": 19,
+    "kept": 14,
     "via": "tender"
    },
    {
@@ -71,7 +71,7 @@
     "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
     "ok": true,
     "error": "",
-    "fetched": 0,
+    "fetched": 6,
     "kept": 0,
     "via": "tender"
    }
@@ -79,13 +79,135 @@
   "analysis": {
    "analysed": 0,
    "relevant": 0,
-   "error": "",
+   "error": "analyse interrompue : Claude Code can't use your Claude subscription, usually because your plan has ended or a payment is past due · Pay or renew at https://claude.ai/settings/billing (if you just paid, try again shortly)",
    "cost_usd": null
   },
   "pruned": 0
  },
- "fts_synced_until": "2026-12-27T12:00:00",
+ "fts_synced_until": "2026-12-28T15:00:00",
  "tenders": [
+  {
+   "id": "ted:904494-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "904494-2026",
+   "notice_type": "cn-standard",
+   "title": "CRE_2026_097-Fourniture d'un GIS 245kV",
+   "buyer": "Creos Luxembourg S.A.",
+   "buyer_country": "LU",
+   "published": "2026-12-28",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/904494-2026",
+   "cpv_label": "Systèmes d'information géographique (GIS ou équivalent)",
+   "countries": [
+    "LU"
+   ],
+   "cpv": [
+    "38221000",
+    "31170000"
+   ],
+   "deadline": "2027-01-25",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Fourniture et installation d’une installation GIS 245kV pour un nouveau projet au Luxembourg. Le marché se constitue d’un seul Lot.",
+   "status": "",
+   "first_seen": "2026-12-28T16:44:39+01:00",
+   "analysis": {},
+   "analysed_at": "",
+   "analysis_model": ""
+  },
+  {
+   "id": "ted:903800-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "903800-2026",
+   "notice_type": "can-standard",
+   "title": "Cartographie des réseaux",
+   "buyer": "Société d'Habitation des Alpes - Pluralis",
+   "buyer_country": "FR",
+   "published": "2026-12-28",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/903800-2026",
+   "cpv_label": "Services de cartographie numérique",
+   "countries": [
+    "FR"
+   ],
+   "cpv": [
+    "71354100"
+   ],
+   "deadline": "",
+   "value": 400000.0,
+   "currency": "EUR",
+   "winners": [
+    "GEOFIT",
+    "ECARTIP"
+   ],
+   "description": "du patrimoine de la SHA",
+   "status": "",
+   "first_seen": "2026-12-28T16:44:39+01:00",
+   "analysis": {},
+   "analysed_at": "",
+   "analysis_model": ""
+  },
+  {
+   "id": "ted:903610-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "903610-2026",
+   "notice_type": "cn-standard",
+   "title": "Διακήρυξη ανοικτής διαδικασίας για την επιλογή αναδόχου για την εκπόνηση της μελέτης \"ΨΗΦΙΑΚΑ ΥΨΟΜΕΤΡΙΚΑ ΥΠΟΒΑΘΡΑ ΥΨΗΛΗΣ ΑΝΑΛΥΣΗΣ II\"",
+   "buyer": "ΕΛΛΗΝΙΚΟ ΚΤΗΜΑΤΟΛΟΓΙΟ",
+   "buyer_country": "GR",
+   "published": "2026-12-28",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/903610-2026",
+   "cpv_label": "Services de photogrammétrie",
+   "countries": [
+    "GR"
+   ],
+   "cpv": [
+    "71355100",
+    "71354200"
+   ],
+   "deadline": "2027-02-05",
+   "value": 4727781.86,
+   "currency": "EUR",
+   "winners": [],
+   "description": "Αντικείμενο της σύμβασης είναι η δημιουργία ενός, υψηλής ανάλυσης και ακρίβειας, ψηφιακού υψομετρικού μοντέλου για την κάλυψη των αναγκών τόσο του Ελληνικού Κτηματολογίου όσο και άλλων φορέων του δημοσίου και ιδιωτικού τομέα. Αφορά δε περίπου το μισό της έκτασης της Ελλάδας, συγκεκριμένα την Ήπειρο (με τα νησιά του Βόρειου Ιονίου), τη Μακεδονία, τμήμα της Θράκης, τη Θεσσαλία (με τα νησιά των Σποράδων πλην της Σκύρου), τα νησιά του βορείου Αιγαίου (πλην της Σαμοθράκης) και τα νησιά των Δωδεκανήσων (με το νησιωτικό σύμπλεγμα του Καστελόριζου). Ο καθορισμός των περιοχών ενδιαφέροντος της…",
+   "status": "",
+   "first_seen": "2026-12-28T16:44:39+01:00",
+   "analysis": {},
+   "analysed_at": "",
+   "analysis_model": ""
+  },
+  {
+   "id": "ted:903540-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "903540-2026",
+   "notice_type": "cn-standard",
+   "title": "Servicii de întocmire documentaţii cadastrale şi rapoarte de evaluare in vederea dobândirii de către Statul Român, prin expropriere/transfer, după caz, a imobilelor necesare executării lucrării ”Varianta de ocolire Gura Humorului”",
+   "buyer": "COMPANIA NATIONALA DE ADMINISTRARE A INFRASTRUCTURII RUTIERE S.A.",
+   "buyer_country": "RO",
+   "published": "2026-12-28",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/903540-2026",
+   "cpv_label": "Services cadastraux",
+   "countries": [
+    "RO"
+   ],
+   "cpv": [
+    "71354300",
+    "79419000"
+   ],
+   "deadline": "2027-02-05",
+   "value": 1627190.0,
+   "currency": "RON",
+   "winners": [],
+   "description": "Servicii de întocmire documentaţii cadastrale şi rapoarte de evaluare in vederea dobândirii de către Statul Român, prin expropriere/transfer, după caz, a imobilelor necesare executării lucrării ”Varianta de ocolire Gura Humorului”, in conformitate cu cerintele din documentatia de atribuire. Termenul limita pana la care un operator economic interesat de participarea la procedura de achizitie publica are dreptul de a solicita clarificari in legatura cu documentatia de atribuire este de 18 zile inainte de termenul limita de depunere a ofertelor. Autoritatea contractanta va raspunde in mod clar…",
+   "status": "",
+   "first_seen": "2026-12-28T16:44:39+01:00",
+   "analysis": {},
+   "analysed_at": "",
+   "analysis_model": ""
+  },
   {
    "id": "ted:902966-2026",
    "source": "ted",
