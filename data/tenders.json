@@ -33,15 +33,15 @@
    "ZAR": 19.0743
   }
  },
- "updated_at": "2026-12-28T16:44:39+01:00",
+ "updated_at": "2026-12-29T15:43:02+01:00",
  "sources": [
   {
    "name": "TED",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "ok": true,
    "error": "",
-   "fetched": 19,
-   "kept": 14,
+   "fetched": 16,
+   "kept": 11,
    "via": "tender"
   },
   {
@@ -49,21 +49,21 @@
    "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
    "ok": true,
    "error": "",
-   "fetched": 6,
+   "fetched": 105,
    "kept": 0,
    "via": "tender"
   }
  ],
  "last_run": {
-  "new": 4,
+  "new": 7,
   "sources": [
    {
     "name": "TED",
     "url": "https://api.ted.europa.eu/v3/notices/search",
     "ok": true,
     "error": "",
-    "fetched": 19,
-    "kept": 14,
+    "fetched": 16,
+    "kept": 11,
     "via": "tender"
    },
    {
@@ -71,7 +71,7 @@
     "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
     "ok": true,
     "error": "",
-    "fetched": 6,
+    "fetched": 105,
     "kept": 0,
     "via": "tender"
    }
@@ -84,8 +84,259 @@
   },
   "pruned": 0
  },
- "fts_synced_until": "2026-12-28T15:00:00",
+ "fts_synced_until": "2026-12-29T14:00:00",
  "tenders": [
+  {
+   "id": "ted:906873-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "906873-2026",
+   "notice_type": "can-standard",
+   "title": "Katastrimõõdistamise tellimine Rail Baltica projekti raames: pakkumuse esitamise kutse nr 126 (Pärnu maakond, Saarde vald)",
+   "buyer": "Maa- ja Ruumiamet",
+   "buyer_country": "EE",
+   "published": "2026-12-29",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/906873-2026",
+   "cpv_label": "Services cadastraux",
+   "countries": [
+    "EE"
+   ],
+   "cpv": [
+    "71354300",
+    "71355200",
+    "71400000"
+   ],
+   "deadline": "",
+   "value": 2300.0,
+   "currency": "EUR",
+   "winners": [
+    "Piirimärk OÜ"
+   ],
+   "description": "Hankelepingu esemeks on Pärnu maakonnas Saarde vallas paikneva kolme (3) kinnisasja jagamise tulemusena uute katastriüksuste moodustamine. Tööde täpsem kirjeldus on esitatud Exceli tabelis. / Kõrvaldamise alused ja kvalifitseerimistingimused: Vaata hanke alusdokumentidest",
+   "status": "",
+   "first_seen": "2026-12-29T15:43:02+01:00",
+   "analysis": {},
+   "analysed_at": "",
+   "analysis_model": ""
+  },
+  {
+   "id": "ted:906825-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "906825-2026",
+   "notice_type": "cn-standard",
+   "title": "Opracowanie kompletnej dokumentacji projektowo-kosztorysowej dla zadania pn.:„Zabezpieczenie przeciwpowodziowe w zlewni rzeki m.in. Malawka, Przyrwa, Matysówka, Mikośka, Paryja, Czekaj, Hermanówka i inne poprzez kompleksową realizację działań w zakresie odcinkowego: kształtowania przekroju podłużnego i poprzecznego koryta cieku, budowy obwałowań, budowy murów oporowych, budowy zbiorników wodnych”",
+   "buyer": "Państwowe Gospodarstwo Wodne Wody Polskie",
+   "buyer_country": "PL",
+   "published": "2026-12-29",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/906825-2026",
+   "cpv_label": "Services de conception technique pour la construction d'ouvrages de génie civil",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71322000",
+    "71354300"
+   ],
+   "deadline": "2027-01-28",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "1. Przedmiotem zamówienia jest Opracowanie kompletnej dokumentacji projektowo-kosztorysowej dla zadania pn.: „Zabezpieczenie przeciwpowodziowe w zlewni rzeki m.in. Malawka, Przyrwa, Matysówka, Mikośka, Paryja, Czekaj, Hermanówka i inne poprzez kompleksową realizację działań w zakresie odcinkowego: kształtowania przekroju podłużnego i poprzecznego koryta cieku, budowy obwałowań, budowy murów oporowych, budowy zbiorników wodnych” wraz z uzyskaniem niezbędnych decyzji administracyjnych, w tym decyzji o pozwoleniu na realizację inwestycji w zakresie budowli przeciwpowodziowych.” Szczegółowy opis…",
+   "status": "",
+   "first_seen": "2026-12-29T15:43:02+01:00",
+   "analysis": {},
+   "analysed_at": "",
+   "analysis_model": ""
+  },
+  {
+   "id": "ted:906548-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "906548-2026",
+   "notice_type": "cn-standard",
+   "title": "Cyfryzacja materiałów państwowego zasobu geodezyjnego i kartograficznego w celu ich udostępniania” realizowana w ramach Projektu „Rozwiązania cyfrowe dla mazowieckiej administracji” (Projekt RoCy) – tura 1.",
+   "buyer": "Województwo Mazowieckie",
+   "buyer_country": "PL",
+   "published": "2026-12-29",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/906548-2026",
+   "cpv_label": "Services de bases de données",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "72320000",
+    "71222200",
+    "71222100",
+    "72314000",
+    "72310000",
+    "71354000"
+   ],
+   "deadline": "2027-01-15",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "1. Przedmiotem zamówienia jest usługa polegająca na „Cyfryzacji materiałów państwowego zasobu geodezyjnego i kartograficznego w celu ich udostępniania” realizowane w ramach Projektu „Rozwiązania cyfrowe dla mazowieckiej administracji (Projekt RoCy)”, współfinansowanego przez Unię Europejską ze środków Europejskiego Funduszu Rozwoju Regionalnego w ramach Funduszy Europejskich dla Mazowsza 20212027 – dla Powiatów: Białobrzeskiego, Gostynińskiego, Grodziskiego, Grójeckiego, Łosickiego, Ostrołęckiego, Piaseczyńskiego, Płockiego, Przasnyskiego, Radomskiego, Sierpeckiego, Sokołowskiego…",
+   "status": "",
+   "first_seen": "2026-12-29T15:43:02+01:00",
+   "analysis": {},
+   "analysed_at": "",
+   "analysis_model": ""
+  },
+  {
+   "id": "ted:906411-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "906411-2026",
+   "notice_type": "can-standard",
+   "title": "Raamovereenkomst Habitat- en leefgebiedtypekaarten 2027-2030",
+   "buyer": "Provincie Gelderland",
+   "buyer_country": "NL",
+   "published": "2026-12-29",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/906411-2026",
+   "cpv_label": "Services relatifs à l'environnement",
+   "countries": [
+    "NL"
+   ],
+   "cpv": [
+    "90700000",
+    "71350000",
+    "71354000",
+    "71700000",
+    "90710000"
+   ],
+   "deadline": "",
+   "value": 500000.0,
+   "currency": "EUR",
+   "winners": [
+    "Bureau Waardenburg B.V.",
+    "Natuurbalans/Limes Divergens B.V."
+   ],
+   "description": "Het betreft opstellen van en advisering over habitattypenkaarten en stikstofgevoelige leefgebiedtypenkaarten van Natura 2000 gebieden waarvoor Provincie Gelderland voortouwnemer is, in de periode 2027 t/m 2030 . De kaarten worden gebaseerd op bestaande gegevens (met name vegetatiekarteringen in combinatie met luchtfoto’s), waar nodig aangevuld met uit te voeren veldcontroles. Het zwaartepunt van de werkzaamheden ligt op de habitattypenkaarten. Het betreft hier het opstellen van T1- en T2-kaarten. Dit zijn actualisaties van de beschikbare T0- en T1-kaarten. Tevens betreft het ondersteuning…",
+   "status": "",
+   "first_seen": "2026-12-29T15:43:02+01:00",
+   "analysis": {},
+   "analysed_at": "",
+   "analysis_model": ""
+  },
+  {
+   "id": "ted:905543-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "905543-2026",
+   "notice_type": "cn-standard",
+   "title": "Servicii de dezvoltare software la comandă în cadrul proiectului „Îmbunătățirea activității UAT Comuna Bucium, jud. Alba, prin digitalizare”, cod SMIS 336630, contract de finanțare nr. 789/17.06.2026",
+   "buyer": "Comuna Bucium (Primaria Bucium Alba)",
+   "buyer_country": "RO",
+   "published": "2026-12-29",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/905543-2026",
+   "cpv_label": "Services de développement de logiciels",
+   "countries": [
+    "RO"
+   ],
+   "cpv": [
+    "72262000",
+    "72265000",
+    "48612000",
+    "72212211",
+    "30144400",
+    "30213300",
+    "30232000",
+    "38127000",
+    "38344000",
+    "48326000",
+    "48620000",
+    "48761000",
+    "48820000",
+    "72212326",
+    "72212730"
+   ],
+   "deadline": "2027-02-03",
+   "value": 1980500.0,
+   "currency": "RON",
+   "winners": [],
+   "description": "“Servicii de dezvoltare software la comandă” în cadrul proiectului “ÎMBUNATATIREA ACTITIVATII UAT COMUNA BUCIUM, JUD. ALBA, PRIN DIGITALIZARE”, cod SMIS 336630 Achiziție de servicii de dezvoltare software la comandă – dezvoltarea, testarea și pilotarea unei platforme integrate de e-guvernare inteligentă și a API-urilor de interoperabilitate cu sistemele informatice existente ale Comunei Bucium, jud. Alba, împreună cu furnizarea infrastructurii hardware și a licențelor software necesare mediului de dezvoltare, testare și pilotare, în cadrul proiectului „Îmbunătățirea activității UAT Comuna…",
+   "status": "",
+   "first_seen": "2026-12-29T15:43:02+01:00",
+   "analysis": {},
+   "analysed_at": "",
+   "analysis_model": ""
+  },
+  {
+   "id": "ted:905449-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "905449-2026",
+   "notice_type": "cn-standard",
+   "title": "KM fasorfenntartási, kaszálási fel. ell. (megism.)",
+   "buyer": "Budapest Főváros II. Kerületi Önkormányzat",
+   "buyer_country": "HU",
+   "published": "2026-12-29",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/905449-2026",
+   "cpv_label": "Réalisation et entretien d'espaces verts",
+   "countries": [
+    "HU"
+   ],
+   "cpv": [
+    "77310000",
+    "71354300",
+    "43325000",
+    "45112711",
+    "45236250",
+    "77300000",
+    "77313000",
+    "77314100",
+    "77315000",
+    "90610000"
+   ],
+   "deadline": "2027-01-29",
+   "value": 1500000000.0,
+   "currency": "HUF",
+   "winners": [],
+   "description": "Keretmegállapodás keretében Ajánlatkérő részére Budapest Főváros II. kerület közigazgatási területén belül fasorfenntartási, kaszálási feladatok ellátása. Karakterkorlátra tekintettel a VI.3) (BT-300) pont folytatása: 11) Ajánlatkérő - a 321/2015. (X.30.) Korm. rendelet 30. § (4) bekezdése alapján - felhívja ajánlattevők figyelmét, hogy a felhívásban rögzített valamennyi gazdasági és pénzügyi (a P/1. alkalmassági követelmény tárgyában tekintendő eltérőnek), műszaki (az M/1.1. a), b), c), d), e) pontok, M/1.2., valamint M/2.1., M/2.2., M/2.3. alkalmassági követelmények tárgyukban és…",
+   "status": "",
+   "first_seen": "2026-12-29T15:43:02+01:00",
+   "analysis": {},
+   "analysed_at": "",
+   "analysis_model": ""
+  },
+  {
+   "id": "ted:905258-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "905258-2026",
+   "notice_type": "can-standard",
+   "title": "\"Realizacja projektu pn. Rozwój cyfrowych baz danych, w tym danych o terenach poprzemysłowych w Gminie Wieluń\"",
+   "buyer": "Gmina Wieluń",
+   "buyer_country": "PL",
+   "published": "2026-12-29",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/905258-2026",
+   "cpv_label": "Services de technologies de l'information, conseil, développement de logiciels, internet et appui",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "72000000",
+    "38221000",
+    "72263000",
+    "72265000",
+    "72222200",
+    "48614000",
+    "71354000",
+    "48821000",
+    "30200000"
+   ],
+   "deadline": "",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Przedmiotem zamówienia jest „Realizacja projektu pn. Rozwój cyfrowych baz danych, w tym danych o terenach poprzemysłowych w Gminie Wieluń”: Część 1 – Modernizacja systemu GIS Część 2 – Modernizacja systemu dziedzinowego Część 3 – Dostawa urządzeń cyfrowych Część 4 – Dostawa sprzętu komputerowego Szczegółowy opis przedmiotu zamówienia zawiera Załącznik nr 13 do SWZ.",
+   "status": "",
+   "first_seen": "2026-12-29T15:43:02+01:00",
+   "analysis": {},
+   "analysed_at": "",
+   "analysis_model": ""
+  },
   {
    "id": "ted:904494-2026",
    "source": "ted",
