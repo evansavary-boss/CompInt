@@ -1,47 +1,47 @@
 {
  "fx": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "rates": {
-   "USD": 1.0677,
-   "JPY": 173.58,
-   "CZK": 24.518,
-   "DKK": 7.4747,
-   "GBP": 0.83538,
-   "HUF": 365.85,
-   "PLN": 4.443,
-   "RON": 5.3487,
-   "SEK": 11.2335,
-   "CHF": 0.9237,
+   "USD": 1.0662,
+   "JPY": 173.57,
+   "CZK": 24.544,
+   "DKK": 7.4758,
+   "GBP": 0.83415,
+   "HUF": 365.35,
+   "PLN": 4.435,
+   "RON": 5.3496,
+   "SEK": 11.238,
+   "CHF": 0.9242,
    "ISK": 135.6,
-   "NOK": 10.6288,
-   "TRY": 55.1446,
-   "AUD": 1.6424,
-   "BRL": 6.0621,
-   "CAD": 1.5321,
-   "CNY": 7.1355,
-   "HKD": 8.3699,
-   "IDR": 19696.93,
-   "ILS": 3.55,
-   "INR": 99.8255,
-   "KRW": 1430.08,
-   "MXN": 21.3089,
-   "MYR": 4.4496,
-   "NZD": 1.9853,
-   "PHP": 68.815,
-   "SGD": 1.3892,
-   "THB": 36.345,
-   "ZAR": 19.0743
+   "NOK": 10.6435,
+   "TRY": 55.0983,
+   "AUD": 1.6385,
+   "BRL": 6.0564,
+   "CAD": 1.5336,
+   "CNY": 7.1143,
+   "HKD": 8.3566,
+   "IDR": 19694.42,
+   "ILS": 3.5393,
+   "INR": 99.767,
+   "KRW": 1419.4,
+   "MXN": 21.2143,
+   "MYR": 4.4349,
+   "NZD": 1.9868,
+   "PHP": 68.513,
+   "SGD": 1.3864,
+   "THB": 36.224,
+   "ZAR": 19.0686
   }
  },
- "updated_at": "2026-12-29T15:43:02+01:00",
+ "updated_at": "2026-12-30T14:49:18+01:00",
  "sources": [
   {
    "name": "TED",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "ok": true,
    "error": "",
-   "fetched": 16,
-   "kept": 11,
+   "fetched": 27,
+   "kept": 20,
    "via": "tender"
   },
   {
@@ -49,21 +49,21 @@
    "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
    "ok": true,
    "error": "",
-   "fetched": 105,
-   "kept": 0,
+   "fetched": 218,
+   "kept": 1,
    "via": "tender"
   }
  ],
  "last_run": {
-  "new": 7,
+  "new": 10,
   "sources": [
    {
     "name": "TED",
     "url": "https://api.ted.europa.eu/v3/notices/search",
     "ok": true,
     "error": "",
-    "fetched": 16,
-    "kept": 11,
+    "fetched": 27,
+    "kept": 20,
     "via": "tender"
    },
    {
@@ -71,8 +71,8 @@
     "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
     "ok": true,
     "error": "",
-    "fetched": 105,
-    "kept": 0,
+    "fetched": 218,
+    "kept": 1,
     "via": "tender"
    }
   ],
@@ -84,8 +84,317 @@
   },
   "pruned": 0
  },
- "fts_synced_until": "2026-12-29T14:00:00",
+ "fts_synced_until": "2026-12-30T13:00:00",
  "tenders": [
+  {
+   "id": "ted:910316-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "910316-2026",
+   "notice_type": "cn-standard",
+   "title": "Wykonanie dokumentacji projektowej dla zadania „Przebudowa obwałowań cieku Jasienica, gm. Czechowice - Dziedzice – prace przygotowawcze”",
+   "buyer": "Państwowe Gospodarstwo Wodne Wody Polskie",
+   "buyer_country": "PL",
+   "published": "2026-12-30",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/910316-2026",
+   "cpv_label": "Services de conception technique pour la construction d'ouvrages de génie civil",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71322000",
+    "71352000",
+    "71354000",
+    "71355000",
+    "71351900",
+    "71313000",
+    "71320000",
+    "72242000",
+    "71242000",
+    "71248000"
+   ],
+   "deadline": "2027-01-18",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Przedmiotem zamówienia jest usługa polegająca na wykonaniu dokumentacji projektowej dla zadania pn.: „Przebudowa obwałowań cieku Jasienica, gm. Czechowice-Dziedzice – prace przygotowawcze” (dalej jako „Zadanie”) wraz z uzyskaniem wszystkich niezbędnych opinii/uzgodnień/pozwoleń/decyzji oraz pełnieniem nadzoru autorskiego, umożliwiających wykonanie na jej podstawie robót budowlanych.Celem przebudowy jest dostosowanie istniejących wałów przeciwpowodziowych do aktualnie obowiązujących przepisów i warunków technicznych oraz zabezpieczenie terenów przyległych przed skutkami przepływu wielkich wód…",
+   "status": "",
+   "first_seen": "2026-12-30T14:49:18+01:00",
+   "analysis": {},
+   "analysed_at": "",
+   "analysis_model": ""
+  },
+  {
+   "id": "ted:910245-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "910245-2026",
+   "notice_type": "cn-standard",
+   "title": "Geodetske usluge",
+   "buyer": "GRAD ŠIBENIK",
+   "buyer_country": "HR",
+   "published": "2026-12-30",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/910245-2026",
+   "cpv_label": "Services d'arpentage",
+   "countries": [
+    "HR"
+   ],
+   "cpv": [
+    "71355000",
+    "71354400"
+   ],
+   "deadline": "2027-01-29",
+   "value": 240000.0,
+   "currency": "EUR",
+   "winners": [],
+   "description": "Predmet nabave su geodetske usluge za potrebe Grada Šibenika.",
+   "status": "",
+   "first_seen": "2026-12-30T14:49:18+01:00",
+   "analysis": {},
+   "analysed_at": "",
+   "analysis_model": ""
+  },
+  {
+   "id": "ted:910016-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "910016-2026",
+   "notice_type": "cn-standard",
+   "title": "Servicii de înregistrare sistematică a imobilelor în Sistemul Integrat de Cadastru și Carte Funciară pe raza unității administrativ-teritoriale Bărbulești, județul Ialomița, și implementarea unei platforme informatice GIS",
+   "buyer": "COMUNA BARBULESTI",
+   "buyer_country": "RO",
+   "published": "2026-12-30",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/910016-2026",
+   "cpv_label": "Services cadastraux",
+   "countries": [
+    "RO"
+   ],
+   "cpv": [
+    "71354300",
+    "38221000",
+    "48820000",
+    "71351810",
+    "72212000",
+    "72311100"
+   ],
+   "deadline": "2027-02-03",
+   "value": 2200000.0,
+   "currency": "RON",
+   "winners": [],
+   "description": "Datorită restricției de 4.000 de caractere, detaliile se regăsesc în Caietul de sarcini. Prezenta documentație de atribuire conține cerințele, criteriile, regulile și informațiile necesare pentru a asigura potențialilor ofertanți o informare completă, corectă și explicită cu privire la modul de aplicare a procedurii de atribuire a contractului având ca obiect Servicii de înregistrare sistematică a imobilelor în Sistemul Integrat de Cadastru și Carte Funciară pe raza unității administrativ-teritoriale Bărbulești, județul Ialomița, și implementarea unei platforme informatice GIS – contract…",
+   "status": "",
+   "first_seen": "2026-12-30T14:49:18+01:00",
+   "analysis": {},
+   "analysed_at": "",
+   "analysis_model": ""
+  },
+  {
+   "id": "ted:908688-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "908688-2026",
+   "notice_type": "can-standard",
+   "title": "Kartproduktionssystem",
+   "buyer": "Huddinge kommun",
+   "buyer_country": "SE",
+   "published": "2026-12-30",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/908688-2026",
+   "cpv_label": "Logiciels et systèmes d'information",
+   "countries": [
+    "SE"
+   ],
+   "cpv": [
+    "48000000",
+    "48326000"
+   ],
+   "deadline": "",
+   "value": 1919000.0,
+   "currency": "SEK",
+   "winners": [
+    "Adtollo AB"
+   ],
+   "description": "Huddinge kommun inbjuder till upphandling av Kartproduktionssystem.",
+   "status": "",
+   "first_seen": "2026-12-30T14:49:18+01:00",
+   "analysis": {},
+   "analysed_at": "",
+   "analysis_model": ""
+  },
+  {
+   "id": "ted:908451-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "908451-2026",
+   "notice_type": "cn-standard",
+   "title": "Skanowanie i digitalizacja dokumentacji branżowej sieci elektroenergetycznej dla PGE Dystrybucja S.A",
+   "buyer": "PGE DYSTRYBUCJA S.A.",
+   "buyer_country": "PL",
+   "published": "2026-12-30",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/908451-2026",
+   "cpv_label": "Services de collecte et de collation de données",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "72314000",
+    "72312100",
+    "71354100",
+    "79995100",
+    "79999100",
+    "72300000",
+    "72322000",
+    "72316000"
+   ],
+   "deadline": "2027-02-16",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Skanowanie i digitalizacja dokumentacji branżowej sieci elektroenergetycznej dla PGE Dystrybucja S.A",
+   "status": "",
+   "first_seen": "2026-12-30T14:49:18+01:00",
+   "analysis": {},
+   "analysed_at": "",
+   "analysis_model": ""
+  },
+  {
+   "id": "ted:908201-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "908201-2026",
+   "notice_type": "can-standard",
+   "title": "Kelio (statinio) ir kelio žemės sklypų kadastrinių matavimų ir teisinės registracijos paslaugos (11 dalis)",
+   "buyer": "AB Via Lietuva (PV)",
+   "buyer_country": "LT",
+   "published": "2026-12-30",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/908201-2026",
+   "cpv_label": "Services cadastraux",
+   "countries": [
+    "LT"
+   ],
+   "cpv": [
+    "71354300"
+   ],
+   "deadline": "",
+   "value": 20246.88,
+   "currency": "EUR",
+   "winners": [
+    "VĮ Žemės ūkio duomenų centras"
+   ],
+   "description": "Kelio (statinio) ir kelio žemės sklypų kadastrinių matavimų ir teisinės registracijos paslaugos (11 dalis)",
+   "status": "",
+   "first_seen": "2026-12-30T14:49:18+01:00",
+   "analysis": {},
+   "analysed_at": "",
+   "analysis_model": ""
+  },
+  {
+   "id": "ted:907726-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "907726-2026",
+   "notice_type": "can-standard",
+   "title": "Întocmire doc. cadastrale, rapoarte de evaluare și asigurare serv. jurid. de asistență și reprezentare în vederea dobândirii prin expropriere/transfer a imobilelor necesare proiectării și executiei ob. de investiț.„Autostrada Tg MS - Tg NT Secțiunea II: Miercurea Nirajului – Leghin, km 22+000-km 181+195 Lot 1C Sarateni-Joseni , Lot 1D Joseni-Ditrau, Lot 2A Ditrau-Grinties, Lot 2B Grinties-Pipirig",
+   "buyer": "COMPANIA NATIONALA DE INVESTITII RUTIERE S.A.",
+   "buyer_country": "RO",
+   "published": "2026-12-30",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/907726-2026",
+   "cpv_label": "Services cadastraux",
+   "countries": [
+    "RO"
+   ],
+   "cpv": [
+    "71354300",
+    "79110000",
+    "79419000"
+   ],
+   "deadline": "",
+   "value": 6900022.0,
+   "currency": "RON",
+   "winners": [
+    "STEREOGIS PROIECT SRL",
+    "Spânu Ionuț-Costin - Cabinet de Avocat"
+   ],
+   "description": "Obiectul contractului il reprezinta Întocmirea documentațiilor cadastrale, rapoartelor de evaluare și asigurarea serviciilor juridice de asistență și reprezentare în vederea dobândirii prin expropriere/transfer a imobilelor necesare proiectării și execuției obiectivului de investiție „Autostrada Târgu Mureș Târgu Neamț Secțiunea II: Miercurea Nirajului – Leghin km 22+000 — km 181+195, Lot 1C Sărățeni – Joseni, Lot 1D Joseni – Ditrău, Lot 2A Ditrău – Grințieș, Lot 2B Grințieș – Pipirig. Numar zile pana la care se pot solicita clarificari inainte de data limita de depunere a ofertelor este 18…",
+   "status": "",
+   "first_seen": "2026-12-30T14:49:18+01:00",
+   "analysis": {},
+   "analysed_at": "",
+   "analysis_model": ""
+  },
+  {
+   "id": "ted:907632-2026",
+   "source": "ted",
+   "kind": "award",
+   "notice": "907632-2026",
+   "notice_type": "can-standard",
+   "title": "Proiectare si executie lucrari pentru realizarea obiectivului de investitii: Pasaj de legatura intre DN1F km 4+200- Strada Corneliu Coposu",
+   "buyer": "COMPANIA NATIONALA DE ADMINISTRARE A INFRASTRUCTURII RUTIERE S.A. prin D.R.D.P. CLUJ",
+   "buyer_country": "RO",
+   "published": "2026-12-30",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/907632-2026",
+   "cpv_label": "Travaux de construction de routes",
+   "countries": [
+    "RO"
+   ],
+   "cpv": [
+    "45233120",
+    "45221111",
+    "71322500",
+    "71354300",
+    "79341000"
+   ],
+   "deadline": "",
+   "value": 42775993.51,
+   "currency": "RON",
+   "winners": [
+    "FREYROM",
+    "PROCONS GROUP"
+   ],
+   "description": "Obiectul contractului il reprezinta Proiectarea si Executia lucrarilor pentru realizarea obiectivului de investitii: Pasaj de legatura intre DN1F km 4+200- Strada Corneliu Coposu. In cadrul valorii estimate au fost incluse Rezerve de implementare in cuantum de 4,496,311.24 lei fara TVA. In scopul realizării complete și neîntârziate a obiectivului de investiții, prezentul contract are ca obiect nu doar serviciile de proiectare și execuție lucrări, ci și serviciile necesare realizării procedurilor de expropriere a imobilelor (terenuri și, după caz, construcții) afectate de lucrările…",
+   "status": "",
+   "first_seen": "2026-12-30T14:49:18+01:00",
+   "analysis": {},
+   "analysed_at": "",
+   "analysis_model": ""
+  },
+  {
+   "id": "ted:907601-2026",
+   "source": "ted",
+   "kind": "open",
+   "notice": "907601-2026",
+   "notice_type": "cn-standard",
+   "title": "Wykonanie dokumentacji projektowej dla Zadania pn.: „Zabezpieczenie przeciwpowodziowe zlewni cieku Starowiejskiego, m. Pszczyna – prace przygotowawcze\"",
+   "buyer": "Państwowe Gospodarstwo Wodne Wody Polskie",
+   "buyer_country": "PL",
+   "published": "2026-12-30",
+   "url": "https://ted.europa.eu/fr/notice/-/detail/907601-2026",
+   "cpv_label": "Services de conception technique pour la construction d'ouvrages de génie civil",
+   "countries": [
+    "PL"
+   ],
+   "cpv": [
+    "71322000",
+    "71352000",
+    "71354000",
+    "71355000",
+    "71351900",
+    "71313000",
+    "71320000",
+    "72242000",
+    "71242000",
+    "71248000"
+   ],
+   "deadline": "2027-01-18",
+   "value": null,
+   "currency": "",
+   "winners": [],
+   "description": "Przedmiotem zamówienia jest usługa polegająca na wykonaniu dokumentacji projektowej dla Zadania pn.: „Zabezpieczenie przeciwpowodziowe zlewni cieku Starowiejskiego, m. Pszczyna – prace przygotowawcze (dalej jako „Zadanie”) wraz z uzyskaniem wszystkich niezbędnych opinii/uzgodnień/pozwoleń/decyzji oraz pełnieniem nadzoru autorskiego, umożliwiających wykonanie na jej podstawie robót budowlanych. Głównym celem opracowania powyższej dokumentacji jest umożliwienie wykonania działań inwestycyjnych w obrębie cieku Starowiejskiego mających za zadanie zabezpieczenie przeciwpowodziowe terenu zlewni…",
+   "status": "",
+   "first_seen": "2026-12-30T14:49:18+01:00",
+   "analysis": {},
+   "analysed_at": "",
+   "analysis_model": ""
+  },
   {
    "id": "ted:906873-2026",
    "source": "ted",
@@ -333,6 +642,40 @@
    "description": "Przedmiotem zamówienia jest „Realizacja projektu pn. Rozwój cyfrowych baz danych, w tym danych o terenach poprzemysłowych w Gminie Wieluń”: Część 1 – Modernizacja systemu GIS Część 2 – Modernizacja systemu dziedzinowego Część 3 – Dostawa urządzeń cyfrowych Część 4 – Dostawa sprzętu komputerowego Szczegółowy opis przedmiotu zamówienia zawiera Załącznik nr 13 do SWZ.",
    "status": "",
    "first_seen": "2026-12-29T15:43:02+01:00",
+   "analysis": {},
+   "analysed_at": "",
+   "analysis_model": ""
+  },
+  {
+   "id": "fts:ocds-h6vhtk-06d36d:award",
+   "source": "fts",
+   "kind": "award",
+   "notice": "122573-2026",
+   "notice_type": "UK6",
+   "title": "Online Harms Digital Youth Work Pilot Programme",
+   "buyer": "Mayor's Office for Policing and Crime",
+   "buyer_country": "GB",
+   "published": "2026-12-29",
+   "url": "https://www.find-tender.service.gov.uk/Notice/122573-2026",
+   "cpv_label": "",
+   "countries": [
+    "GB"
+   ],
+   "cpv": [
+    "85000000",
+    "71354100",
+    "80310000"
+   ],
+   "deadline": "",
+   "value": 433333.0,
+   "currency": "GBP",
+   "winners": [
+    "Directional CIC",
+    "Breakthrough Social Enterprises"
+   ],
+   "description": "The London Violence Reduction Unit (VRU) is committed to understanding the factors that place children and young people at risk of violence, exploitation and harm, and to working collaboratively with partners to deliver long-term, sustainable solutions. We work across communities and sectors, including youth services, local government, education, health, policing and the voluntary and community sector, championing a public health approach that combines prevention, early intervention and effective support for those experiencing the greatest levels of risk and vulnerability. \nAt the heart of…",
+   "status": "",
+   "first_seen": "2026-12-30T14:49:18+01:00",
    "analysis": {},
    "analysed_at": "",
    "analysis_model": ""
